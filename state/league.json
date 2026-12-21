@@ -1,20 +1,146 @@
 {
-  "events": [
-    "9143",
-    "9135",
-    "8993",
-    "9106",
-    "9410",
-    "9144",
-    "9472",
-    "9609",
-    "9617",
-    "9616",
-    "9607",
-    "9608",
-    "9610",
-    "9611"
-  ],
+  "events": {
+    "9143": {
+      "reg_open": "10.29.2026",
+      "reg_close": "12.16.2026 21:00",
+      "lottery": "12.16.2026 21:00",
+      "capacity": "32 People",
+      "fee": "SGD15",
+      "deck_reg": "No need",
+      "status": "Lottery results out",
+      "start": "2026-12-22T18:30:00"
+    },
+    "9135": {
+      "reg_open": "10.29.2026",
+      "reg_close": "12.24.2026 00:00",
+      "lottery": "12.24.2026 00:00",
+      "capacity": "32 People",
+      "fee": "$15 (Include any pack of shop choice)",
+      "deck_reg": "No need",
+      "status": "Open",
+      "start": "2026-12-26T12:30:00"
+    },
+    "8993": {
+      "reg_open": "10.29.2026",
+      "reg_close": "01.14.2027 00:00",
+      "lottery": "01.14.2027 00:00",
+      "capacity": "64 People",
+      "fee": "15",
+      "deck_reg": "No need",
+      "status": "Open",
+      "start": "2027-01-16T12:00:00"
+    },
+    "9106": {
+      "reg_open": "10.29.2026",
+      "reg_close": "01.16.2027 12:00",
+      "lottery": "01.16.2027 12:00",
+      "capacity": "32 People",
+      "fee": "15",
+      "deck_reg": "No need",
+      "status": "Open",
+      "start": "2027-01-17T14:00:00"
+    },
+    "9410": {
+      "reg_open": "10.29.2026",
+      "reg_close": "01.18.2027 00:30",
+      "lottery": "01.18.2027 00:30",
+      "capacity": "48 People",
+      "fee": "15",
+      "deck_reg": "No need",
+      "status": "Open",
+      "start": "2027-01-23T15:00:00"
+    },
+    "9144": {
+      "reg_open": "10.29.2026",
+      "reg_close": "01.23.2027 23:30",
+      "lottery": "01.23.2027 23:30",
+      "capacity": "64 People",
+      "fee": "$15",
+      "deck_reg": "No need",
+      "status": "Open",
+      "start": "2027-01-30T10:30:00"
+    },
+    "9472": {
+      "reg_open": "10.29.2026",
+      "reg_close": "01.26.2027 20:00",
+      "lottery": "01.26.2027 20:00",
+      "capacity": "32 People",
+      "fee": "15",
+      "deck_reg": "No need",
+      "status": "Open",
+      "start": "2027-02-02T19:00:00"
+    },
+    "9609": {
+      "reg_open": "12.17.2026",
+      "reg_close": "02.01.2027 00:00",
+      "lottery": "02.01.2027 00:00",
+      "capacity": "520 People",
+      "fee": "25 // SR & JR are Free Entry",
+      "deck_reg": "Required",
+      "status": "Open",
+      "start": "2027-02-20T09:00:00"
+    },
+    "9617": {
+      "reg_open": "12.17.2026",
+      "reg_close": "02.01.2027 00:00",
+      "lottery": "02.01.2027 00:00",
+      "capacity": "64 People",
+      "fee": "",
+      "deck_reg": "Required",
+      "status": "Open",
+      "start": "2027-02-20T12:00:00"
+    },
+    "9616": {
+      "reg_open": "12.17.2026",
+      "reg_close": "02.01.2027 00:00",
+      "lottery": "02.01.2027 00:00",
+      "capacity": "64 People",
+      "fee": "",
+      "deck_reg": "Required",
+      "status": "Open",
+      "start": "2027-02-20T12:00:00"
+    },
+    "9607": {
+      "reg_open": "12.17.2026",
+      "reg_close": "02.15.2027 00:00",
+      "lottery": "02.15.2027 00:00",
+      "capacity": "280 People",
+      "fee": "25 // SR & JR are Free Entry",
+      "deck_reg": "Required",
+      "status": "Open",
+      "start": "2027-03-06T10:00:00"
+    },
+    "9608": {
+      "reg_open": "12.17.2026",
+      "reg_close": "02.15.2027 00:00",
+      "lottery": "02.15.2027 00:00",
+      "capacity": "280 People",
+      "fee": "25 // SR & JR are Free Entry",
+      "deck_reg": "Required",
+      "status": "Open",
+      "start": "2027-03-07T10:00:00"
+    },
+    "9610": {
+      "reg_open": "12.17.2026",
+      "reg_close": "02.22.2027 00:00",
+      "lottery": "02.22.2027 00:00",
+      "capacity": "280 People",
+      "fee": "25 // SR & JR are Free Entry",
+      "deck_reg": "Required",
+      "status": "Open",
+      "start": "2027-03-13T10:00:00"
+    },
+    "9611": {
+      "reg_open": "12.17.2026",
+      "reg_close": "02.22.2027 00:00",
+      "lottery": "02.22.2027 00:00",
+      "capacity": "280 People",
+      "fee": "25 // SR & JR are Free Entry",
+      "deck_reg": "Required",
+      "status": "Open",
+      "start": "2027-03-14T10:00:00"
+    }
+  },
   "news": [
     "https://asia.pokemon-card.com/sg/archive/special/card/certificationsystem/",
     "https://asia.pokemon-card.com/sg/archive/special/card/exam_details_5/",
