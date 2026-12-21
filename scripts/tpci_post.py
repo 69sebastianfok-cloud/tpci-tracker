@@ -67,6 +67,34 @@ def tg_send_photo(path, caption):
     r.raise_for_status()
 
 
+def decklist_snap(url, path):
+    """Screenshot only the card list (Pokemon, Trainer, Energy sections) of a decklist page.
+
+    Finds the smallest element containing both the "Pokémon (" and "Energy (" headings,
+    tags it, and screenshots just that element. Falls back to the full page if not found.
+    """
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page(viewport={"width": 900, "height": 1200})
+        page.goto(url, wait_until="networkidle")
+        found = page.evaluate("""() => {
+            const leaf = [...document.querySelectorAll('*')].find(
+                e => e.children.length === 0 && /^Pokémon \\(/.test(e.textContent.trim()));
+            if (!leaf) return false;
+            let box = leaf;
+            while (box && !/Energy \\(/.test(box.textContent)) box = box.parentElement;
+            if (!box) return false;
+            box.setAttribute('data-tpci', '1');
+            return true;
+        }""")
+        if found:
+            page.locator('[data-tpci="1"]').screenshot(path=path)
+        else:
+            page.screenshot(path=path, full_page=True)
+        browser.close()
+
+
 def deck_name(entry):
     d = entry.get("deck")
     if isinstance(d, dict):
@@ -100,7 +128,7 @@ def post_online(t, state):
     handle = winner["player"]
     deck_img = OUT / f"{tid}-deck.png"
     match_img = OUT / f"{tid}-matchups.png"
-    snap(f"{PLAY}/tournament/{tid}/player/{handle}/decklist", str(deck_img), full_page=True)
+    decklist_snap(f"{PLAY}/tournament/{tid}/player/{handle}/decklist", str(deck_img))
     snap(f"{PLAY}/tournament/{tid}/player/{handle}", str(match_img), selector="table")
 
     caption = (
@@ -192,7 +220,7 @@ def run_big(state, limit=0):
         event, winner, deck, list_url = big_winner(tid)
         players = players_in(label, winner)
         img = OUT / f"{tid}-big.png"
-        snap(list_url or f"{SITE}/tournaments/{tid}", str(img))
+        decklist_snap(list_url or f"{SITE}/tournaments/{tid}", str(img))
         caption = (
             f"🏆 {event}\n"
             f"Deck: {deck}\n"
