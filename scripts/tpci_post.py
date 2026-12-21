@@ -298,7 +298,8 @@ def labs_matchups(tid, winner, path):
                 return False
             hrefs = [h for h in labs.evaluate_all("els => els.map(e => e.href)") if h]
             print(f"labs links: {hrefs}")
-            href = max(hrefs, key=len)
+            std = [h for h in hrefs if h.rstrip("/").endswith("/standings")]
+            href = std[0] if std else max(hrefs, key=len)
             if href.rstrip("/").count("/") < 3:
                 print("no event-specific labs link")
                 return False
