@@ -38,7 +38,7 @@ jobs:
           LEAGUE_BOT_TOKEN: ${{ secrets.LEAGUE_BOT_TOKEN }}
           LEAGUE_THREAD_ID: "23356"
           MODE: ${{ github.event.inputs.mode || 'check' }}
-          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || vars.LEAGUE_LIVE == 'true') && '0' || '1' }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
         run: python scripts/league_post.py
       - name: Save state / previews
         run: |
