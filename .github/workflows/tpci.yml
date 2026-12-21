@@ -55,6 +55,19 @@ jobs:
             git commit -m "Update posted state"
             git push
           fi
+      - name: Publish dry-run previews
+        if: ${{ github.event.inputs.run_mode != 'post' && vars.TPCI_LIVE != 'true' }}
+        run: |
+          mkdir -p previews
+          cp out/*.png previews/ 2>/dev/null || true
+          if [ -n "$(git status --porcelain previews)" ]; then
+            git config user.name "tpci-tracker"
+            git config user.email "tpci-tracker@users.noreply.github.com"
+            git add previews
+            git commit -m "Dry-run previews"
+            git pull --rebase -q origin main
+            git push -q origin main
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
