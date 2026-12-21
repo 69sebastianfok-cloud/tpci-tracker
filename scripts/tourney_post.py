@@ -174,6 +174,13 @@ def tcg_details(url):
         i = lines.index("Venue")
         venue = lines[i + 1] if i + 1 < len(lines) else ""
     d["venue"] = venue
+    caps = []
+    for m in re.finditer(r"(?:capacity|player cap|capped at|limited to|maximum of)[^\n\d]{0,40}([\d][\d,]{1,6})"
+                         r"[^\n]{0,60}", text, re.I):
+        caps.append(m[0].strip())
+    for m in re.finditer(r"([\d][\d,]{1,6})\s+(?:players|competitors|spots|seats)\b[^\n]{0,40}", text, re.I):
+        caps.append(m[0].strip())
+    d["capacity"] = "; ".join(dict.fromkeys(c[:90] for c in caps))[:200]
     m = re.search(r"\(([A-Za-z]+/[A-Za-z_]+)\)", text)
     d["tz"] = m[1] if m else ""
     low = text.lower()
@@ -281,6 +288,8 @@ def card(ev, d, title_prefix="🏆"):
         lines.append(f"🗂 Decklist due {esc(d['list_closes'])}")
     if d.get("fees"):
         lines.append(f"💵 Fees: {esc(d['fees'])}")
+    if d.get("capacity"):
+        lines.append(f"👥 Capacity: {esc(d['capacity'])}")
     ab = airfare_block(ev, d)
     if ab:
         lines.append(ab)
@@ -292,12 +301,12 @@ def card(ev, d, title_prefix="🏆"):
     return "\n".join(lines)
 
 
-WATCH = ["status", "reg_opens", "reg_closes", "fees", "list_closes", "note"]
+WATCH = ["status", "reg_opens", "reg_closes", "fees", "capacity", "list_closes", "note"]
 
 
 def snapshot(ev, d):
     return {"status": d.get("status"), "reg_opens": d.get("reg_opens"), "reg_closes": d.get("reg_closes"),
-            "fees": d.get("fees"), "list_closes": d.get("list_closes"), "note": ev.get("note"),
+            "fees": d.get("fees"), "capacity": d.get("capacity"), "list_closes": d.get("list_closes"), "note": ev.get("note"),
             "start": ev.get("start")}
 
 
@@ -320,7 +329,7 @@ def main():
                 changed = [k for k in WATCH if (old.get(k) or "") != (snap.get(k) or "")]
                 if changed:
                     names = {"status": "status", "reg_opens": "opening date", "reg_closes": "closing date",
-                             "fees": "fees", "list_closes": "decklist deadline", "note": "RK9 notice"}
+                             "fees": "fees", "capacity": "capacity", "list_closes": "decklist deadline", "note": "RK9 notice"}
                     what = ", ".join(names[k] for k in changed)
                     send(f"🔔 <b>Registration update</b> ({what})\n\n" + card(ev, d))
         state["events"][ev["key"]] = snap
