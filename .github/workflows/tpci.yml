@@ -47,10 +47,10 @@ jobs:
           LIMIT: ${{ github.event.inputs.limit || '0' }}
           ONLY: ${{ github.event.inputs.only || '' }}
           MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 22 * * *' && 'online') || 'big' }}
-          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || vars.TPCI_LIVE == 'true') && '0' || '1' }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
         run: python scripts/tpci_post.py
       - name: Save posted state
-        if: ${{ github.event.inputs.run_mode == 'post' || vars.TPCI_LIVE == 'true' }}
+        if: ${{ github.event.inputs.run_mode == 'post' || github.event_name == 'schedule' }}
         run: |
           if [ -n "$(git status --porcelain state)" ]; then
             git config user.name "tpci-tracker"
@@ -60,7 +60,7 @@ jobs:
             git push
           fi
       - name: Publish dry-run previews
-        if: ${{ github.event.inputs.run_mode != 'post' && vars.TPCI_LIVE != 'true' }}
+        if: ${{ github.event.inputs.run_mode != 'post' && github.event_name != 'schedule' }}
         run: |
           mkdir -p previews
           cp out/*.png previews/ 2>/dev/null || true

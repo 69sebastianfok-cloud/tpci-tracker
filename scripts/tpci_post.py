@@ -204,7 +204,7 @@ def post_online(t, state):
 
 
 def run_online(state, limit=0):
-    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=2)
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
     posted = set(state["posted"])
     events = api("/tournaments", game=GAME, limit=200)
     candidates = []
