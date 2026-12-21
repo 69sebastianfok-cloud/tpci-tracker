@@ -210,10 +210,15 @@ def event_line(e):
         info.append(f"Lottery results {nice(d['lottery'])}")
     dr = d.get("deck_reg")
     if dr and dr.lower() not in ("no need", "-", ""):
-        shown = nice(dr) if re.match(r"\d{2}\.", dr) else html.escape(dr)
-        info.append(f"Deck reg {shown}")
-    if d.get("fee"):
-        info.append(html.escape(d["fee"]))
+        if re.match(r"\d{2}\.", dr):
+            info.append(f"Deck list due {nice(dr)}")
+        else:
+            info.append("Deck list required")
+    fee = (d.get("fee") or "").strip()
+    if fee:
+        if re.match(r"^\d", fee):
+            fee = "SGD" + fee
+        info.append("Fee " + html.escape(fee, quote=False))
     link = f'<a href="{SG}/event-search/{e["id"]}/">Register</a>'
     parts.append("  " + " · ".join(info + [link]))
     return "\n".join(parts)
@@ -235,7 +240,7 @@ def post_events(events, header):
                          key=lambda e: e["d"].get("start") or dt.datetime.max)
             if not reg:
                 continue
-            lines.append(f"📍 <i>{region}</i>")
+            lines.append(f"📍 <i>{region if region != 'Other' else 'Other / venue TBC'}</i>")
             lines += [event_line(e) for e in reg]
         blocks.append("\n".join(lines))
     send_chunks(header, blocks)
@@ -267,7 +272,7 @@ def list_news():
         href = a.get("href", "")
         title_el = a.select_one(".info-column-item-title")
         title = title_el.get_text(" ", strip=True) if title_el else a.get_text(" ", strip=True)
-        if href and title:
+        if href and title and "/sg/" in href and href not in {n["url"] for n in out}:
             out.append({"url": href, "title": title})
     print(f"news listed: {len(out)}")
     return out

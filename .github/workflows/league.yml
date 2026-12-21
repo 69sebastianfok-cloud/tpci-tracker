@@ -44,7 +44,8 @@ jobs:
         run: |
           git config user.name "tpci-tracker"
           git config user.email "tpci-tracker@users.noreply.github.com"
-          git add state/league.json previews/league_preview.txt 2>/dev/null || true
+          [ -f state/league.json ] && git add state/league.json
+          [ -f previews/league_preview.txt ] && git add previews/league_preview.txt
           if ! git diff --cached --quiet; then
             git commit -m "League tracker update"
             git pull --rebase -q origin main
