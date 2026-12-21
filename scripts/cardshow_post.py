@@ -332,7 +332,9 @@ def main():
         LOG.append(f"{url}: {len(got)} listings")
         for g in got:  # skip a show an earlier source already listed
             if any(g["start_date"] == f["start_date"] and (key_name(g["name"]) == key_name(f["name"])
-                   or key_name(g["name"])[:8] == key_name(f["name"])[:8]) for f in found):
+                   or key_name(g["name"])[:6] == key_name(f["name"])[:6]
+                   or (key_name(g["venue"])[:10] and key_name(g["venue"])[:10] == key_name(f["venue"])[:10]))
+                   for f in found):
                 continue
             found.append(g)
 
