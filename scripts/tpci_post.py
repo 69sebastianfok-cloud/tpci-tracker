@@ -79,18 +79,29 @@ def decklist_snap(url, path):
         browser = p.chromium.launch()
         page = browser.new_page(viewport={"width": 900, "height": 1200})
         page.goto(url, wait_until="networkidle")
-        button = page.get_by_role("button", name="Open as Image")
-        if button.count():
-            button.first.click()
+        opener = page.get_by_text("Open as Image", exact=True)
+        if opener.count():
+            try:
+                with page.context.expect_page(timeout=8000) as newp:
+                    opener.first.click()
+                page = newp.value
+                print(f"open-as-image opened new tab: {page.url[:120]}")
+            except Exception:
+                print("open-as-image stayed on the same page")
             page.wait_for_load_state("networkidle")
+            page.wait_for_timeout(2500)
+        else:
+            print("open-as-image control not found")
         found = page.evaluate("""() => {
             const main = document.querySelector('main') || document.body;
             const imgs = [...main.querySelectorAll('img')]
                 .filter(i => i.naturalWidth > 40 && !/flag|logo|icon|avatar|svg/i.test(i.src))
                 .filter(i => { const r = i.getBoundingClientRect(); return r.width > 30 && r.height > 40; });
-            if (imgs.length < 5) return {ok: false, n: imgs.length};
+            const big = imgs.filter(i => i.getBoundingClientRect().width > 300);
+            const use = imgs.length >= 5 ? imgs : big;
+            if (!use.length) return {ok: false, n: imgs.length, url: location.href.slice(0, 120)};
             let x0 = 1e9, y0 = 1e9, x1 = 0, y1 = 0;
-            for (const i of imgs) {
+            for (const i of use) {
                 const r = i.getBoundingClientRect();
                 x0 = Math.min(x0, r.left + scrollX); y0 = Math.min(y0, r.top + scrollY);
                 x1 = Math.max(x1, r.right + scrollX); y1 = Math.max(y1, r.bottom + scrollY);
