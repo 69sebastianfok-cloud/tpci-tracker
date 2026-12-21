@@ -86,25 +86,28 @@ def decklist_snap(url, path):
         found = page.evaluate("""() => {
             const main = document.querySelector('main') || document.body;
             const imgs = [...main.querySelectorAll('img')]
-                .filter(i => i.naturalWidth > 40 && !/flag|logo|icon|avatar|svg/i.test(i.src));
+                .filter(i => i.naturalWidth > 40 && !/flag|logo|icon|avatar|svg/i.test(i.src))
+                .filter(i => { const r = i.getBoundingClientRect(); return r.width > 30 && r.height > 40; });
             if (imgs.length < 5) return {ok: false, n: imgs.length};
-            let box = imgs[0];
-            while (box && !imgs.every(i => box.contains(i))) box = box.parentElement;
-            if (!box) return {ok: false, n: imgs.length};
-            box.setAttribute('data-tpci', '1');
-            const r = box.getBoundingClientRect();
-            return {ok: true, n: imgs.length, w: Math.round(r.width), h: Math.round(r.height)};
+            let x0 = 1e9, y0 = 1e9, x1 = 0, y1 = 0;
+            for (const i of imgs) {
+                const r = i.getBoundingClientRect();
+                x0 = Math.min(x0, r.left + scrollX); y0 = Math.min(y0, r.top + scrollY);
+                x1 = Math.max(x1, r.right + scrollX); y1 = Math.max(y1, r.bottom + scrollY);
+            }
+            const pad = 12;
+            return {ok: true, n: imgs.length, x: Math.max(0, x0 - pad), y: Math.max(0, y0 - pad),
+                    w: (x1 - x0) + 2 * pad, h: (y1 - y0) + 2 * pad};
         }""")
         ok = bool(found and found.get("ok"))
         print(f"grid capture {'ok' if ok else 'FALLBACK to full page'} {found}: {url}")
-        found = ok
-        if found:
-            page.locator('[data-tpci="1"]').screenshot(path=path)
+        if ok:
+            clip = {k: found[k] for k in ("x", "y", "w", "h")}
+            page.screenshot(path=path, full_page=True,
+                            clip={"x": clip["x"], "y": clip["y"], "width": clip["w"], "height": clip["h"]})
         else:
             page.screenshot(path=path, full_page=True)
         browser.close()
-    cropped = crop_to_dark_panel(path)
-    print(f"panel crop {'ok' if cropped else 'skipped'}: {path}")
 
 
 def crop_to_dark_panel(path):
