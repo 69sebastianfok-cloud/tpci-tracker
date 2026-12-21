@@ -1,0 +1,51 @@
+name: korea-tracker
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # every 15 min: Korean League details, registration open/close, lottery
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = post new/changed, seed = record only, digest = post all upcoming"
+        type: choice
+        options: [check, seed, digest]
+        default: check
+      run_mode:
+        description: "dry-run prints only; post sends to the group"
+        type: choice
+        options: [dry-run, post]
+        default: dry-run
+
+permissions:
+  contents: write
+
+concurrency:
+  group: korea-tracker
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - name: Run Korea tracker
+        env:
+          LEAGUE_BOT_TOKEN: ${{ secrets.LEAGUE_BOT_TOKEN }}
+          KOREA_THREAD_ID: "23583"
+          MODE: ${{ github.event.inputs.mode || 'check' }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || vars.KOREA_LIVE == 'true') && '0' || '1' }}
+        run: python scripts/korea_post.py
+      - name: Save state
+        run: |
+          git config user.name "tpci-tracker"
+          git config user.email "tpci-tracker@users.noreply.github.com"
+          [ -f state/korea.json ] && git add state/korea.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Korea tracker state"
+            git pull --rebase -q origin main
+            git push -q origin main
+          fi
