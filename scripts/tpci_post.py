@@ -275,6 +275,46 @@ def players_in(label, winner_name):
     return m.group(1) if m else "?"
 
 
+def labs_matchups(tid, winner, path):
+    """Screenshot the winner's matches table from Limitless Labs.
+
+    Route: tournament page -> Statistics tab -> the "phase 2 ... Limitless Labs" link ->
+    Labs standings -> click the winner's name -> screenshot the matches table.
+    Returns True when the screenshot was taken.
+    """
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page(viewport={"width": 1100, "height": 1200})
+        try:
+            page.goto(f"{SITE}/tournaments/{tid}", wait_until="networkidle")
+            stats = page.get_by_role("link", name="Statistics")
+            if stats.count():
+                stats.first.click()
+                page.wait_for_load_state("networkidle")
+            labs = page.locator('a[href*="labs.limitlesstcg.com"]')
+            if not labs.count():
+                print(f"labs link not found on {page.url}")
+                return False
+            href = labs.first.get_attribute("href")
+            print(f"labs link: {href}")
+            page.goto(href, wait_until="networkidle")
+            link = page.get_by_role("link", name=winner, exact=True)
+            if not link.count():
+                link = page.locator("table tbody tr").first.locator("a").first
+            link.first.click()
+            page.wait_for_load_state("networkidle")
+            page.wait_for_timeout(1500)
+            print(f"labs player page: {page.url}")
+            page.locator("table").first.screenshot(path=path)
+            return True
+        except Exception as e:
+            print(f"labs matchups failed: {e}")
+            return False
+        finally:
+            browser.close()
+
+
 def run_big(state, limit=0):
     posted = set(state["posted"])
     done = 0
@@ -298,7 +338,11 @@ def run_big(state, limit=0):
             f"{SITE}/tournaments/{tid}"
         )
         tg_send_photo(str(img), caption)
-        state["posted"].append(tid)
+        mimg = OUT / f"{tid}-matchups.png"
+        if labs_matchups(tid, winner, str(mimg)):
+            tg_send_photo(str(mimg), f"Matchups: {winner}")
+        if tid not in state["posted"]:
+            state["posted"].append(tid)
         done += 1
 
 
