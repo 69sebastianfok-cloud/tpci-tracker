@@ -3,33 +3,33 @@ Card-show tracker · 2026-12-22 · mode roundup · 4/4 pages read · 0 listings 
 Tracked list:
 
 Log:
-  AI reply not JSON (200, text/plain): 'OK\r\n'
+  AI reply not JSON from https://models.github.ai/inference/chat/completions (200, text/plain): 'OK\r\n'
   AI read failed for https://www.zayntcg.com/trade-shows: Expecting value: line 1 column 1 (char 0)
-  AI reply not JSON (200, text/plain): 'OK\r\n'
+  AI read failed for https://www.zayntcg.com/trade-shows: HTTPSConnectionPool(host='models.inference.ai.azure.com', port=443): Max retries exceeded with url: /chat/completions (Caused by NameResolutionError("HTTPSConnection(host='models.inference.ai.azure.com', port=443): Failed to resolve 'models.inference.ai.azure.com' ([Errno -2] Name or service not known)"))
+  AI reply not JSON from https://models.github.ai/inference/chat/completions (200, text/plain): 'OK\r\n'
   AI read failed for https://www.zayntcg.com/trade-shows: Expecting value: line 1 column 1 (char 0)
-  AI reply not JSON (200, text/plain): 'OK\r\n'
-  AI read failed for https://www.zayntcg.com/trade-shows: Expecting value: line 1 column 1 (char 0)
+  AI read failed for https://www.zayntcg.com/trade-shows: HTTPSConnectionPool(host='models.inference.ai.azure.com', port=443): Max retries exceeded with url: /chat/completions (Caused by NameResolutionError("HTTPSConnection(host='models.inference.ai.azure.com', port=443): Failed to resolve 'models.inference.ai.azure.com' ([Errno -2] Name or service not known)"))
   https://www.zayntcg.com/trade-shows: 11041 chars read, 0 shows; starts: 'Trade Shows — Singapore Pokémon TCG Events · ZaynTCG \nSkip to content Shop Trade Shows Releases Stream Hits Consign About Admin \nTrade Shows\nUpcoming Pokémon TC'
-  AI reply not JSON (200, text/plain): 'OK\r\n'
+  AI reply not JSON from https://models.github.ai/inference/chat/completions (200, text/plain): 'OK\r\n'
   AI read failed for https://thesmartlocal.com/read/card-shows-singapore/: Expecting value: line 1 column 1 (char 0)
-  AI reply not JSON (200, text/plain): 'OK\r\n'
+  AI read failed for https://thesmartlocal.com/read/card-shows-singapore/: HTTPSConnectionPool(host='models.inference.ai.azure.com', port=443): Max retries exceeded with url: /chat/completions (Caused by NameResolutionError("HTTPSConnection(host='models.inference.ai.azure.com', port=443): Failed to resolve 'models.inference.ai.azure.com' ([Errno -2] Name or service not known)"))
+  AI reply not JSON from https://models.github.ai/inference/chat/completions (200, text/plain): 'OK\r\n'
   AI read failed for https://thesmartlocal.com/read/card-shows-singapore/: Expecting value: line 1 column 1 (char 0)
-  AI reply not JSON (200, text/plain): 'OK\r\n'
-  AI read failed for https://thesmartlocal.com/read/card-shows-singapore/: Expecting value: line 1 column 1 (char 0)
+  AI read failed for https://thesmartlocal.com/read/card-shows-singapore/: HTTPSConnectionPool(host='models.inference.ai.azure.com', port=443): Max retries exceeded with url: /chat/completions (Caused by NameResolutionError("HTTPSConnection(host='models.inference.ai.azure.com', port=443): Failed to resolve 'models.inference.ai.azure.com' ([Errno -2] Name or service not known)"))
   https://thesmartlocal.com/read/card-shows-singapore/: 14000 chars read, 0 shows; starts: 'Structured event data:\n{"@context":"https:\\/\\/schema.org","@graph":[{"@type":"Article","@id":"https:\\/\\/thesmartlocal.com\\/read\\/card-shows-singapore\\/#article"'
-  AI reply not JSON (200, text/plain): 'OK\r\n'
+  AI reply not JSON from https://models.github.ai/inference/chat/completions (200, text/plain): 'OK\r\n'
   AI read failed for https://sgcardshow.com/: Expecting value: line 1 column 1 (char 0)
-  AI reply not JSON (200, text/plain): 'OK\r\n'
+  AI read failed for https://sgcardshow.com/: HTTPSConnectionPool(host='models.inference.ai.azure.com', port=443): Max retries exceeded with url: /chat/completions (Caused by NameResolutionError("HTTPSConnection(host='models.inference.ai.azure.com', port=443): Failed to resolve 'models.inference.ai.azure.com' ([Errno -2] Name or service not known)"))
+  AI reply not JSON from https://models.github.ai/inference/chat/completions (200, text/plain): 'OK\r\n'
   AI read failed for https://sgcardshow.com/: Expecting value: line 1 column 1 (char 0)
-  AI reply not JSON (200, text/plain): 'OK\r\n'
-  AI read failed for https://sgcardshow.com/: Expecting value: line 1 column 1 (char 0)
+  AI read failed for https://sgcardshow.com/: HTTPSConnectionPool(host='models.inference.ai.azure.com', port=443): Max retries exceeded with url: /chat/completions (Caused by NameResolutionError("HTTPSConnection(host='models.inference.ai.azure.com', port=443): Failed to resolve 'models.inference.ai.azure.com' ([Errno -2] Name or service not known)"))
   https://sgcardshow.com/: 7516 chars read, 0 shows; starts: 'Structured event data:\n{"@context":"https://schema.org","@type":"Event","name":"Singapore Card Show December 2026 (World Edition)","description":"The largest ca'
-  AI reply not JSON (200, text/plain): 'OK\r\n'
+  AI reply not JSON from https://models.github.ai/inference/chat/completions (200, text/plain): 'OK\r\n'
   AI read failed for https://tcgtalk.com/guides/singapore-pokemon-tradeshows-2026: Expecting value: line 1 column 1 (char 0)
-  AI reply not JSON (200, text/plain): 'OK\r\n'
+  AI read failed for https://tcgtalk.com/guides/singapore-pokemon-tradeshows-2026: HTTPSConnectionPool(host='models.inference.ai.azure.com', port=443): Max retries exceeded with url: /chat/completions (Caused by NameResolutionError("HTTPSConnection(host='models.inference.ai.azure.com', port=443): Failed to resolve 'models.inference.ai.azure.com' ([Errno -2] Name or service not known)"))
+  AI reply not JSON from https://models.github.ai/inference/chat/completions (200, text/plain): 'OK\r\n'
   AI read failed for https://tcgtalk.com/guides/singapore-pokemon-tradeshows-2026: Expecting value: line 1 column 1 (char 0)
-  AI reply not JSON (200, text/plain): 'OK\r\n'
-  AI read failed for https://tcgtalk.com/guides/singapore-pokemon-tradeshows-2026: Expecting value: line 1 column 1 (char 0)
+  AI read failed for https://tcgtalk.com/guides/singapore-pokemon-tradeshows-2026: HTTPSConnectionPool(host='models.inference.ai.azure.com', port=443): Max retries exceeded with url: /chat/completions (Caused by NameResolutionError("HTTPSConnection(host='models.inference.ai.azure.com', port=443): Failed to resolve 'models.inference.ai.azure.com' ([Errno -2] Name or service not known)"))
   https://tcgtalk.com/guides/singapore-pokemon-tradeshows-2026: 14000 chars read, 0 shows; starts: 'Structured event data:\n{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"T'
 
 🃏 Singapore Card Shows · week of Tue 22 Dec 2026
