@@ -41,8 +41,8 @@ US_WEST = {"seattle", "portland", "san francisco", "san jose", "sacramento", "lo
 FARES = {
     "AU": ("Australia", 600, 1000), "NZ": ("New Zealand", 800, 1300),
     "UK": ("UK", 1100, 1800), "GB": ("UK", 1100, 1800), "EU": ("Europe", 1100, 1800),
-    "US-W": ("US West Coast", 1300, 2000), "US": ("US (central / east)", 1500, 2400),
-    "CA-W": ("Canada West", 1300, 2000), "CA": ("Canada (east)", 1600, 2400),
+    "US-W": ("US West Coast", 1300, 2000), "US": ("US central/east", 1500, 2400),
+    "CA-W": ("Canada West", 1300, 2000), "CA": ("Canada east", 1600, 2400),
     "MX": ("Mexico", 1800, 2800), "LATAM": ("South America", 2000, 3200),
     "ZA": ("South Africa", 1100, 1800), "JP": ("Japan", 500, 900), "KR": ("Korea", 500, 900),
     "ASIA": ("Asia", 300, 800),
@@ -134,6 +134,8 @@ def upcoming():
         m = re.search(r"(Competitor registration.*)$", text)
         if m and not note:
             note = m[1]
+        if note.startswith(name):
+            note = note[len(name):].strip()
         events.append({"key": event_link.rsplit("/", 1)[-1], "name": name, "event_url": RK9 + event_link,
                        "tcg_url": RK9 + tcg if tcg else None, "location": loc,
                        "start": start.isoformat() if start else None,
