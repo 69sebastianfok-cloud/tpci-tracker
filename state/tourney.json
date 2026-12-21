@@ -59,6 +59,26 @@
       "list_closes": "February 19, 2027 7:30 AM GMT",
       "note": "Competitor registration will be divided into two waves at the following times: Wave 1: December 15 at 7:00 pm GMT Wave 2: December 16 at 9:00 am GMT",
       "start": "2027-02-19"
+    },
+    "pokemon-san-antonio-2027": {
+      "status": "See RK9",
+      "reg_opens": null,
+      "reg_closes": null,
+      "fees": null,
+      "capacity": null,
+      "list_closes": null,
+      "note": "Registration opens December 30 at 7:00 pm CST",
+      "start": "2027-02-26"
+    },
+    "pokemon-santiago-2027": {
+      "status": "See RK9",
+      "reg_opens": null,
+      "reg_closes": null,
+      "fees": null,
+      "capacity": null,
+      "list_closes": null,
+      "note": "Registration opens December 30 at 7:00 pm CLST",
+      "start": "2027-02-27"
     }
   }
 }
