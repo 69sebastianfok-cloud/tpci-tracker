@@ -28,7 +28,8 @@ SOURCES = [
     "https://sgcardshow.com/",
     "https://tcgtalk.com/guides/singapore-pokemon-tradeshows-2026",
 ]
-AI_URL = "https://models.github.ai/inference/chat/completions"
+AI_URLS = [("https://models.github.ai/inference/chat/completions", True),
+           ("https://models.inference.ai.azure.com/chat/completions", False)]
 AI_MODEL = os.environ.get("CARDSHOW_MODEL", "openai/gpt-4.1-mini")
 GH_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 TOKEN = os.environ.get("CARDSHOW_BOT_TOKEN", "")
@@ -144,11 +145,14 @@ def fetch(url):
 
 def extract(url, text, today, until):
     prompt = EXTRACT_PROMPT.format(today=today, until=until)
-    for attempt in range(3):
+    for attempt in range(4):
+        ai_url, prefixed = AI_URLS[attempt % 2]
+        model = AI_MODEL if prefixed else AI_MODEL.split("/")[-1]
         try:
-            r = requests.post(AI_URL, timeout=90, headers={
-                "Authorization": f"Bearer {GH_TOKEN}", "Content-Type": "application/json"}, json={
-                "model": AI_MODEL, "temperature": 0, "response_format": {"type": "json_object"},
+            r = requests.post(ai_url, timeout=90, allow_redirects=False, headers={
+                "Authorization": f"Bearer {GH_TOKEN}", "Content-Type": "application/json",
+                "Accept": "application/json", "X-GitHub-Api-Version": "2022-11-28"}, json={
+                "model": model, "temperature": 0, "response_format": {"type": "json_object"},
                 "messages": [{"role": "system", "content": prompt},
                              {"role": "user", "content": f"Page: {url}\n\n{text}"}]})
             if r.status_code == 429:
@@ -160,7 +164,7 @@ def extract(url, text, today, until):
             try:
                 content = r.json()["choices"][0]["message"]["content"] or ""
             except Exception:  # noqa: BLE001
-                LOG.append(f"AI reply not JSON ({r.status_code}, {r.headers.get('content-type')}): {r.text[:300]!r}")
+                LOG.append(f"AI reply not JSON from {ai_url} ({r.status_code}, {r.headers.get('content-type')}): {r.text[:300]!r}")
                 raise
             m = re.search(r"\{[\s\S]*\}", content)
             if not m:
