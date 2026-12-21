@@ -304,7 +304,7 @@ def card(ev, st):
     lines.append(f"👥 Capacity: {esc(ev.get('capacity')) if ev.get('capacity') else 'TBA'}")
     if ev.get("fee"):
         lines.append(f"💵 Entry fee: {'Free' if ev['fee'].strip() == '무료' else esc(ev['fee'])}")
-    lines.append("⚠️ <i>Non-Korean players must bring a Korean alien registration card (Korea residents only).</i>")
+    lines.append("⚠️ <b>Only Korean nationals or players with a Korean ARC (Alien Registration Card) can apply.</b>")
     lines.append("")
     lines.append(travel_block(ev))
     lines.append("")

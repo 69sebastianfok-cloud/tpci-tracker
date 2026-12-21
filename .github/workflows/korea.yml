@@ -37,7 +37,7 @@ jobs:
           LEAGUE_BOT_TOKEN: ${{ secrets.LEAGUE_BOT_TOKEN }}
           KOREA_THREAD_ID: "23583"
           MODE: ${{ github.event.inputs.mode || 'check' }}
-          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || vars.KOREA_LIVE == 'true') && '0' || '1' }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
         run: python scripts/korea_post.py
       - name: Save state
         run: |
