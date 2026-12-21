@@ -1,0 +1,38 @@
+{
+  "events": {
+    "kl2027-s3": {
+      "url": "",
+      "entry_from": "",
+      "entry_to": "",
+      "lottery": "",
+      "capacity": "",
+      "fee": "",
+      "start": "",
+      "venue": "",
+      "status": "Details not announced yet"
+    },
+    "kl2027-s4": {
+      "url": "",
+      "entry_from": "",
+      "entry_to": "",
+      "lottery": "",
+      "capacity": "",
+      "fee": "",
+      "start": "",
+      "venue": "",
+      "status": "Details not announced yet"
+    },
+    "kl2027-final": {
+      "url": "",
+      "entry_from": "",
+      "entry_to": "",
+      "lottery": "",
+      "capacity": "",
+      "fee": "",
+      "start": "",
+      "venue": "",
+      "status": "Details not announced yet"
+    }
+  },
+  "news": []
+}
