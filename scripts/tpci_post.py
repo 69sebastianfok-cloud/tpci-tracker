@@ -84,16 +84,20 @@ def decklist_snap(url, path):
             button.first.click()
             page.wait_for_load_state("networkidle")
         found = page.evaluate("""() => {
-            const imgs = [...document.querySelectorAll('img')]
-                .filter(i => i.naturalWidth > 40 && /card|cards|tcgplayer|limitless/i.test(i.src));
-            if (imgs.length < 5) return false;
+            const main = document.querySelector('main') || document.body;
+            const imgs = [...main.querySelectorAll('img')]
+                .filter(i => i.naturalWidth > 40 && !/flag|logo|icon|avatar|svg/i.test(i.src));
+            if (imgs.length < 5) return {ok: false, n: imgs.length};
             let box = imgs[0];
             while (box && !imgs.every(i => box.contains(i))) box = box.parentElement;
-            if (!box) return false;
+            if (!box) return {ok: false, n: imgs.length};
             box.setAttribute('data-tpci', '1');
-            return true;
+            const r = box.getBoundingClientRect();
+            return {ok: true, n: imgs.length, w: Math.round(r.width), h: Math.round(r.height)};
         }""")
-        print(f"grid capture {'ok' if found else 'FALLBACK to full page'}: {url}")
+        ok = bool(found and found.get("ok"))
+        print(f"grid capture {'ok' if ok else 'FALLBACK to full page'} {found}: {url}")
+        found = ok
         if found:
             page.locator('[data-tpci="1"]').screenshot(path=path)
         else:
