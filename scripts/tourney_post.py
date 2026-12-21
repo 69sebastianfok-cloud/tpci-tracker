@@ -345,21 +345,27 @@ def main():
             cards.append(card(ev, d))
         elif MODE == "check":
             if old is None:
-                send(card(ev, d, "🆕"))
+                banner = "✅ <b><u>REGISTRATION OPEN</u></b>\n\n" if d.get("status") == "Open" else ""
+                send(banner + card(ev, d, "🆕"))
             else:
                 changed = [k for k in WATCH if (old.get(k) or "") != (snap.get(k) or "")]
                 new_status = snap.get("status")
-                if "status" in changed and new_status in ("Closed", "Sold out", "Waitlist"):
-                    icon, word = {"Closed": ("🔒", "Registration closed"), "Sold out": ("🚫", "Sold out"),
-                                  "Waitlist": ("⏳", "Waitlist only")}[new_status]
-                    msg = (f"{icon} <b>{word}</b>: {esc(ev['name'])}\n"
-                           f"📅 {date_range(ev)} · 📍 {esc(ev['location'] or 'TBC')}")
-                    if d.get("reg_closes"):
-                        msg += f"\nClosed {esc(d['reg_closes'])}" if new_status == "Closed" else ""
-                    if ev.get("tcg_url"):
-                        msg += f'\n🔗 <a href="{ev["tcg_url"]}">RK9 page</a>'
+                if "status" in changed and new_status in ("Closed", "Sold out", "Waitlist", "Open"):
+                    icon, word = {"Closed": ("🔒", "REGISTRATION CLOSED"), "Sold out": ("🚫", "SOLD OUT"),
+                                  "Waitlist": ("⏳", "WAITLIST ONLY"),
+                                  "Open": ("✅", "REGISTRATION NOW OPEN")}[new_status]
+                    if new_status == "Open":
+                        msg = f"{icon} <b><u>{word}</u></b>\n\n" + card(ev, d)
+                    else:
+                        msg = (f"{icon} <b><u>{word}</u></b>: {esc(ev['name'])}\n"
+                               f"📅 {date_range(ev)} · 📍 {esc(ev['location'] or 'TBC')}")
+                        if new_status == "Closed" and d.get("reg_closes"):
+                            msg += f"\nClosed {esc(d['reg_closes'])}"
+                        if ev.get("tcg_url"):
+                            msg += f'\n🔗 <a href="{ev["tcg_url"]}">RK9 page</a>'
                     send(msg)
-                    changed = [k for k in changed if k != "status"]
+                    # the open alert already carries the full card, so skip a second update
+                    changed = [] if new_status == "Open" else [k for k in changed if k != "status"]
                 if changed:
                     names = {"status": "status", "reg_opens": "opening date", "reg_closes": "closing date",
                              "fees": "fees", "capacity": "capacity", "list_closes": "decklist deadline", "note": "RK9 notice"}
