@@ -1,0 +1,56 @@
+name: cardshow-tracker
+
+# Not on a schedule yet: dry runs only until the trial is approved.
+# A push that changes the script runs a dry-run roundup and saves it to previews/cardshow_preview.txt.
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/cardshow_post.py", ".github/workflows/cardshow.yml"]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto = roundup Mondays / updates otherwise, roundup, updates, seed = record only"
+        type: choice
+        options: [auto, roundup, updates, seed]
+        default: roundup
+      run_mode:
+        description: "dry-run prints only; post sends to the group"
+        type: choice
+        options: [dry-run, post]
+        default: dry-run
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: cardshow-tracker
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Run card-show tracker
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CARDSHOW_BOT_TOKEN: ${{ secrets.CARDSHOW_BOT_TOKEN }}
+          CARDSHOW_THREAD_ID: ${{ vars.CARDSHOW_THREAD_ID }}
+          MODE: ${{ github.event.inputs.mode || 'roundup' }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
+        run: python scripts/cardshow_post.py
+      - name: Save state and preview
+        run: |
+          git config user.name "tpci-tracker"
+          git config user.email "tpci-tracker@users.noreply.github.com"
+          for f in state/cardshow.json previews/cardshow_preview.txt; do [ -f "$f" ] && git add "$f"; done
+          if ! git diff --cached --quiet; then
+            git commit -m "Card-show tracker state/preview"
+            git pull --rebase -q origin main
+            git push -q origin main
+          fi
