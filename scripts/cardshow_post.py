@@ -39,6 +39,7 @@ DRY = os.environ.get("DRY_RUN", "1") != "0"
 MODE = os.environ.get("MODE", "auto")
 STATE = Path("state/cardshow.json")
 PREVIEW = Path("previews/cardshow_preview.txt")
+LOG = []
 SGT = dt.timezone(dt.timedelta(hours=8))
 PAGE_MAX = 14000          # characters of page text per AI call (free tier allows ~8k tokens in)
 ANNOUNCE_WITHIN_DAYS = 13
@@ -137,7 +138,7 @@ def fetch(url):
         r.raise_for_status()
         return page_text(r.text)
     except Exception as e:  # noqa: BLE001
-        print(f"  ! could not read {url}: {e}")
+        print(f"  ! could not read {url}: {e}"); LOG.append(f"could not read {url}: {e}")
         return ""
 
 
@@ -153,6 +154,8 @@ def extract(url, text, today, until):
             if r.status_code == 429:
                 time.sleep(20 * (attempt + 1))
                 continue
+            if r.status_code >= 400:
+                LOG.append(f"AI {r.status_code} for {url}: {r.text[:300]}")
             r.raise_for_status()
             content = r.json()["choices"][0]["message"]["content"]
             shows = json.loads(content).get("shows", [])
@@ -160,7 +163,7 @@ def extract(url, text, today, until):
                 s["url"] = url
             return shows
         except Exception as e:  # noqa: BLE001
-            print(f"  ! AI read failed for {url} (try {attempt + 1}): {e}")
+            print(f"  ! AI read failed for {url} (try {attempt + 1}): {e}"); LOG.append(f"AI read failed for {url}: {e}")
             time.sleep(5)
     return []
 
@@ -264,6 +267,7 @@ def main():
         pages_read += 1
         got = extract(url, text, today, track_until)
         print(f"  {url}: {len(text)} chars, {len(got)} shows")
+        LOG.append(f"{url}: {len(text)} chars read, {len(got)} shows; starts: {text[:160]!r}")
         found += got
 
     known = {k: v for k, v in state["shows"].items() if v["end"] >= today and not NOT_A_SHOW.search(v["name"])}
@@ -339,6 +343,7 @@ def main():
         summary.append("New: " + ", ".join(f"{s['name']} ({s['start']})" for s in added))
     for s, c in changed:
         summary.append(f"Changed: {s['name']}: " + "; ".join(f"{f} {b} → {a}" for f, b, a in c))
+    summary += ["", "Log:"] + [f"  {x}" for x in LOG]
     report = "\n".join(summary) + "\n\n" + "\n\n----- post -----\n\n".join(messages)
     print(report)
 
