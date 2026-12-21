@@ -11,7 +11,7 @@ on:
       mode:
         description: "online = daily consolidation, big = new big tournaments"
         type: choice
-        options: [online, big]
+        options: [online, big, seed]
         default: online
       run_mode:
         description: "dry-run prints only; post sends to the group"

@@ -105,6 +105,7 @@ def format_decklist(dl):
 def matchups(tid, winner_id, names, decks):
     rows = api(f"/tournaments/{tid}/pairings")
     out = []
+    counts = {}
     for m in sorted(rows, key=lambda m: (m.get("phase", 0), m.get("round", 0))):
         p1, p2 = str(m.get("player1")), str(m.get("player2") or "")
         if winner_id not in (p1, p2) or not p2:
@@ -112,7 +113,9 @@ def matchups(tid, winner_id, names, decks):
         opp = p2 if p1 == winner_id else p1
         w = str(m.get("winner"))
         res = "W" if w == winner_id else ("T" if w == "0" else "L")
-        label = f"P{m.get('phase')} R{m.get('round')}"
+        phase = m.get("phase", 1)
+        counts[phase] = counts.get(phase, 0) + 1
+        label = f"Swiss {counts[phase]}" if phase == 1 else f"Top cut {counts[phase]}"
         out.append(f"{label}: {res} vs {decks.get(opp, 'Unknown')} ({names.get(opp, '?')})")
     return out
 
@@ -195,9 +198,26 @@ def run_big(state):
         state["posted"].append(tid)
 
 
+def seed_big(state):
+    """Mark every current big-tournament result as seen, without posting anything."""
+    html = requests.get(f"{SITE}/tournaments?game=POKEMON", timeout=60).text
+    seen = set(state["posted"])
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
+        link = re.search(r'href="/tournaments/(\d+)', row)
+        label = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", row)).strip()
+        if link and any(k in label for k in BIG_KEYWORDS):
+            seen.add(link.group(1))
+    state["posted"] = sorted(seen)
+    print(f"seeded {len(state['posted'])} existing results without posting")
+
+
 def main():
     state = load_state()
     print(f"mode={MODE} dry_run={DRY}")
+    if MODE == "seed":
+        seed_big(state)
+        save_state(state)
+        return 0
     if MODE == "big":
         run_big(state)
     else:
