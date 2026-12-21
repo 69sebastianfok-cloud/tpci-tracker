@@ -199,33 +199,30 @@ def event_line(e):
     when = d.get("start")
     head = (when.strftime("%a %-d %b, ") + when.strftime("%-I:%M%p").lower()) if when else "Date TBC"
     sub = re.sub(r"^\d{4}-\d{2}\s+Singapore\s+", "", e["title"])
-    division = ""
     m = re.search(r"(All Ages|Masters|Senior|Junior) Division", sub)
-    if m:
-        division = f" · {m[1]}"
-    parts = [f"• <b>{html.escape(head)}</b> · {html.escape(d.get('store') or e['store'] or 'TBC', quote=False)}{division}"]
-    info = []
+    division = f" ({m[1]})" if m else ""
+    store = html.escape(d.get("store") or e["store"] or "TBC", quote=False)
+    lines = [f"🗓 <b>{html.escape(head)}</b>{division}", f"🏪 {store}"]
     if d.get("reg_close"):
-        info.append(f"Reg closes {nice(d['reg_close'])}")
+        lines.append(f"📝 Reg closes {nice(d['reg_close'])}")
     if d.get("lottery"):
-        info.append(f"Lottery results {nice(d['lottery'])}")
+        lines.append(f"🎲 Lottery results {nice(d['lottery'])}")
     dr = d.get("deck_reg")
     if dr and dr.lower() not in ("no need", "-", ""):
-        if re.match(r"\d{2}\.", dr):
-            info.append(f"Deck list due {nice(dr)}")
-        else:
-            info.append("Deck list required")
+        lines.append(f"🗂 Deck list due {nice(dr)}" if re.match(r"\d{2}\.", dr) else "🗂 Deck list required")
+    extra = []
     cap = re.sub(r"\s*people\s*$", "", (d.get("capacity") or "").strip(), flags=re.I)
     if cap and cap not in ("-", "0"):
-        info.append(f"Cap {html.escape(cap, quote=False)} players" if cap.isdigit() else f"Cap {html.escape(cap, quote=False)}")
+        extra.append(f"👥 {html.escape(cap, quote=False)} players" if cap.isdigit() else f"👥 {html.escape(cap, quote=False)}")
     fee = (d.get("fee") or "").strip()
     if fee:
         if re.match(r"^\d", fee):
             fee = "SGD" + fee
-        info.append("Fee " + html.escape(fee, quote=False))
-    link = f'<a href="{SG}/event-search/{e["id"]}/">Register</a>'
-    parts.append("  " + " · ".join(info + [link]))
-    return "\n".join(parts)
+        extra.append("💵 " + html.escape(fee, quote=False))
+    if extra:
+        lines.append("   ".join(extra))
+    lines.append(f'🔗 <a href="{SG}/event-search/{e["id"]}/">Register here</a>')
+    return "\n".join(lines)
 
 
 def post_events(events, header):
@@ -238,14 +235,14 @@ def post_events(events, header):
         evs = by_league.get(label)
         if not evs:
             continue
-        lines = [f"<b>{html.escape(label, quote=False)}</b>"]
+        lines = [f"━━━━━━━━━━━━━━\n<b>{html.escape(label, quote=False)}</b>"]
         for region in REGIONS:
             reg = sorted([e for e in evs if e["d"].get("region") == region],
                          key=lambda e: e["d"].get("start") or dt.datetime.max)
             if not reg:
                 continue
-            lines.append(f"📍 <i>{region if region != 'Other' else 'Other / venue TBC'}</i>")
-            lines += [event_line(e) for e in reg]
+            lines.append(f"\n📍 <b><i>{region if region != 'Other' else 'Other / venue TBC'}</i></b>")
+            lines += ["\n" + event_line(e) for e in reg]
         blocks.append("\n".join(lines))
     send_chunks(header, blocks)
 
