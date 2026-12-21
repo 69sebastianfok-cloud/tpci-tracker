@@ -103,6 +103,41 @@ def decklist_snap(url, path):
         else:
             page.screenshot(path=path, full_page=True)
         browser.close()
+    cropped = crop_to_dark_panel(path)
+    print(f"panel crop {'ok' if cropped else 'skipped'}: {path}")
+
+
+def crop_to_dark_panel(path):
+    """Crop a screenshot to the dark panel behind the cards.
+
+    Finds the longest run of mostly-dark rows (the panel), then the longest run of
+    mostly-dark columns inside it, and keeps only that rectangle. This drops the page
+    header and footer and keeps the black border around the cards.
+    """
+    import numpy as np
+    from PIL import Image
+    img = Image.open(path).convert("RGB")
+    dark = np.asarray(img).max(axis=2) < 60
+
+    def longest_run(mask):
+        best, start, cur = (0, 0), None, 0
+        for i, v in enumerate(mask):
+            if v and start is None:
+                start = i
+            if not v and start is not None:
+                if i - start > best[1] - best[0]:
+                    best = (start, i)
+                start = None
+        if start is not None and len(mask) - start > best[1] - best[0]:
+            best = (start, len(mask))
+        return best
+
+    r0, r1 = longest_run(dark.mean(axis=1) > 0.5)
+    c0, c1 = longest_run(dark[r0:r1].mean(axis=0) > 0.5)
+    if r1 - r0 < 50 or c1 - c0 < 50:
+        return False
+    img.crop((c0, r0, c1, r1)).save(path)
+    return True
 
 
 def deck_name(entry):

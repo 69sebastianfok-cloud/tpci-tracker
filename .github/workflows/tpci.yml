@@ -35,7 +35,7 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: |
-          pip install requests playwright
+          pip install requests playwright pillow numpy
           python -m playwright install --with-deps chromium
       - name: Run tracker
         env:
