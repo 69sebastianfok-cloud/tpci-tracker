@@ -184,11 +184,13 @@ def tcg_details(url):
     m = re.search(r"\(([A-Za-z]+/[A-Za-z_]+)\)", text)
     d["tz"] = m[1] if m else ""
     low = text.lower()
+    closed_at = close_time(d["reg_closes"])
+    past_close = closed_at is not None and dt.datetime.now(dt.timezone.utc) > closed_at
     if "sold out" in low:
         status = "Sold out"
     elif "waitlist" in low or "wait list" in low:
         status = "Waitlist"
-    elif "registration is closed" in low or "registration closed" in low:
+    elif past_close or "registration is closed" in low or "registration closed" in low:
         status = "Closed"
     elif "go to registration" in low:
         status = "Open"
@@ -198,6 +200,25 @@ def tcg_details(url):
         status = "See RK9"
     d["status"] = status
     return d
+
+
+TZ_OFFSETS = {"GMT": 0, "UTC": 0, "BST": 1, "WET": 0, "WEST": 1, "CET": 1, "CEST": 2, "EET": 2, "EEST": 3,
+              "EST": -5, "EDT": -4, "CST": -6, "CDT": -5, "MST": -7, "MDT": -6, "PST": -8, "PDT": -7,
+              "AKST": -9, "HST": -10, "AEST": 10, "AEDT": 11, "ACST": 9.5, "ACDT": 10.5, "AWST": 8,
+              "NZST": 12, "NZDT": 13, "BRT": -3, "ART": -3, "CLT": -4, "CLST": -3, "SGT": 8, "JST": 9, "KST": 9}
+
+
+def close_time(s):
+    """'January 13, 2027 11:59 PM EST' -> aware UTC datetime (None if unparseable)."""
+    m = re.search(r"([A-Z][a-z]+ \d{1,2}, \d{4})\s+(\d{1,2}:\d{2} [AP]M)\s*([A-Z]{2,5})?", s or "")
+    if not m:
+        return None
+    try:
+        local = dt.datetime.strptime(f"{m[1]} {m[2]}", "%B %d, %Y %I:%M %p")
+    except ValueError:
+        return None
+    off = TZ_OFFSETS.get(m[3] or "", -12)  # unknown zone: assume the latest one on earth
+    return (local - dt.timedelta(hours=off)).replace(tzinfo=dt.timezone.utc)
 
 
 # ---------- airfare ----------
@@ -327,6 +348,18 @@ def main():
                 send(card(ev, d, "🆕"))
             else:
                 changed = [k for k in WATCH if (old.get(k) or "") != (snap.get(k) or "")]
+                new_status = snap.get("status")
+                if "status" in changed and new_status in ("Closed", "Sold out", "Waitlist"):
+                    icon, word = {"Closed": ("🔒", "Registration closed"), "Sold out": ("🚫", "Sold out"),
+                                  "Waitlist": ("⏳", "Waitlist only")}[new_status]
+                    msg = (f"{icon} <b>{word}</b>: {esc(ev['name'])}\n"
+                           f"📅 {date_range(ev)} · 📍 {esc(ev['location'] or 'TBC')}")
+                    if d.get("reg_closes"):
+                        msg += f"\nClosed {esc(d['reg_closes'])}" if new_status == "Closed" else ""
+                    if ev.get("tcg_url"):
+                        msg += f'\n🔗 <a href="{ev["tcg_url"]}">RK9 page</a>'
+                    send(msg)
+                    changed = [k for k in changed if k != "status"]
                 if changed:
                     names = {"status": "status", "reg_opens": "opening date", "reg_closes": "closing date",
                              "fees": "fees", "capacity": "capacity", "list_closes": "decklist deadline", "note": "RK9 notice"}
