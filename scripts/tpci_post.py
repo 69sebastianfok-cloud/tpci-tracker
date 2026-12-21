@@ -198,7 +198,9 @@ def post_online(t, state):
     )
     tg_send_photo(str(deck_img), caption)
     tg_send_photo(str(match_img), f"Matchups: {winner.get('name', handle)}")
-    state["posted"].append(tid)
+    if tid not in state["posted"]:
+        if tid not in state["posted"]:
+            state["posted"].append(tid)
 
 
 def run_online(state, limit=0):
@@ -217,6 +219,9 @@ def run_online(state, limit=0):
             continue
         if when >= cutoff:
             candidates.append(t)
+    only = os.environ.get("ONLY", "").strip()
+    if only:
+        candidates = [t for t in events if str(t["id"]) == only]
     print(f"online: {len(candidates)} candidate events above {MIN_PLAYERS - 1} players")
     for n, t in enumerate(candidates):
         if limit and n >= limit:
@@ -273,8 +278,12 @@ def players_in(label, winner_name):
 def run_big(state, limit=0):
     posted = set(state["posted"])
     done = 0
+    only = os.environ.get("ONLY", "").strip()
     for tid, label in big_rows():
-        if tid in posted:
+        if only:
+            if tid != only:
+                continue
+        elif tid in posted:
             continue
         if limit and done >= limit:
             break

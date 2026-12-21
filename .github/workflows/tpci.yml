@@ -21,6 +21,9 @@ on:
         type: choice
         options: [dry-run, post]
         default: dry-run
+      only:
+        description: "Optional: repost just this tournament id"
+        default: ""
 
 permissions:
   contents: write
@@ -42,6 +45,7 @@ jobs:
           TPCI_BOT_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
           TPCI_THREAD_ID: "23449"
           LIMIT: ${{ github.event.inputs.limit || '0' }}
+          ONLY: ${{ github.event.inputs.only || '' }}
           MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 22 * * *' && 'online') || 'big' }}
           DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || vars.TPCI_LIVE == 'true') && '0' || '1' }}
         run: python scripts/tpci_post.py
