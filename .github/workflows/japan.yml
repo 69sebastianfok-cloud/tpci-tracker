@@ -37,7 +37,7 @@ jobs:
           LEAGUE_BOT_TOKEN: ${{ secrets.LEAGUE_BOT_TOKEN }}
           JAPAN_THREAD_ID: "14938"
           MODE: ${{ github.event.inputs.mode || 'check' }}
-          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || vars.JAPAN_LIVE == 'true') && '0' || '1' }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
         run: python scripts/japan_post.py
       - name: Save state
         run: |
