@@ -1,0 +1,64 @@
+{
+  "events": {
+    "pokemon-atlanta-2027": {
+      "status": "Open",
+      "reg_opens": "",
+      "reg_closes": "January 13, 2027 11:59 PM EST",
+      "fees": "Junior $40.00 · Senior $40.00 · Masters $80.00",
+      "capacity": "",
+      "list_closes": "January 16, 2027 7:30 AM EST",
+      "note": "",
+      "start": "2027-01-15"
+    },
+    "pokemon-sydney-2027": {
+      "status": "Open",
+      "reg_opens": "",
+      "reg_closes": "January 13, 2027 11:59 PM AEDT",
+      "fees": "Junior A$45.00 · Senior A$45.00 · Masters A$55.00",
+      "capacity": "",
+      "list_closes": "January 16, 2027 7:30 AM AEDT",
+      "note": "",
+      "start": "2027-01-16"
+    },
+    "pokemon-merida-2027": {
+      "status": "Open",
+      "reg_opens": "",
+      "reg_closes": "January 20, 2027 11:59 PM CST",
+      "fees": "Junior MX$800.00 · Senior MX$800.00 · Masters MX$1,300.00",
+      "capacity": "",
+      "list_closes": "January 23, 2027 7:30 AM CST",
+      "note": "",
+      "start": "2027-01-23"
+    },
+    "pokemon-birmingham-2027": {
+      "status": "Open",
+      "reg_opens": "",
+      "reg_closes": "January 27, 2027 11:59 PM GMT",
+      "fees": "Junior £40.00 · Senior £40.00 · Masters £70.00",
+      "capacity": "",
+      "list_closes": "January 30, 2027 7:30 AM GMT",
+      "note": "",
+      "start": "2027-01-30"
+    },
+    "pokemon-seattle-2027": {
+      "status": "Open",
+      "reg_opens": "",
+      "reg_closes": "February 3, 2027 11:59 PM PST",
+      "fees": "Junior $40.00 · Senior $40.00 · Masters $80.00",
+      "capacity": "",
+      "list_closes": "February 6, 2027 7:30 AM PST",
+      "note": "",
+      "start": "2027-02-05"
+    },
+    "pokemon-euic-2027": {
+      "status": "Open",
+      "reg_opens": "",
+      "reg_closes": "February 14, 2027 11:59 PM GMT",
+      "fees": "Junior £40.00 · Senior £40.00 · Masters £90.00",
+      "capacity": "",
+      "list_closes": "February 19, 2027 7:30 AM GMT",
+      "note": "Competitor registration will be divided into two waves at the following times: Wave 1: December 15 at 7:00 pm GMT Wave 2: December 16 at 9:00 am GMT",
+      "start": "2027-02-19"
+    }
+  }
+}
