@@ -1,7 +1,7 @@
 """Singapore card-show tracker (GitHub version of the Zapier "Singapore Card Tradeshow Notifier").
 
-Reads the Singapore card-show listing pages, has a free GitHub Models AI pull out each show
-(name, dates, hours, venue, admission), keeps the list in state/cardshow.json and posts:
+Reads the Singapore card-show listing pages directly, with no AI: the schema.org event data on
+sgcardshow.com and tcgtalk.com, and the ZaynTCG trade-show list (name, dates, hours, venue), keeps the list in state/cardshow.json and posts:
   * Mondays: a roundup of this week's shows, grouped by region
   * other days: only newly announced shows (starting within 2 weeks) and date/time/venue changes
 
@@ -24,14 +24,9 @@ import requests
 
 SOURCES = [
     "https://www.zayntcg.com/trade-shows",
-    "https://thesmartlocal.com/read/card-shows-singapore/",
     "https://sgcardshow.com/",
     "https://tcgtalk.com/guides/singapore-pokemon-tradeshows-2026",
 ]
-AI_URLS = [("https://models.github.ai/inference/chat/completions", True),
-           ("https://models.inference.ai.azure.com/chat/completions", False)]
-AI_MODEL = os.environ.get("CARDSHOW_MODEL", "openai/gpt-4.1-mini")
-GH_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 TOKEN = os.environ.get("CARDSHOW_BOT_TOKEN", "")
 CHAT_ID = os.environ.get("CARDSHOW_CHAT_ID", "-1002721945854")
 THREAD_ID = os.environ.get("CARDSHOW_THREAD_ID", "")
@@ -42,7 +37,7 @@ STATE = Path("state/cardshow.json")
 PREVIEW = Path("previews/cardshow_preview.txt")
 LOG = []
 SGT = dt.timezone(dt.timedelta(hours=8))
-PAGE_MAX = 14000          # characters of page text per AI call (free tier allows ~8k tokens in)
+PAGE_MAX = 400000
 ANNOUNCE_WITHIN_DAYS = 13
 TRACK_WITHIN_DAYS = 70
 TEXT_MAX = 4000
@@ -60,20 +55,6 @@ KEYWORDS = [
     ("East", ["singapore expo", "expo hall", "changi", "tampines", "bedok", "pasir ris", "east coast", "simei", "eastpoint", "jewel", "katong", "parkway parade", "marine parade", "kembangan", "eunos"]),
     ("Central", ["orchard", "scape", "suntec", "raffles", "marina", "outram", "tan boon liat", "kallang", "pico", "aperia", "centrepoint", "far east plaza", "scotts", "city square", "kitchener", "bugis", "beach road", "concourse", "junction 8", "bishan", "macpherson", "grantral", "paya lebar", "novena", "toa payoh", "chinatown", "dhoby", "plaza singapura", "funan", "peninsula", "sim lim", "tanjong pagar", "queenstown", "bukit timah", "geylang", "balestier", "little india", "clarke quay", "somerset", "tiong bahru", "redhill", "farrer"]),
 ]
-
-EXTRACT_PROMPT = """You read one Singapore card-show listing page and list the trading card shows on it.
-Today is {today}. Return JSON only: {{"shows": [ ... ]}}. Each show:
-{{"name": "...", "start_date": "YYYY-MM-DD", "end_date": "YYYY-MM-DD", "hours": "11am–9pm or empty",
- "venue": "venue and hall/unit or empty", "admission": "Free entry / Tickets from $25 / empty",
- "region": "Central|North|North-East|East|West|South or empty"}}
-Rules:
-- Only card shows, card conventions, TCG tradeshows and trade fairs held in Singapore (any card game).
-- Leave out tournaments and competitive events (championships, regionals, leagues, cups, pre-releases).
-- Leave out events whose last day is before today, and events starting after {until}.
-- Only include an event when the page states its dates. Never guess dates, hours or venues.
-- A series with several separate weekends: one item per weekend.
-- Hours as "11am–9pm"; if days differ, "Sat 11am–9pm, Sun 11am–8pm".
-If the page lists none, return {{"shows": []}}."""
 
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -133,54 +114,121 @@ def page_text(raw):
     return text[:PAGE_MAX]
 
 
-RAW = []
+MON = {m: i + 1 for i, m in enumerate(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"])}
 
 
-def fetch(url):
+def fetch_raw(url):
     try:
         r = requests.get(url, headers=HEADERS, timeout=30)
         r.raise_for_status()
-        RAW.append(f"===== {url} =====\n" + "\n".join(re.findall(r"<script[^>]*application/ld\+json[^>]*>([\s\S]*?)</script>", r.text, re.I)) + "\n----- text -----\n" + page_text(r.text.replace("application/ld+json", "x"))[:9000])
-        return page_text(r.text)
+        if r.encoding in (None, "ISO-8859-1"):
+            r.encoding = "utf-8"
+        return r.text
     except Exception as e:  # noqa: BLE001
-        print(f"  ! could not read {url}: {e}"); LOG.append(f"could not read {url}: {e}")
+        LOG.append(f"could not read {url}: {e}")
         return ""
 
 
-def extract(url, text, today, until):
-    prompt = EXTRACT_PROMPT.format(today=today, until=until)
-    for attempt in range(4):
-        ai_url, prefixed = AI_URLS[attempt % 2]
-        model = AI_MODEL if prefixed else AI_MODEL.split("/")[-1]
+def guess_year(month, day, today):
+    t = d(today)
+    for y in (t.year - 1, t.year, t.year + 1):
         try:
-            r = requests.post(ai_url, timeout=90, allow_redirects=False, headers={
-                "Authorization": f"Bearer {GH_TOKEN}", "Content-Type": "application/json",
-                "Accept": "application/json", "X-GitHub-Api-Version": "2022-11-28"}, json={
-                "model": model, "temperature": 0, "response_format": {"type": "json_object"},
-                "messages": [{"role": "system", "content": prompt},
-                             {"role": "user", "content": f"Page: {url}\n\n{text}"}]})
-            if r.status_code == 429:
-                time.sleep(20 * (attempt + 1))
-                continue
-            if r.status_code >= 400:
-                LOG.append(f"AI {r.status_code} for {url}: {r.text[:300]}")
-            r.raise_for_status()
+            x = dt.date(y, month, day)
+        except ValueError:
+            continue
+        if -60 <= (x - t).days < 300:
+            return y
+    return t.year
+
+
+def fmt_time(t):
+    ap = "am" if t.hour < 12 else "pm"
+    h12 = t.hour % 12 or 12
+    return f"{h12}{':%02d' % t.minute if t.minute else ''}{ap}"
+
+
+def fmt_hours(raw):
+    return re.sub(r"\s+", "", raw).replace("nn", "pm").replace("-", "–")
+
+
+def from_ld(url, raw):
+    """schema.org Event entries (sgcardshow.com, tcgtalk.com)."""
+    out = []
+
+    def walk(o):
+        if isinstance(o, dict):
+            t = o.get("@type")
+            t = t if isinstance(t, list) else [t]
+            if any(isinstance(x, str) and x.endswith("Event") for x in t) and o.get("startDate"):
+                out.append(o)
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    for blob in re.findall(r"<script[^>]*application/ld\+json[^>]*>([\s\S]*?)</script>", raw, re.I):
+        try:
+            walk(json.loads(blob))
+        except Exception:  # noqa: BLE001
+            continue
+    shows = []
+    for e in out:
+        try:
+            a = dt.datetime.fromisoformat(e["startDate"].replace("Z", "+00:00"))
+            b = dt.datetime.fromisoformat((e.get("endDate") or e["startDate"]).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        loc = e.get("location") or {}
+        loc = loc[0] if isinstance(loc, list) and loc else loc
+        venue = loc.get("name", "") if isinstance(loc, dict) else str(loc)
+        addr = loc.get("address", "") if isinstance(loc, dict) else ""
+        if isinstance(addr, dict):
+            addr = addr.get("streetAddress", "")
+        hours = f"{fmt_time(a)}–{fmt_time(b)}" if "T" in e["startDate"] and (a.hour or a.minute) else ""
+        offers = e.get("offers") or []
+        offers = offers if isinstance(offers, list) else [offers]
+        prices = []
+        for o in offers:
             try:
-                content = r.json()["choices"][0]["message"]["content"] or ""
-            except Exception:  # noqa: BLE001
-                LOG.append(f"AI reply not JSON from {ai_url} ({r.status_code}, {r.headers.get('content-type')}): {r.text[:300]!r}")
-                raise
-            m = re.search(r"\{[\s\S]*\}", content)
-            if not m:
-                LOG.append(f"AI content had no JSON: {content[:300]!r}")
-            shows = json.loads(m.group(0) if m else content).get("shows", [])
-            for s in shows:
-                s["url"] = url
-            return shows
-        except Exception as e:  # noqa: BLE001
-            print(f"  ! AI read failed for {url} (try {attempt + 1}): {e}"); LOG.append(f"AI read failed for {url}: {e}")
-            time.sleep(5)
-    return []
+                prices.append(float(o.get("price")))
+            except (TypeError, ValueError, AttributeError):
+                pass
+        admission = "Free entry" if prices and min(prices) == 0 else (f"Tickets from ${min(prices):g}" if prices else "")
+        shows.append({"name": html.unescape(e.get("name", "")).strip(), "start_date": a.date().isoformat(),
+                      "end_date": b.date().isoformat(), "hours": hours, "venue": html.unescape(venue).strip(),
+                      "admission": admission, "region": region_of({"venue": f"{venue} {addr}"}), "url": url})
+    return shows
+
+
+ZDATE = re.compile(r"^[A-Z][a-z]{2}(?:–[A-Z][a-z]{2})?, (\d{1,2})(?: ([A-Z][a-z]{2}))?(?: ?– ?(\d{1,2}))? ([A-Z][a-z]{2})\b")
+ZHOURS = re.compile(r"(\d{1,2}(?::\d{2})?\s*(?:am|pm|nn)\s*-\s*\d{1,2}(?::\d{2})?\s*(?:am|pm|nn))\s*$", re.I)
+
+
+def from_zayn(url, raw, today):
+    """ZaynTCG list: name / days, dates / venue / address + hours."""
+    lines = [x.strip() for x in page_text(raw.replace("application/ld+json", "x")).split("\n")]
+    shows = []
+    for i, line in enumerate(lines):
+        m = ZDATE.match(line)
+        if not m or i == 0 or i + 2 >= len(lines):
+            continue
+        d1, mon1, d2, mon2 = m.groups()
+        sm, em = MON.get(mon1 or mon2), MON.get(mon2)
+        if not sm or not em:
+            continue
+        sd, ed = int(d1), int(d2 or d1)
+        sy = guess_year(sm, sd, today)
+        ey = sy + 1 if em < sm else sy
+        name, venue, addr = lines[i - 1], lines[i + 1], lines[i + 2]
+        h = ZHOURS.search(addr)
+        shows.append({"name": name, "start_date": dt.date(sy, sm, sd).isoformat(), "end_date": dt.date(ey, em, ed).isoformat(),
+                      "hours": fmt_hours(h.group(1)) if h else "", "venue": venue, "admission": "",
+                      "region": region_of({"venue": f"{venue} {addr}"}), "url": url})
+    return shows
+
+
+def key_name(s):
+    return re.sub(r"[^a-z0-9]", "", (s or "").lower().replace("!", "i"))
 
 
 def show_block(s, marker, with_region=True):
@@ -272,18 +320,21 @@ def main():
     state = json.loads(STATE.read_text()) if STATE.exists() else {"shows": {}, "lastRoundup": ""}
     first_run = not state["shows"] and not state["lastRoundup"]
     mode = MODE if MODE != "auto" else ("seed" if first_run else "roundup" if now.weekday() == 0 else "updates")
-    print(f"today {today} · mode {mode} · model {AI_MODEL}")
+    print(f"today {today} · mode {mode}")
 
     found, pages_read = [], 0
     for url in SOURCES:
-        text = fetch(url)
-        if not text:
+        raw = fetch_raw(url)
+        if not raw:
             continue
         pages_read += 1
-        got = extract(url, text, today, track_until)
-        print(f"  {url}: {len(text)} chars, {len(got)} shows")
-        LOG.append(f"{url}: {len(text)} chars read, {len(got)} shows; starts: {text[:160]!r}")
-        found += got
+        got = from_zayn(url, raw, today) if "zayntcg" in url else from_ld(url, raw)
+        LOG.append(f"{url}: {len(got)} listings")
+        for g in got:  # skip a show an earlier source already listed
+            if any(g["start_date"] == f["start_date"] and (key_name(g["name"]) == key_name(f["name"])
+                   or key_name(g["name"])[:8] == key_name(f["name"])[:8]) for f in found):
+                continue
+            found.append(g)
 
     known = {k: v for k, v in state["shows"].items() if v["end"] >= today and not NOT_A_SHOW.search(v["name"])}
     shows = {k: dict(v) for k, v in known.items()}
@@ -365,7 +416,6 @@ def main():
     if DRY:
         PREVIEW.parent.mkdir(exist_ok=True)
         PREVIEW.write_text(report + "\n")
-        Path("previews/cardshow_raw.txt").write_text("\n\n".join(RAW))
         print("\n(dry run: nothing posted, list not saved)")
         return
     STATE.write_text(json.dumps(next_state, ensure_ascii=False, indent=1) + "\n")  # save first: never post twice

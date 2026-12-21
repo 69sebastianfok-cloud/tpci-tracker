@@ -48,7 +48,7 @@ jobs:
         run: |
           git config user.name "tpci-tracker"
           git config user.email "tpci-tracker@users.noreply.github.com"
-          for f in state/cardshow.json previews/cardshow_preview.txt previews/cardshow_raw.txt; do [ -f "$f" ] && git add "$f"; done
+          for f in state/cardshow.json previews/cardshow_preview.txt; do [ -f "$f" ] && git add "$f"; done
           if ! git diff --cached --quiet; then
             git commit -m "Card-show tracker state/preview"
             git pull --rebase -q origin main
