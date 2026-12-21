@@ -57,6 +57,7 @@ def get(url, **params):
         try:
             r = requests.get(url, params=params, headers=HEADERS, timeout=30)
             r.raise_for_status()
+            r.encoding = "utf-8"
             return r.text
         except requests.RequestException as e:
             print(f"fetch retry {attempt + 1}: {url} ({e})")
