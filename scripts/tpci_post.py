@@ -142,7 +142,7 @@ def post_online(t, state):
     state["posted"].append(tid)
 
 
-def run_online(state):
+def run_online(state, limit=0):
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=2)
     posted = set(state["posted"])
     events = api("/tournaments", game=GAME, limit=200)
@@ -159,7 +159,9 @@ def run_online(state):
         if when >= cutoff:
             candidates.append(t)
     print(f"online: {len(candidates)} candidate events above {MIN_PLAYERS - 1} players")
-    for t in candidates:
+    for n, t in enumerate(candidates):
+        if limit and n >= limit:
+            break
         post_online(t, state)
 
 
@@ -251,7 +253,7 @@ def main():
     if MODE == "big":
         run_big(state, limit=int(os.environ.get("LIMIT", "0")))
     else:
-        run_online(state)
+        run_online(state, limit=int(os.environ.get("LIMIT", "0")))
     if not DRY:
         save_state(state)
     return 0
