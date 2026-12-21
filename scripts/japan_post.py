@@ -165,7 +165,9 @@ def pjcs_event(news):
     """PJCS 2027 entry: details come from the first news item that names it, if any."""
     ev = {"key": "pjcs2027", "kind": "PJCS", "city": "", "venue": "", "start": None, "end": None,
           "date_jp": "", "url": None}
-    hits = [n for n in news if PJCS_RE.search(n["title"]) and "優勝者" not in n["title"]]
+    hits = [n for n in news if PJCS_RE.search(n["title"])
+            and not re.search(r"優勝者|出場権|インタビュー|配信|結果", n["title"])
+            and re.search(r"開催|エントリー|大会概要|日程", n["title"])]
     if hits:
         ev["url"] = hits[-1]["url"]  # oldest announcement in the list is usually the event page
         try:
@@ -350,6 +352,8 @@ def travel_block(ev):
 def card(ev, d, st, prefix="🇯🇵"):
     en, jp = name_of(ev)
     venue_en = VENUES.get(ev.get("venue"), "")
+    if venue_en == ev.get("venue"):
+        venue_en = ""
     lines = [f"{prefix} <b>{esc(en)}</b>", f"<i>{esc(jp)}</i>", "",
              f"📅 {date_range(ev)}"]
     if ev.get("venue"):
