@@ -373,8 +373,11 @@ def main():
         state["events"][ev["key"]] = snap
     seen = set(state.get("news", []))
     try:
-        for n in news_items():
-            if n["url"] not in seen and MODE == "check" and re.search(r"코리안\s*리그|파이널|한국\s*대표|챔피언십", n["title"]):
+        items = news_items()
+        print(f"news items: {len(items)}")
+        first_time = not seen  # first time the list loads: record quietly, alert only on later items
+        for n in items:
+            if n["url"] not in seen and MODE == "check" and not first_time and re.search(r"코리안\s*리그|파이널|한국\s*대표|챔피언십", n["title"]):
                 send(f"📢 <b>Official news</b>\n{esc(n['title'])}\n🔗 <a href=\"{n['url']}\">Read on pokemoncard.co.kr</a>")
             seen.add(n["url"])
     except RuntimeError as e:
