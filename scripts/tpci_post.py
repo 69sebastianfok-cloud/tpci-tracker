@@ -93,6 +93,7 @@ def decklist_snap(url, path):
             box.setAttribute('data-tpci', '1');
             return true;
         }""")
+        print(f"grid capture {'ok' if found else 'FALLBACK to full page'}: {url}")
         if found:
             page.locator('[data-tpci="1"]').screenshot(path=path)
         else:
