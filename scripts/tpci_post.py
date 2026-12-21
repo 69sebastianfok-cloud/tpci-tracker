@@ -68,22 +68,27 @@ def tg_send_photo(path, caption):
 
 
 def decklist_snap(url, path):
-    """Screenshot only the card list (Pokemon, Trainer, Energy sections) of a decklist page.
+    """Open the decklist's "Open as Image" view and screenshot just the card grid.
 
-    Finds the smallest element containing both the "Pokémon (" and "Energy (" headings,
-    tags it, and screenshots just that element. Falls back to the full page if not found.
+    The grid is the smallest element that contains all of the card images. It is tagged
+    and screenshotted on its own, so the black border around the cards is kept and the
+    page chrome is dropped. Falls back to the full page if the grid is not found.
     """
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(viewport={"width": 900, "height": 1200})
         page.goto(url, wait_until="networkidle")
+        button = page.get_by_role("button", name="Open as Image")
+        if button.count():
+            button.first.click()
+            page.wait_for_load_state("networkidle")
         found = page.evaluate("""() => {
-            const leaf = [...document.querySelectorAll('*')].find(
-                e => e.children.length === 0 && /^Pokémon \\(/.test(e.textContent.trim()));
-            if (!leaf) return false;
-            let box = leaf;
-            while (box && !/Energy \\(/.test(box.textContent)) box = box.parentElement;
+            const imgs = [...document.querySelectorAll('img')]
+                .filter(i => i.naturalWidth > 40 && /card|cards|tcgplayer|limitless/i.test(i.src));
+            if (imgs.length < 5) return false;
+            let box = imgs[0];
+            while (box && !imgs.every(i => box.contains(i))) box = box.parentElement;
             if (!box) return false;
             box.setAttribute('data-tpci', '1');
             return true;
