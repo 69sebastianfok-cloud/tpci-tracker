@@ -331,6 +331,9 @@ def main():
         got = from_zayn(url, raw, today) if "zayntcg" in url else from_ld(url, raw)
         LOG.append(f"{url}: {len(got)} listings")
         for g in got:  # skip a show an earlier source already listed
+            if any(key_name(g["name"])[:6] == key_name(f["name"])[:6] and g["start_date"] <= f["end_date"]
+                   and f["start_date"] <= g["end_date"] for f in found):
+                continue  # same show with overlapping dates on two sites: keep the first site's version
             if any(g["start_date"] == f["start_date"] and (key_name(g["name"]) == key_name(f["name"])
                    or key_name(g["name"])[:6] == key_name(f["name"])[:6]
                    or (key_name(g["venue"])[:10] and key_name(g["venue"])[:10] == key_name(f["venue"])[:10]))
