@@ -2,7 +2,7 @@ name: tourney-tracker
 
 on:
   schedule:
-    - cron: "41 * * * *"   # hourly check of RK9 for new events and registration changes
+    - cron: "*/10 * * * *"   # every 10 min: RK9 new events, registration open/close and changes
   workflow_dispatch:
     inputs:
       mode:
