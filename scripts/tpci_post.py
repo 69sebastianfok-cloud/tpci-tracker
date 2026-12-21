@@ -296,13 +296,25 @@ def labs_matchups(tid, winner, path):
             if not labs.count():
                 print(f"labs link not found on {page.url}")
                 return False
-            href = labs.first.get_attribute("href")
+            hrefs = [h for h in labs.evaluate_all("els => els.map(e => e.href)") if h]
+            print(f"labs links: {hrefs}")
+            href = max(hrefs, key=len)
+            if href.rstrip("/").count("/") < 3:
+                print("no event-specific labs link")
+                return False
             print(f"labs link: {href}")
             page.goto(href, wait_until="networkidle")
+            print(f"labs page: {page.url} title={page.title()!r}")
+            if "standings" not in page.url:
+                st = page.get_by_role("link", name="Standings")
+                if st.count():
+                    st.first.click()
+                    page.wait_for_load_state("networkidle")
+                    print(f"labs standings: {page.url}")
             link = page.get_by_role("link", name=winner, exact=True)
             if not link.count():
                 link = page.locator("table tbody tr").first.locator("a").first
-            link.first.click()
+            link.first.click(timeout=15000)
             page.wait_for_load_state("networkidle")
             page.wait_for_timeout(1500)
             print(f"labs player page: {page.url}")
