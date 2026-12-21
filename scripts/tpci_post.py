@@ -1,12 +1,14 @@
 """TPCi tracker: posts Limitless results to the MP Pokemon / Team Nakayoshi group.
 
-MODE=online  Limitless Online events with more than 64 players (run once daily, 6am SGT).
-             Posts the winner's decklist, matchups and a link to the tournament page,
-             plus a screenshot of the winner's matches page.
-MODE=big     Big tournaments (Regionals, NAIC, EUIC, LAIC, World Championships, Special Events).
-             Posts one link message when a new result appears. Champions League is Japan, not here.
+MODE=online  Limitless Online events with more than 64 players (once daily, 6am SGT).
+MODE=big     Big tournaments (Regionals, NAIC, EUIC, LAIC, World Championships, Special Events),
+             checked hourly. Champions League is Japan and is not tracked here.
+MODE=seed    Marks every current big-tournament result as seen without posting.
 
-DRY_RUN=1 (default) prints what would be posted and writes files to out/. Nothing is sent.
+Each post: winner's decklist photo, caption with Deck / Results / link, and for online events
+a snip of the winner's matchup page.
+
+DRY_RUN=1 (default) writes the images to out/ and prints the messages. Nothing is sent.
 """
 
 import datetime as dt
@@ -52,33 +54,17 @@ def save_state(state):
     STATE.write_text(json.dumps(state, indent=2))
 
 
-def tg(method, data, files=None):
+def tg_send_photo(path, caption):
     if DRY:
-        print(f"[dry-run] {method}: {json.dumps(data, ensure_ascii=False)[:1500]}")
+        print(f"[dry-run] sendPhoto {path}\n{caption}\n")
         return
-    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/{method}",
-                      data=data, files=files, timeout=60)
-    r.raise_for_status()
-
-
-def base_params():
-    p = {"chat_id": CHAT_ID}
+    data = {"chat_id": CHAT_ID, "caption": caption[:1024]}
     if THREAD_ID:
-        p["message_thread_id"] = THREAD_ID
-    return p
-
-
-def send_text(text):
-    tg("sendMessage", {**base_params(), "text": text[:4096],
-                       "disable_web_page_preview": "true"})
-
-
-def send_photo(path, caption):
-    if DRY:
-        print(f"[dry-run] sendPhoto {path}: {caption[:200]}")
-        return
+        data["message_thread_id"] = THREAD_ID
     with open(path, "rb") as f:
-        tg("sendPhoto", {**base_params(), "caption": caption[:1024]}, {"photo": f})
+        r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendPhoto",
+                          data=data, files={"photo": f}, timeout=60)
+    r.raise_for_status()
 
 
 def deck_name(entry):
@@ -88,46 +74,44 @@ def deck_name(entry):
     return str(d or "Unknown")
 
 
-def format_decklist(dl):
-    if not isinstance(dl, dict):
-        return "(decklist not available)"
-    lines = []
-    for section in ("pokemon", "trainer", "energy"):
-        cards = dl.get(section) or []
-        if not cards:
-            continue
-        total = sum(int(c.get("count", 0)) for c in cards)
-        lines.append(f"\n{section.title()} ({total})")
-        lines += [f"{c.get('count')} {c.get('name')}" for c in cards]
-    return "\n".join(lines).strip() or f"(decklist format not recognised: {list(dl)[:8]})"
-
-
-def matchups(tid, winner_id, names, decks):
-    rows = api(f"/tournaments/{tid}/pairings")
-    out = []
-    counts = {}
-    for m in sorted(rows, key=lambda m: (m.get("phase", 0), m.get("round", 0))):
-        p1, p2 = str(m.get("player1")), str(m.get("player2") or "")
-        if winner_id not in (p1, p2) or not p2:
-            continue
-        opp = p2 if p1 == winner_id else p1
-        w = str(m.get("winner"))
-        res = "W" if w == winner_id else ("T" if w == "0" else "L")
-        phase = m.get("phase", 1)
-        counts[phase] = counts.get(phase, 0) + 1
-        label = f"Swiss {counts[phase]}" if phase == 1 else f"Top cut {counts[phase]}"
-        out.append(f"{label}: {res} vs {decks.get(opp, 'Unknown')} ({names.get(opp, '?')})")
-    return out
-
-
-def screenshot(tid, handle, path):
+def snap(url, path, selector=None, full_page=False):
+    """Screenshot a page (or one element of it) with a headless browser."""
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(viewport={"width": 900, "height": 1200})
-        page.goto(f"{PLAY}/tournament/{tid}/player/{handle}", wait_until="networkidle")
-        page.screenshot(path=path, full_page=True)
+        page.goto(url, wait_until="networkidle")
+        if selector:
+            page.locator(selector).first.screenshot(path=path)
+        else:
+            page.screenshot(path=path, full_page=full_page)
         browser.close()
+
+
+def post_online(t, state):
+    tid = str(t["id"])
+    details = api(f"/tournaments/{tid}/details")
+    if not details.get("isOnline"):
+        return
+    standings = api(f"/tournaments/{tid}/standings")
+    winner = next((s for s in standings if s.get("placing") == 1), None)
+    if not winner:
+        return
+    handle = winner["player"]
+    deck_img = OUT / f"{tid}-deck.png"
+    match_img = OUT / f"{tid}-matchups.png"
+    snap(f"{PLAY}/tournament/{tid}/player/{handle}/decklist", str(deck_img), full_page=True)
+    snap(f"{PLAY}/tournament/{tid}/player/{handle}", str(match_img), selector="table")
+
+    caption = (
+        f"🏆 {t['name']}\n"
+        f"Deck: {deck_name(winner)}\n"
+        f"Results: Champion of {t['players']} players\n"
+        f"{PLAY}/tournament/{tid}/standings"
+    )
+    tg_send_photo(str(deck_img), caption)
+    tg_send_photo(str(match_img), f"Matchups: {winner.get('name', handle)}")
+    state["posted"].append(tid)
 
 
 def run_online(state):
@@ -142,71 +126,67 @@ def run_online(state):
             when = dt.datetime.fromisoformat(str(t["date"]).replace("Z", "+00:00"))
             if when.tzinfo is None:
                 when = when.replace(tzinfo=dt.timezone.utc)
-            if when < cutoff:
-                continue
         except (KeyError, ValueError):
             continue
-        candidates.append(t)
+        if when >= cutoff:
+            candidates.append(t)
     print(f"online: {len(candidates)} candidate events above {MIN_PLAYERS - 1} players")
-
     for t in candidates:
-        tid = str(t["id"])
-        details = api(f"/tournaments/{tid}/details")
-        if not details.get("isOnline"):
-            continue
-        standings = api(f"/tournaments/{tid}/standings")
-        winner = next((s for s in standings if s.get("placing") == 1), None)
-        if not winner:
-            continue
-        wid = str(winner["player"])
-        names = {str(s["player"]): s.get("name", "?") for s in standings}
-        decks = {str(s["player"]): deck_name(s) for s in standings}
-        print(f"winner of {t['name']}: {names[wid]} | {deck_name(winner)}; keys={list(winner.get('decklist') or {})[:8]}")
+        post_online(t, state)
 
-        text = (
-            f"🏆 {t['name']} (Limitless Online, {t['players']} players)\n"
-            f"Winner: {names[wid]} | {deck_name(winner)}\n"
-            f"Full results: {PLAY}/tournament/{tid}/standings\n\n"
-            f"{format_decklist(winner.get('decklist'))}\n\n"
-            "Matchups\n" + "\n".join(matchups(tid, wid, names, decks))
-        )
-        send_text(text)
 
-        shot = OUT / f"{tid}.png"
-        try:
-            screenshot(tid, winner["player"], str(shot))
-            send_photo(str(shot), f"Matchups: {names[wid]} ({deck_name(winner)})")
-        except Exception as exc:  # the text post still goes out
-            print(f"screenshot failed for {tid}: {exc}")
+def big_rows():
+    """Yield (tournament_id, row_text) for big tournaments on the Limitless results list."""
+    html = requests.get(f"{SITE}/tournaments?game=POKEMON", timeout=60).text
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
+        link = re.search(r'href="/tournaments/(\d+)', row)
+        label = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", row)).strip()
+        if link and any(k in label for k in BIG_KEYWORDS):
+            yield link.group(1), label
 
-        state["posted"].append(tid)
+
+def big_winner(tid):
+    """Return (deck name, player count) from the big event's decklists page."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page()
+        page.goto(f"{SITE}/tournaments/{tid}/decklists", wait_until="networkidle")
+        text = page.inner_text("body")
+        browser.close()
+    lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+    players = re.search(r"([\d,]+) Players", text)
+    deck = "Unknown"
+    for i, ln in enumerate(lines):
+        if ln.startswith("1st") and i + 1 < len(lines):
+            deck = lines[i + 1]
+            break
+    return deck, (players.group(1) if players else "?")
 
 
 def run_big(state):
     posted = set(state["posted"])
-    html = requests.get(f"{SITE}/tournaments?game=POKEMON", timeout=60).text
-    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
-        link = re.search(r'href="/tournaments/(\d+)', row)
-        if not link:
+    for tid, label in big_rows():
+        if tid in posted:
             continue
-        tid = link.group(1)
-        label = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", row)).strip()
-        if not any(k in label for k in BIG_KEYWORDS) or tid in posted:
-            continue
-        print(f"new big tournament: {label[:120]} -> {SITE}/tournaments/{tid}")
-        send_text(f"🏆 New result: {label[:200]}\n{SITE}/tournaments/{tid}")
+        deck, players = big_winner(tid)
+        img = OUT / f"{tid}-big.png"
+        snap(f"{SITE}/tournaments/{tid}/decklists", str(img))
+        caption = (
+            f"🏆 {label}\n"
+            f"Deck: {deck}\n"
+            f"Results: Champion of {players} players\n"
+            f"{SITE}/tournaments/{tid}"
+        )
+        tg_send_photo(str(img), caption)
         state["posted"].append(tid)
 
 
 def seed_big(state):
     """Mark every current big-tournament result as seen, without posting anything."""
-    html = requests.get(f"{SITE}/tournaments?game=POKEMON", timeout=60).text
     seen = set(state["posted"])
-    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
-        link = re.search(r'href="/tournaments/(\d+)', row)
-        label = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", row)).strip()
-        if link and any(k in label for k in BIG_KEYWORDS):
-            seen.add(link.group(1))
+    for tid, _ in big_rows():
+        seen.add(tid)
     state["posted"] = sorted(seen)
     print(f"seeded {len(state['posted'])} existing results without posting")
 
