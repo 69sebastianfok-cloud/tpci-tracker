@@ -1,8 +1,7 @@
-Card-show tracker · 2026-12-22 · mode roundup · 3/3 pages read · 204 listings → 37 upcoming shows · 1 post(s)
+Card-show tracker · 2026-12-22 · mode roundup · 3/3 pages read · 203 listings → 36 upcoming shows · 1 post(s)
 
 Tracked list:
   - CoveCon · Tue 22 Dec 2026 · SCAPE, The Trampoline by Access Singapore (Central) · 12pm–8pm · 
-  - CardEx Card Show · Thu 24 – Sat 26 Dec 2026 · SCAPE @ Ground Theatre (Central) · 11am–9pm · 
   - Award X TCG Tradeshow · Fri 25 – Sun 27 Dec 2026 · Tan Boon Liat Building (Central) · 11am–8pm · 
   - CardEx Card Show · Fri 25 – Sun 27 Dec 2026 · SCAPE @ Ground Theatre (Central) · 11am–9pm · 
   - The Trade T!ng · Fri 25 – Sat 26 Dec 2026 · Kallang Leisure Park Atrium (beside Stadium MRT) (Central) · 11am–9pm · 
@@ -38,7 +37,7 @@ Tracked list:
   - Award X Trade Night · Fri 26 Feb 2027 · Tan Boon Liat Building (Central) · 7pm–10pm · 
   - Award X TCG Tradeshow · Sat 27 – Sun 28 Feb 2027 · Tan Boon Liat Building (Central) · 11am–8pm · 
   - CTRL-ALT Play Show (CAPS) · Sat 27 – Sun 28 Feb 2027 · City Square Mall (Central) · 11am–9pm · 
-New: CoveCon (2026-12-22), Award X TCG Tradeshow (2026-12-25), CardEx Card Show (2026-12-25), Asia Cards & Collectibles Expo (ACCE): Doomsday Edition (2026-12-26), Pico Creative Centre by Playground x The Trade Ting (2026-12-26), Card & Culture (2026-12-30), Award X TCG Tradeshow (2027-01-01), The Trade T!ng (2027-01-02), THE SUNDAY CARD SHOW by CollectFUN! (2027-01-03), CardEx Card Show (2026-12-24), The Trade T!ng (2026-12-25), CoveCon (2026-12-26)
+New: CoveCon (2026-12-22), Award X TCG Tradeshow (2026-12-25), CardEx Card Show (2026-12-25), Asia Cards & Collectibles Expo (ACCE): Doomsday Edition (2026-12-26), Pico Creative Centre by Playground x The Trade Ting (2026-12-26), Card & Culture (2026-12-30), Award X TCG Tradeshow (2027-01-01), The Trade T!ng (2027-01-02), THE SUNDAY CARD SHOW by CollectFUN! (2027-01-03), The Trade T!ng (2026-12-25), CoveCon (2026-12-26)
 
 Log:
   https://www.zayntcg.com/trade-shows: 78 listings
@@ -54,11 +53,6 @@ THIS WEEK
 📅 Tue 22 Dec 2026
 🕐 12pm–8pm
 📍 SCAPE, The Trampoline by Access Singapore
-
-🆕 CardEx Card Show
-📅 Thu 24 – Sat 26 Dec 2026
-🕐 11am–9pm
-📍 SCAPE @ Ground Theatre
 
 🆕 Award X TCG Tradeshow
 📅 Fri 25 – Sun 27 Dec 2026
