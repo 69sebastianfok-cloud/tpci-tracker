@@ -1,0 +1,30 @@
+name: TPCi tracker
+
+on:
+  schedule:
+    # 11:30pm Singapore (UTC+8) = 15:30 UTC. Scheduled runs can start a few minutes late.
+    - cron: "30 15 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print messages without posting"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tracker
+        env:
+          TPCI_BOT_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
+          TPCI_THREAD_ID: "23449"
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'false' && '0' || '1' }}
+        run: python scripts/tpci_post.py
