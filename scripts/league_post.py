@@ -215,6 +215,9 @@ def event_line(e):
             info.append(f"Deck list due {nice(dr)}")
         else:
             info.append("Deck list required")
+    cap = re.sub(r"\s*people\s*$", "", (d.get("capacity") or "").strip(), flags=re.I)
+    if cap and cap not in ("-", "0"):
+        info.append(f"Cap {html.escape(cap, quote=False)} players" if cap.isdigit() else f"Cap {html.escape(cap, quote=False)}")
     fee = (d.get("fee") or "").strip()
     if fee:
         if re.match(r"^\d", fee):
