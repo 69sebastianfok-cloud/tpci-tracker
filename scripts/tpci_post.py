@@ -146,40 +146,62 @@ def big_rows():
 
 
 def big_winner(tid):
-    """Return (deck name, player count) from the big event's decklists page."""
+    """Read the winner's row on the event's standings page.
+
+    Returns (event name, winner name, deck name, decklist page URL or None).
+    The deck name is in the row's data-deck attribute; the decklist page is linked from
+    the row's List icon.
+    """
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page()
-        page.goto(f"{SITE}/tournaments/{tid}/decklists", wait_until="networkidle")
-        text = page.inner_text("body")
+        page.goto(f"{SITE}/tournaments/{tid}", wait_until="networkidle")
+        event = page.title().replace(" – Limitless", "").strip()
+        info = page.evaluate("""() => {
+            const row = document.querySelector('tr[data-rank="1"]');
+            if (!row) return null;
+            const list = row.querySelector('a[href^="/decks/list/"]');
+            return {
+                name: row.dataset.name || '',
+                deck: row.dataset.deck || 'Unknown',
+                list: list ? list.getAttribute('href') : null,
+            };
+        }""")
         browser.close()
-    lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
-    players = re.search(r"([\d,]+) Players", text)
-    deck = "Unknown"
-    for i, ln in enumerate(lines):
-        if ln.startswith("1st") and i + 1 < len(lines):
-            deck = lines[i + 1]
-            break
-    return deck, (players.group(1) if players else "?")
+    if not info:
+        return event, "?", "Unknown", None
+    list_url = f"{SITE}{info['list']}" if info["list"] else None
+    return event, info["name"], info["deck"], list_url
 
 
-def run_big(state):
+def players_in(label, winner_name):
+    """The player count is the number printed just before the winner's name in the results row."""
+    m = re.search(r"(\d+)\s+" + re.escape(winner_name), label)
+    return m.group(1) if m else "?"
+
+
+def run_big(state, limit=0):
     posted = set(state["posted"])
+    done = 0
     for tid, label in big_rows():
         if tid in posted:
             continue
-        deck, players = big_winner(tid)
+        if limit and done >= limit:
+            break
+        event, winner, deck, list_url = big_winner(tid)
+        players = players_in(label, winner)
         img = OUT / f"{tid}-big.png"
-        snap(f"{SITE}/tournaments/{tid}/decklists", str(img))
+        snap(list_url or f"{SITE}/tournaments/{tid}", str(img))
         caption = (
-            f"🏆 {label}\n"
+            f"🏆 {event}\n"
             f"Deck: {deck}\n"
             f"Results: Champion of {players} players\n"
             f"{SITE}/tournaments/{tid}"
         )
         tg_send_photo(str(img), caption)
         state["posted"].append(tid)
+        done += 1
 
 
 def seed_big(state):
@@ -199,7 +221,7 @@ def main():
         save_state(state)
         return 0
     if MODE == "big":
-        run_big(state)
+        run_big(state, limit=int(os.environ.get("LIMIT", "0")))
     else:
         run_online(state)
     if not DRY:

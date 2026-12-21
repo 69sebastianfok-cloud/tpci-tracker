@@ -13,6 +13,9 @@ on:
         type: choice
         options: [online, big, seed]
         default: online
+      limit:
+        description: "Max big-tournament posts in this run (0 = no limit)"
+        default: "0"
       run_mode:
         description: "dry-run prints only; post sends to the group"
         type: choice
@@ -38,6 +41,7 @@ jobs:
         env:
           TPCI_BOT_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
           TPCI_THREAD_ID: "23449"
+          LIMIT: ${{ github.event.inputs.limit || '0' }}
           MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 22 * * *' && 'online') || 'big' }}
           DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || vars.TPCI_LIVE == 'true') && '0' || '1' }}
         run: python scripts/tpci_post.py
