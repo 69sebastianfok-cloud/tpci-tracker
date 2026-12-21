@@ -128,6 +128,24 @@ def list_events():
     return out
 
 
+# Postal sector (first 2 digits) -> URA-style region, used when the site says "Other Region".
+_SECTORS = {
+    "Central": list(range(1, 11)) + list(range(14, 42)) + [56, 57, 77, 78],
+    "West": [11, 12, 13] + list(range(58, 72)),
+    "East": list(range(42, 53)) + [81],
+    "North East": [53, 54, 55, 79, 80, 82],
+    "North": [72, 73, 75, 76],
+}
+
+
+def region_from_postal(postal):
+    sector = int(postal[:2])
+    for region, sectors in _SECTORS.items():
+        if sector in sectors:
+            return region
+    return "Other"
+
+
 def event_details(eid):
     return parse_details(get(f"{SG}/event-search/{eid}/"))
 
@@ -156,7 +174,13 @@ def parse_details(page_html):
         if m:
             region = m[1]
             break
+    divs = [div.get_text(" ", strip=True) for div in soup.select("section#place div")]
+    postal = next((x for x in divs if re.fullmatch(r"\d{6}", x)), "")
+    if region == "Other" and postal:
+        region = region_from_postal(postal)
     d["region"] = region
+    d["address"] = next((x for x in divs if len(x) > 8 and not re.fullmatch(r"\d{6}", x)
+                         and not x.endswith("Region")), "")[:120]
     period = soup.select(".entryPeriod time")
     if len(period) >= 2:
         d["reg_open"], d["reg_close"] = period[0].get_text(strip=True), period[1].get_text(strip=True)
@@ -203,6 +227,8 @@ def event_line(e):
     division = f" ({m[1]})" if m else ""
     store = html.escape(d.get("store") or e["store"] or "TBC", quote=False)
     lines = [f"🗓 <b>{html.escape(head)}</b>{division}", f"🏪 {store}"]
+    if d.get("address"):
+        lines.append(f"📍 {html.escape(d['address'], quote=False)}")
     if d.get("status"):
         lines.append(f"📌 Registration: <b>{html.escape(d['status'])}</b>")
     if d.get("reg_open"):
