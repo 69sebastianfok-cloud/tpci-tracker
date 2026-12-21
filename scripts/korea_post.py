@@ -40,11 +40,15 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/
 # Upcoming seasons from the official schedule graphic (dates not yet announced).
 FORECAST = [
     {"key": "kl2027-s3", "name": "Korean League 2027 Season 3", "name_ko": "2027 코리안리그 시즌3",
-     "label": "시즌3", "city": "광주"},
+     "label": "시즌3", "city": "광주", "est_date": "~Sat 20 – Sun 21 Feb 2027 (est.)",
+     "est_news": "~late Jan 2027; bookings likely open ~3–4 weeks before the event for ~10 days"},
     {"key": "kl2027-s4", "name": "Korean League 2027 Season 4", "name_ko": "2027 코리안리그 시즌4",
-     "label": "시즌4", "city": "대구"},
+     "label": "시즌4", "city": "대구", "est_date": "~mid April 2027, e.g. 17–18 Apr (est.)",
+     "est_news": "~mid/late Mar 2027; bookings likely open ~3–4 weeks before the event"},
     {"key": "kl2027-final", "name": "Korean League 2027 Final Season (National Championship)",
-     "name_ko": "2027 코리안리그 파이널 시즌", "label": "파이널", "city": "서울"},
+     "name_ko": "2027 코리안리그 파이널 시즌", "label": "파이널", "city": "서울",
+     "est_date": "~late May 2027, e.g. 22–23 May (est.; 2026 final was 24–25 May)",
+     "est_news": "~late Apr – early May 2027 (2026 final was announced ~2 weeks before)"},
 ]
 # city -> (English, flight hub, ground leg)
 PLACES = {
@@ -234,7 +238,7 @@ def fmt(x):
 
 def date_range(ev):
     if not ev.get("start"):
-        return "Date TBA"
+        return f"Date TBA · expected {ev['est_date']}" if ev.get("est_date") else "Date TBA"
     s, e = dt.date.fromisoformat(ev["start"]), dt.date.fromisoformat(ev["end"])
     if s == e:
         return s.strftime("%a %-d %b %Y")
@@ -287,6 +291,8 @@ def card(ev, st):
              f"📍 {esc(where)}", "",
              f"📝 Registration: <b>{esc(st)}</b>"]
     f, t, lot = entry_times(ev)
+    if not ev.get("url") and ev.get("est_news"):
+        lines.append(f"📰 Details expected: {esc(ev['est_news'])}")
     if f:
         lines.append(f"🗓 Entry opens: {fmt(f)}")
     if t:
