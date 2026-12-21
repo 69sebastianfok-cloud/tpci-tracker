@@ -345,8 +345,7 @@ def main():
             cards.append(card(ev, d))
         elif MODE == "check":
             if old is None:
-                banner = "✅ <b><u>REGISTRATION OPEN</u></b>\n\n" if d.get("status") == "Open" else ""
-                send(banner + card(ev, d, "🆕"))
+                send("🆕 <b><u>EVENT DETAILS ANNOUNCED</u></b>\n\n" + card(ev, d))
             else:
                 changed = [k for k in WATCH if (old.get(k) or "") != (snap.get(k) or "")]
                 new_status = snap.get("status")
@@ -366,6 +365,13 @@ def main():
                     send(msg)
                     # the open alert already carries the full card, so skip a second update
                     changed = [] if new_status == "Open" else [k for k in changed if k != "status"]
+                if changed and not old.get("reg_opens") and not old.get("reg_closes") and (
+                        snap.get("reg_opens") or snap.get("reg_closes")):
+                    send("🗓 <b><u>REGISTRATION DATES ANNOUNCED</u></b>\n\n" + card(ev, d))
+                    changed = []
+                elif changed and any(k in changed for k in ("reg_opens", "reg_closes")):
+                    send("🗓 <b><u>REGISTRATION DATES UPDATED</u></b>\n\n" + card(ev, d))
+                    changed = []
                 if changed:
                     names = {"status": "status", "reg_opens": "opening date", "reg_closes": "closing date",
                              "fees": "fees", "capacity": "capacity", "list_closes": "decklist deadline", "note": "RK9 notice"}

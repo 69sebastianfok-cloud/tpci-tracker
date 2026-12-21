@@ -203,8 +203,12 @@ def event_line(e):
     division = f" ({m[1]})" if m else ""
     store = html.escape(d.get("store") or e["store"] or "TBC", quote=False)
     lines = [f"🗓 <b>{html.escape(head)}</b>{division}", f"🏪 {store}"]
+    if d.get("status"):
+        lines.append(f"📌 Registration: <b>{html.escape(d['status'])}</b>")
+    if d.get("reg_open"):
+        lines.append(f"📝 Reg opens {nice(d['reg_open'])}")
     if d.get("reg_close"):
-        lines.append(f"📝 Reg closes {nice(d['reg_close'])}")
+        lines.append(f"⏰ Reg closes {nice(d['reg_close'])}")
     if d.get("lottery"):
         lines.append(f"🎲 Lottery results {nice(d['lottery'])}")
     dr = d.get("deck_reg")
@@ -247,21 +251,85 @@ def post_events(events, header):
     send_chunks(header, blocks)
 
 
+def sg_dt(s):
+    """'12.16.2026 21:00' or '10.29.2026' -> aware SGT datetime."""
+    m = re.match(r"(\d{2})\.(\d{2})\.(\d{4})(?:\s+(\d{2}):(\d{2}))?", s or "")
+    if not m:
+        return None
+    return dt.datetime(int(m[3]), int(m[1]), int(m[2]), int(m[4] or 0), int(m[5] or 0), tzinfo=SGT)
+
+
+STAGES = ["Not open yet", "Open", "Closed", "Lottery results out"]
+
+
+def reg_status(d, now=None):
+    now = now or dt.datetime.now(SGT)
+    o, c, lot = sg_dt(d.get("reg_open")), sg_dt(d.get("reg_close")), sg_dt(d.get("lottery"))
+    if not c:
+        return "Details out, dates TBA"
+    if o and now < o:
+        return "Not open yet"
+    if now <= c:
+        return "Open"
+    if lot and now >= lot:
+        return "Lottery results out"
+    return "Closed"
+
+
+def snap_of(d):
+    return {k: d.get(k) or "" for k in ("reg_open", "reg_close", "lottery", "capacity", "fee", "deck_reg")} | {
+        "status": d.get("status", ""), "start": d["start"].isoformat() if d.get("start") else ""}
+
+
 def run_events(state, post_all=False):
-    seen = set(state["events"])
+    known = state["events"]
+    baseline = isinstance(known, list)  # older state format: ids only, so record without alerting
+    if baseline:
+        known = {i: None for i in known}
     tracked = [e for e in list_events() if TRACK.search(e["title"])]
     print(f"tracked league/B&B/3v3 events: {len(tracked)}")
-    todo = tracked if post_all else [e for e in tracked if e["id"] not in seen]
-    print(f"to post: {len(todo)}")
-    for e in todo:
-        e["d"] = event_details(e["id"])
-        print(f"  {e['id']} {e['title']} | {e['store']} | {e['d']}")
-    if todo:
-        header = "📅 <b>Upcoming SG league events</b>" if post_all else "🆕 <b>New SG league events</b>"
-        post_events(todo, header)
     for e in tracked:
-        if e["id"] not in state["events"]:
-            state["events"].append(e["id"])
+        e["d"] = event_details(e["id"])
+        e["d"]["status"] = reg_status(e["d"])
+    if post_all:
+        post_events(tracked, "📅 <b>Upcoming SG league events</b>")
+    else:
+        buckets = {k: [] for k in ("new", "dates_new", "dates_upd", "Open", "Closed", "Lottery results out", "other")}
+        for e in tracked:
+            snap = snap_of(e["d"])
+            if e["id"] not in known:
+                buckets["new"].append(e)
+                continue
+            old = known.get(e["id"])
+            if old is None:
+                continue  # baseline: first run with the new state format
+            if not old.get("reg_close") and snap["reg_close"]:
+                buckets["dates_new"].append(e)
+            elif any(old.get(k) != snap[k] for k in ("reg_open", "reg_close", "lottery")):
+                buckets["dates_upd"].append(e)
+            elif any(old.get(k) != snap[k] for k in ("capacity", "fee", "deck_reg", "start")):
+                buckets["other"].append(e)
+            # status transitions: alert every stage passed since last run (lottery can follow close at once)
+            o_st, n_st = old.get("status"), snap["status"]
+            if o_st != n_st and n_st in STAGES:
+                start_i = STAGES.index(o_st) + 1 if o_st in STAGES else STAGES.index(n_st)
+                for stage in STAGES[start_i:STAGES.index(n_st) + 1]:
+                    if stage in buckets:
+                        buckets[stage].append(e)
+        heads = [
+            ("new", "🆕 <b><u>EVENT DETAILS ANNOUNCED</u></b>"),
+            ("dates_new", "🗓 <b><u>REGISTRATION DATES ANNOUNCED</u></b>"),
+            ("dates_upd", "🗓 <b><u>REGISTRATION DATES UPDATED</u></b>"),
+            ("Open", "✅ <b><u>REGISTRATION NOW OPEN</u></b>"),
+            ("Closed", "🔒 <b><u>REGISTRATION CLOSED</u></b>"),
+            ("Lottery results out", "🎲 <b><u>LOTTERY RESULTS OUT</u></b>\nCheck your result on the Trainers Website (My Page)."),
+            ("other", "🔔 <b>Event details updated</b> (capacity, fee or date)"),
+        ]
+        for key, head in heads:
+            if buckets[key]:
+                print(f"alert {key}: {[x['id'] for x in buckets[key]]}")
+                post_events(buckets[key], head)
+    state["events"] = {e["id"]: snap_of(e["d"]) for e in tracked}
 
 
 # ---------- news ----------
@@ -293,7 +361,7 @@ def main():
     state = load_state()
     print(f"mode={MODE} dry={DRY}")
     if MODE == "seed":
-        state["events"] = sorted({e["id"] for e in list_events() if TRACK.search(e["title"])})
+        state["events"] = sorted({e["id"] for e in list_events() if TRACK.search(e["title"])})  # baseline next run
         state["news"] = [n["url"] for n in list_news()]
         print(f"seeded {len(state['events'])} events, {len(state['news'])} news")
     elif MODE == "digest":

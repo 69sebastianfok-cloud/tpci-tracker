@@ -2,7 +2,7 @@ name: league-tracker
 
 on:
   schedule:
-    - cron: "17 * * * *"   # hourly check for new SG league events and news
+    - cron: "*/15 * * * *"   # every 15 min: new SG league events, registration open/close, lottery, news
   workflow_dispatch:
     inputs:
       mode:
