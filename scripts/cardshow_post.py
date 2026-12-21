@@ -157,8 +157,15 @@ def extract(url, text, today, until):
             if r.status_code >= 400:
                 LOG.append(f"AI {r.status_code} for {url}: {r.text[:300]}")
             r.raise_for_status()
-            content = r.json()["choices"][0]["message"]["content"]
-            shows = json.loads(content).get("shows", [])
+            try:
+                content = r.json()["choices"][0]["message"]["content"] or ""
+            except Exception:  # noqa: BLE001
+                LOG.append(f"AI reply not JSON ({r.status_code}, {r.headers.get('content-type')}): {r.text[:300]!r}")
+                raise
+            m = re.search(r"\{[\s\S]*\}", content)
+            if not m:
+                LOG.append(f"AI content had no JSON: {content[:300]!r}")
+            shows = json.loads(m.group(0) if m else content).get("shows", [])
             for s in shows:
                 s["url"] = url
             return shows
