@@ -133,10 +133,14 @@ def page_text(raw):
     return text[:PAGE_MAX]
 
 
+RAW = []
+
+
 def fetch(url):
     try:
         r = requests.get(url, headers=HEADERS, timeout=30)
         r.raise_for_status()
+        RAW.append(f"===== {url} =====\n" + "\n".join(re.findall(r"<script[^>]*application/ld\+json[^>]*>([\s\S]*?)</script>", r.text, re.I)) + "\n----- text -----\n" + page_text(r.text.replace("application/ld+json", "x"))[:9000])
         return page_text(r.text)
     except Exception as e:  # noqa: BLE001
         print(f"  ! could not read {url}: {e}"); LOG.append(f"could not read {url}: {e}")
@@ -361,6 +365,7 @@ def main():
     if DRY:
         PREVIEW.parent.mkdir(exist_ok=True)
         PREVIEW.write_text(report + "\n")
+        Path("previews/cardshow_raw.txt").write_text("\n\n".join(RAW))
         print("\n(dry run: nothing posted, list not saved)")
         return
     STATE.write_text(json.dumps(next_state, ensure_ascii=False, indent=1) + "\n")  # save first: never post twice
