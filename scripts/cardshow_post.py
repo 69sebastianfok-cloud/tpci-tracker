@@ -307,7 +307,8 @@ def send(text):
         r = requests.post(HOOK_URL, json={"method": "sendMessage", "photo": "", "caption": "", "media": "",
                                           "text": text, "reply_parameters": "", "ref": "note"}, timeout=30)
     else:
-        raise SystemExit("No bot token/thread or poster hook set; nothing sent.")
+        print("No CARDSHOW_HOOK_URL secret or bot token set yet; nothing sent.")
+        return
     r.raise_for_status()
     time.sleep(5)
 
@@ -422,6 +423,9 @@ def main():
         PREVIEW.parent.mkdir(exist_ok=True)
         PREVIEW.write_text(report + "\n")
         print("\n(dry run: nothing posted, list not saved)")
+        return
+    if messages and not (HOOK_URL or (TOKEN and THREAD_ID)):
+        print("Posting is not set up yet (add the CARDSHOW_HOOK_URL secret); list not saved so nothing is lost.")
         return
     STATE.write_text(json.dumps(next_state, ensure_ascii=False, indent=1) + "\n")  # save first: never post twice
     for m in messages:
