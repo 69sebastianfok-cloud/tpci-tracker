@@ -1,0 +1,310 @@
+"""Singapore league tracker for the MP Pokemon / Team Nakayoshi Telegram group.
+
+Watches the Singapore Pokemon TCG Trainers Website and posts to the league topic:
+  * new GBL / UBL / PBL / MBL, Build & Battle and 3v3 / Showdown events, grouped by
+    league and by region, with date, store, registration close, lottery results date,
+    deck registration deadline and a short "Register" link
+  * new league news (registration open, deadlines, waiting lists, results)
+
+Modes (MODE env): check (default) posts what is new; seed marks everything current as
+seen without posting; digest posts every upcoming tracked event (one-off).
+DRY_RUN=1 prints and writes previews/league_preview.txt instead of posting.
+"""
+import datetime as dt
+import html
+import json
+import os
+import re
+import time
+from pathlib import Path
+
+import requests
+from bs4 import BeautifulSoup
+
+BASE = "https://asia.pokemon-card.com"
+SG = f"{BASE}/sg"
+TOKEN = os.environ.get("LEAGUE_BOT_TOKEN", "")
+CHAT_ID = os.environ.get("LEAGUE_CHAT_ID", "-1002721945854")
+THREAD_ID = os.environ.get("LEAGUE_THREAD_ID", "23356")
+DRY = os.environ.get("DRY_RUN", "1") != "0" or not TOKEN
+MODE = os.environ.get("MODE", "check")
+STATE = Path("state/league.json")
+PREVIEW = Path("previews/league_preview.txt")
+SGT = dt.timezone(dt.timedelta(hours=8))
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                         "(KHTML, like Gecko) Chrome/124 Safari/537.36"}
+
+# League order and label for posts.
+LEAGUES = [
+    ("Master Ball League", "🟣 Master Ball League (MBL)"),
+    ("Premier Ball League", "🔴 Premier Ball League (PBL)"),
+    ("Ultra Ball League", "🟡 Ultra Ball League (UBL)"),
+    ("Great Ball League", "🔵 Great Ball League (GBL)"),
+    ("Build", "🧰 Build & Battle"),
+    ("3v3", "👥 3v3 / Showdown"),
+]
+TRACK = re.compile(r"Great Ball League|Ultra Ball League|Premier Ball League|Master Ball League|"
+                   r"Build\s*(?:&|and|&amp;)\s*Battle|3v3|3 vs 3|Showdown|Team Battle", re.I)
+NEWS_TRACK = re.compile(r"Ball League|Build\s*(?:&|and)\s*Battle|3v3|Showdown|Team Battle|"
+                        r"deck registration|waiting list|lottery|results|registration", re.I)
+REGIONS = ["Central", "North", "North East", "East", "West", "Other"]
+
+_preview = []
+
+
+def get(url, **params):
+    for attempt in range(3):
+        try:
+            r = requests.get(url, params=params, headers=HEADERS, timeout=30)
+            r.raise_for_status()
+            return r.text
+        except requests.RequestException as e:
+            print(f"fetch retry {attempt + 1}: {url} ({e})")
+            time.sleep(3)
+    raise RuntimeError(f"could not fetch {url}")
+
+
+def load_state():
+    if STATE.exists():
+        return json.loads(STATE.read_text())
+    return {"events": [], "news": []}
+
+
+def save_state(state):
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n")
+
+
+def send(text):
+    """Send one HTML message to the league topic (or print it in dry-run)."""
+    if DRY:
+        print("---- DRY RUN message ----\n" + text + "\n")
+        _preview.append(text)
+        return
+    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage", data={
+        "chat_id": CHAT_ID, "message_thread_id": THREAD_ID, "text": text,
+        "parse_mode": "HTML", "disable_web_page_preview": "true"}, timeout=30)
+    if not r.ok:
+        raise RuntimeError(f"Telegram error {r.status_code}: {r.text[:300]}")
+    time.sleep(1.5)
+
+
+def send_chunks(header, blocks):
+    """Send header + blocks, splitting so each message stays under Telegram's limit."""
+    msg = header
+    for b in blocks:
+        if len(msg) + len(b) + 2 > 3800:
+            send(msg)
+            msg = header + " (cont.)"
+        msg += "\n\n" + b
+    send(msg)
+
+
+# ---------- events ----------
+
+def list_events():
+    """All upcoming events on the event search (id, title, store, address)."""
+    today = dt.datetime.now(SGT).strftime("%m-%d-%Y")
+    out, seen = [], set()
+    for page in range(1, 40):
+        soup = BeautifulSoup(get(f"{SG}/event-search/search/", pageNo=page, startDate=today), "html.parser")
+        links = soup.select("a.eventLink")
+        if not links:
+            break
+        new = 0
+        for a in links:
+            m = re.search(r"/event-search/(\d+)/", a.get("href", ""))
+            if not m or m.group(1) in seen:
+                continue
+            seen.add(m.group(1))
+            new += 1
+            txt = lambda sel: (a.select_one(sel).get_text(" ", strip=True) if a.select_one(sel) else "")
+            out.append({"id": m.group(1), "title": txt(".eventTitle"),
+                        "store": txt(".organizer"), "place": txt(".place")})
+        if not new:
+            break
+    print(f"events listed: {len(out)}")
+    return out
+
+
+def event_details(eid):
+    return parse_details(get(f"{SG}/event-search/{eid}/"))
+
+
+def parse_details(page_html):
+    soup = BeautifulSoup(page_html, "html.parser")
+    d = {}
+
+    def cell(label):
+        for th in soup.select("section#outline th"):
+            if th.get_text(strip=True) == label:
+                td = th.find_next_sibling("td")
+                return td.get_text(" ", strip=True) if td else ""
+        return ""
+
+    times = [t.get_text(strip=True) for t in soup.select("header.detailHeader .eventDate time")]
+    if times:
+        m = re.match(r"(\d{2})\.(\d{2})\.(\d{4})\s+(\d{2}):(\d{2})", times[0])
+        if m:
+            d["start"] = dt.datetime(int(m[3]), int(m[1]), int(m[2]), int(m[4]), int(m[5]))
+        if len(times) > 1:
+            d["end_time"] = times[1]
+    region = "Other"
+    for div in soup.select("section#place div"):
+        m = re.fullmatch(r"(Central|North East|East|North|West|Other) Region", div.get_text(strip=True))
+        if m:
+            region = m[1]
+            break
+    d["region"] = region
+    period = soup.select(".entryPeriod time")
+    if len(period) >= 2:
+        d["reg_open"], d["reg_close"] = period[0].get_text(strip=True), period[1].get_text(strip=True)
+    lot = soup.select_one(".lotterySchedule time")
+    d["lottery"] = lot.get_text(strip=True) if lot else None
+    d["deck_reg"] = cell("Deck Registration")
+    d["fee"] = cell("Registration Fee")
+    d["capacity"] = cell("Capacity")
+    shop = soup.select_one("#host .name")
+    d["store"] = shop.get_text(strip=True) if shop else ""
+    return d
+
+
+def nice(datestr):
+    """'12.16.2026 21:00' -> 'Wed 16 Dec, 9:00pm'."""
+    m = re.match(r"(\d{2})\.(\d{2})\.(\d{4})(?:\s+(\d{2}):(\d{2}))?", datestr or "")
+    if not m:
+        return datestr
+    t = dt.datetime(int(m[3]), int(m[1]), int(m[2]), int(m[4] or 0), int(m[5] or 0))
+    out = t.strftime("%a %-d %b")
+    if m[4]:
+        out += ", " + t.strftime("%-I:%M%p").lower()
+    return out
+
+
+def league_of(title):
+    labels = dict(LEAGUES)
+    if re.search(r"3v3|3 vs 3|Showdown|Team Battle", title, re.I):
+        return labels["3v3"]
+    if re.search(r"Build\s*(&|and)\s*Battle", title, re.I):
+        return labels["Build"]
+    for key, label in LEAGUES:
+        if key.lower() in title.lower():
+            return label
+    return "📌 Other"
+
+
+def event_line(e):
+    d = e["d"]
+    when = d.get("start")
+    head = (when.strftime("%a %-d %b, ") + when.strftime("%-I:%M%p").lower()) if when else "Date TBC"
+    sub = re.sub(r"^\d{4}-\d{2}\s+Singapore\s+", "", e["title"])
+    division = ""
+    m = re.search(r"(All Ages|Masters|Senior|Junior) Division", sub)
+    if m:
+        division = f" · {m[1]}"
+    parts = [f"• <b>{html.escape(head)}</b> · {html.escape(d.get('store') or e['store'] or 'TBC', quote=False)}{division}"]
+    info = []
+    if d.get("reg_close"):
+        info.append(f"Reg closes {nice(d['reg_close'])}")
+    if d.get("lottery"):
+        info.append(f"Lottery results {nice(d['lottery'])}")
+    dr = d.get("deck_reg")
+    if dr and dr.lower() not in ("no need", "-", ""):
+        shown = nice(dr) if re.match(r"\d{2}\.", dr) else html.escape(dr)
+        info.append(f"Deck reg {shown}")
+    if d.get("fee"):
+        info.append(html.escape(d["fee"]))
+    link = f'<a href="{SG}/event-search/{e["id"]}/">Register</a>'
+    parts.append("  " + " · ".join(info + [link]))
+    return "\n".join(parts)
+
+
+def post_events(events, header):
+    by_league = {}
+    for e in events:
+        by_league.setdefault(league_of(e["title"]), []).append(e)
+    blocks = []
+    order = [label for _, label in LEAGUES] + ["📌 Other"]
+    for label in order:
+        evs = by_league.get(label)
+        if not evs:
+            continue
+        lines = [f"<b>{html.escape(label, quote=False)}</b>"]
+        for region in REGIONS:
+            reg = sorted([e for e in evs if e["d"].get("region") == region],
+                         key=lambda e: e["d"].get("start") or dt.datetime.max)
+            if not reg:
+                continue
+            lines.append(f"📍 <i>{region}</i>")
+            lines += [event_line(e) for e in reg]
+        blocks.append("\n".join(lines))
+    send_chunks(header, blocks)
+
+
+def run_events(state, post_all=False):
+    seen = set(state["events"])
+    tracked = [e for e in list_events() if TRACK.search(e["title"])]
+    print(f"tracked league/B&B/3v3 events: {len(tracked)}")
+    todo = tracked if post_all else [e for e in tracked if e["id"] not in seen]
+    print(f"to post: {len(todo)}")
+    for e in todo:
+        e["d"] = event_details(e["id"])
+        print(f"  {e['id']} {e['title']} | {e['store']} | {e['d']}")
+    if todo:
+        header = "📅 <b>Upcoming SG league events</b>" if post_all else "🆕 <b>New SG league events</b>"
+        post_events(todo, header)
+    for e in tracked:
+        if e["id"] not in state["events"]:
+            state["events"].append(e["id"])
+
+
+# ---------- news ----------
+
+def list_news():
+    soup = BeautifulSoup(get(f"{SG}/info/"), "html.parser")
+    out = []
+    for a in soup.select("a.info-column-item"):
+        href = a.get("href", "")
+        title_el = a.select_one(".info-column-item-title")
+        title = title_el.get_text(" ", strip=True) if title_el else a.get_text(" ", strip=True)
+        if href and title:
+            out.append({"url": href, "title": title})
+    print(f"news listed: {len(out)}")
+    return out
+
+
+def run_news(state):
+    seen = set(state["news"])
+    for n in list_news():
+        if n["url"] in seen:
+            continue
+        if NEWS_TRACK.search(n["title"]):
+            send(f"📢 <b>{html.escape(n['title'])}</b>\n<a href=\"{n['url']}\">Read more</a>")
+        state["news"].append(n["url"])
+
+
+def main():
+    state = load_state()
+    print(f"mode={MODE} dry={DRY}")
+    if MODE == "seed":
+        state["events"] = sorted({e["id"] for e in list_events() if TRACK.search(e["title"])})
+        state["news"] = [n["url"] for n in list_news()]
+        print(f"seeded {len(state['events'])} events, {len(state['news'])} news")
+    elif MODE == "digest":
+        run_events(state, post_all=True)
+        state["news"] = sorted(set(state["news"]) | {n["url"] for n in list_news()})
+    else:
+        run_events(state)
+        run_news(state)
+    if MODE == "seed" and not DRY:
+        save_state(state)
+        return
+    if DRY:
+        PREVIEW.parent.mkdir(parents=True, exist_ok=True)
+        PREVIEW.write_text("\n\n=====\n\n".join(_preview) or "(nothing new to post)\n")
+    else:
+        save_state(state)
+
+
+if __name__ == "__main__":
+    main()
