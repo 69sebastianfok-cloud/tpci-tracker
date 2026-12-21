@@ -37,7 +37,7 @@ jobs:
           LEAGUE_BOT_TOKEN: ${{ secrets.LEAGUE_BOT_TOKEN }}
           TOURNEY_THREAD_ID: "14946"
           MODE: ${{ github.event.inputs.mode || 'check' }}
-          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || vars.TOURNEY_LIVE == 'true') && '0' || '1' }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
         run: python scripts/tourney_post.py
       - name: Save state
         run: |
