@@ -1,18 +1,5 @@
 {
  "shows": {
-  "covecon-2026-12-22": {
-   "id": "covecon-2026-12-22",
-   "name": "CoveCon",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "hours": "12pm–8pm",
-   "venue": "SCAPE, The Trampoline by Access Singapore",
-   "admission": "",
-   "url": "https://www.zayntcg.com/trade-shows",
-   "region": "Central",
-   "firstSeen": "2026-12-22",
-   "changedAt": ""
-  },
   "award-x-tcg-tradeshow-2026-12-25": {
    "id": "award-x-tcg-tradeshow-2026-12-25",
    "name": "Award X TCG Tradeshow",
