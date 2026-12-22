@@ -304,7 +304,11 @@ def reg_status(d, now=None):
 
 def snap_of(d):
     return {k: d.get(k) or "" for k in ("reg_open", "reg_close", "lottery", "capacity", "fee", "deck_reg")} | {
-        "status": d.get("status", ""), "start": d["start"].isoformat() if d.get("start") else ""}
+        "status": d.get("status", ""), "start": d["start"].isoformat() if d.get("start") else "",
+        "reminded": d.get("reminded", "")}
+
+
+REMIND_FROM_HOUR = 8  # "happening today" reminder goes out on the first run from 8am SGT on the event day
 
 
 def run_events(state, post_all=False):
@@ -316,11 +320,27 @@ def run_events(state, post_all=False):
     print(f"tracked league/B&B/3v3 events: {len(tracked)}")
     for e in tracked:
         e["d"] = event_details(e["id"])
+        old = known.get(e["id"]) or {}
+        # The site drops the registration dates once an event is near or under way: that is not a date change,
+        # so keep the dates already known instead of treating the blanks as an update.
+        if not any(e["d"].get(k) for k in ("reg_open", "reg_close", "lottery")):
+            for k in ("reg_open", "reg_close", "lottery"):
+                if old.get(k):
+                    e["d"][k] = old[k]
+        e["d"]["reminded"] = old.get("reminded", "")
         e["d"]["status"] = reg_status(e["d"])
     if post_all:
         post_events(tracked, "📅 <b>Upcoming SG league events</b>")
     else:
-        buckets = {k: [] for k in ("new", "dates_new", "dates_upd", "Open", "Closed", "Lottery results out", "other")}
+        buckets = {k: [] for k in ("today", "new", "dates_new", "dates_upd", "Open", "Closed", "Lottery results out", "other")}
+        now = dt.datetime.now(SGT).replace(tzinfo=None)
+        today = now.date().isoformat()
+        for e in tracked:
+            start = e["d"].get("start")
+            if (start and start.date() == now.date() and now.hour >= REMIND_FROM_HOUR and now < start
+                    and e["id"] in known and e["d"].get("reminded") != today):
+                buckets["today"].append(e)
+                e["d"]["reminded"] = today
         for e in tracked:
             snap = snap_of(e["d"])
             if e["id"] not in known:
@@ -343,6 +363,7 @@ def run_events(state, post_all=False):
                     if stage in buckets:
                         buckets[stage].append(e)
         heads = [
+            ("today", "⏰ <b><u>REMINDER – HAPPENING TODAY</u></b>"),
             ("new", "🆕 <b><u>EVENT DETAILS ANNOUNCED</u></b>"),
             ("dates_new", "🗓 <b><u>REGISTRATION DATES ANNOUNCED</u></b>"),
             ("dates_upd", "🗓 <b><u>REGISTRATION DATES UPDATED</u></b>"),
