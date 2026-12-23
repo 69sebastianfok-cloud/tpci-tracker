@@ -7,7 +7,7 @@
       "capacity": "32 People",
       "fee": "$15 (Include any pack of shop choice)",
       "deck_reg": "No need",
-      "status": "Open",
+      "status": "Lottery results out",
       "start": "2026-12-26T12:30:00",
       "reminded": ""
     },
@@ -97,6 +97,28 @@
       "deck_reg": "Required",
       "status": "Open",
       "start": "2027-02-20T12:00:00",
+      "reminded": ""
+    },
+    "9597": {
+      "reg_open": "12.24.2026",
+      "reg_close": "02.05.2027 23:30",
+      "lottery": "02.05.2027 23:30",
+      "capacity": "32 People",
+      "fee": "",
+      "deck_reg": "Required",
+      "status": "Open",
+      "start": "2027-02-28T09:00:00",
+      "reminded": ""
+    },
+    "9596": {
+      "reg_open": "12.24.2026",
+      "reg_close": "02.05.2027 23:30",
+      "lottery": "02.05.2027 23:30",
+      "capacity": "32 People",
+      "fee": "",
+      "deck_reg": "Required",
+      "status": "Open",
+      "start": "2027-02-28T09:00:00",
       "reminded": ""
     },
     "9607": {
