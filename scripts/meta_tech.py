@@ -58,6 +58,8 @@ deck_lists = collections.Counter()
 card_lists = collections.Counter()
 # matchup effect: (target_deck, card) -> [W,L,T] vs opponents WITH card, and WITHOUT
 eff = collections.defaultdict(lambda: [[0, 0, 0], [0, 0, 0]])
+# controlled: (target, opp_archetype, card) -> [with, without]
+ctl = collections.defaultdict(lambda: [[0, 0, 0], [0, 0, 0]])
 # also: decks playing the card vs everyone (with vs without within the same archetype)
 own = collections.defaultdict(lambda: [[0, 0, 0], [0, 0, 0]])
 for t in events:
@@ -96,6 +98,7 @@ for t in events:
                 continue
             for c in TECH:
                 eff[(me[0], c)][0 if c in opp[1] else 1][r] += 1
+                ctl[(me[0], opp[0], c)][0 if c in opp[1] else 1][r] += 1
                 if me[1] is not None:
                     own[(me[0], c)][0 if c in me[1] else 1][r] += 1
     time.sleep(1.2)
@@ -136,3 +139,42 @@ for (d, c), (wi, wo) in own.items():
 rows.sort(reverse=True)
 for r in rows[:25]:
     print(f"  {r[1][:26]:26} + {r[2][:22]:22} {r[3]:4.1f}% (n={r[4]}) vs without {r[5]:4.1f}% (n={r[6]})  diff {r[0]:+.1f}")
+
+
+print("\n== CONTROLLED: target vs the SAME opponent archetype, opponent list WITH card vs WITHOUT (min 25 games each side) ==")
+pooled = collections.defaultdict(lambda: [0.0, 0])
+rows = []
+for (d, o, c), (wi, wo) in ctl.items():
+    p1, n1 = wr(wi)
+    p0, n0 = wr(wo)
+    if n1 >= 25 and n0 >= 25:
+        rows.append((p1 - p0, d, o, c, p1, n1, p0, n0))
+        w = min(n1, n0)
+        pooled[(d, c)][0] += (p1 - p0) * w
+        pooled[(d, c)][1] += w
+rows.sort()
+for r in rows[:30]:
+    print(f"  {r[1][:22]:22} vs {r[2][:20]:20} with {r[3][:20]:20} {r[4]:4.1f}% (n={r[5]}) | without {r[6]:4.1f}% (n={r[7]}) | {r[0]:+.1f}")
+print("  -- helps the target:")
+for r in rows[-12:][::-1]:
+    print(f"  {r[1][:22]:22} vs {r[2][:20]:20} with {r[3][:20]:20} {r[4]:4.1f}% (n={r[5]}) | without {r[6]:4.1f}% (n={r[7]}) | {r[0]:+.1f}")
+print("\n== POOLED controlled effect of an opponent's tech card on a target deck (weighted, min 80 weight) ==")
+pr_ = sorted(((v[0] / v[1], k, v[1]) for k, v in pooled.items() if v[1] >= 80))
+for e, (d, c), w in pr_[:25]:
+    print(f"  {d[:26]:26} hurt by opp {c[:22]:22} {e:+.1f} pts (weight {w})")
+print("  -- helps:")
+for e, (d, c), w in pr_[-8:][::-1]:
+    print(f"  {d[:26]:26} vs opp {c[:22]:22} {e:+.1f} pts (weight {w})")
+print("\n== SPECIFIC CHECKS ==")
+for d, c in [("Slowking", "Shaymin"), ("Dragapult", "Shaymin"), ("Dragapult Blaziken", "Shaymin"), ("Talonflame Dusknoir", "Psyduck"),
+             ("Dragapult Dusknoir", "Psyduck"), ("Dragapult", "Lillie's Clefairy ex"), ("Basic Box", "Budew"), ("Alakazam Dudunsparce", "Budew"),
+             ("Mega Excadrill", "Genesect"), ("Basic Box", "Genesect"), ("Slowking", "Genesect"), ("Slowking", "Psyduck"), ("Dragapult", "Psyduck")]:
+    wi, wo = eff[(d, c)]
+    p1, n1 = wr(wi); p0, n0 = wr(wo)
+    pc = pooled.get((d, c), [0, 0])
+    print(f"  {d} vs opp with {c}: {p1:.1f}% (n={n1}) vs without {p0:.1f}% (n={n0}); controlled {pc[0]/pc[1] if pc[1] else 0:+.1f} (w={pc[1]})")
+    for (dd, o, cc), (a, b) in ctl.items():
+        if dd == d and cc == c:
+            q1, m1 = wr(a); q0, m0 = wr(b)
+            if m1 >= 10 and m0 >= 10:
+                print(f"      vs {o}: with {q1:.0f}% (n={m1}) without {q0:.0f}% (n={m0})")
