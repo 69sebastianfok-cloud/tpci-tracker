@@ -22,6 +22,17 @@
       "start": "2027-01-16T12:00:00",
       "reminded": ""
     },
+    "9153": {
+      "reg_open": "10.29.2026",
+      "reg_close": "01.08.2027 23:00",
+      "lottery": "01.08.2027 23:00",
+      "capacity": "64 People",
+      "fee": "$15",
+      "deck_reg": "No need",
+      "status": "Open",
+      "start": "2027-01-16T14:00:00",
+      "reminded": ""
+    },
     "9106": {
       "reg_open": "10.29.2026",
       "reg_close": "01.16.2027 12:00",
