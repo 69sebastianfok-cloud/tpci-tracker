@@ -21,6 +21,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
+      - name: Dump details pages
+        run: python scripts/_dump_details.py
       - name: Dry run (prints only)
         env:
           DRY_RUN: "1"
