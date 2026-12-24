@@ -26,7 +26,7 @@ UA = {"User-Agent": "Mozilla/5.0 (tpci-tracker)"}
 START_FROM_H, START_TO_H = 19, 24
 LOOKAHEAD_DAYS = int(os.environ.get("LOOKAHEAD_DAYS", "7"))
 REMIND_MIN = int(os.environ.get("REMIND_MIN", "60"))
-TOKEN = os.environ.get("TPCI_BOT_TOKEN", "")
+TOKEN = os.environ.get("BOT_TOKEN", "")
 CHAT_ID = os.environ.get("CHAT_ID", "-1002721945854")
 THREAD_ID = os.environ.get("THREAD_ID", "63411")
 DRY = os.environ.get("DRY_RUN", "1") != "0" or not TOKEN

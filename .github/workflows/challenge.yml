@@ -1,6 +1,10 @@
 name: Online challenge alerts
 
 on:
+  schedule:
+    # every 15 minutes: new evening (7pm-12am SGT) Limitless online tournaments,
+    # "registration closing" and "registration closed" replies
+    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       run_mode:
@@ -9,13 +13,17 @@ on:
         options: [dry-run, post]
         default: dry-run
       sample:
-        description: "Print sample messages for the best current candidate"
+        description: "Print sample follow-up replies"
         type: choice
-        options: ["1", "0"]
-        default: "1"
+        options: ["0", "1"]
+        default: "0"
 
 permissions:
   contents: write
+
+concurrency:
+  group: challenge-alerts
+  cancel-in-progress: false
 
 jobs:
   check:
@@ -26,17 +34,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Which bots are the saved tokens
-        env:
-          T1: ${{ secrets.TPCI_BOT_TOKEN }}
-          T2: ${{ secrets.LEAGUE_BOT_TOKEN }}
-          T3: ${{ secrets.CHALLENGE_BOT_TOKEN }}
-        run: |
-          for v in T1 T2 T3; do t="${!v}"; [ -z "$t" ] && { echo "$v: not set"; continue; }
-            echo "$v: $(curl -s "https://api.telegram.org/bot$t/getMe" | python3 -c 'import sys,json;d=json.load(sys.stdin);print(d.get("result",{}).get("username") or d)')"; done
       - name: Run
         env:
-          TPCI_BOT_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
+          BOT_TOKEN: ${{ secrets.LEAGUE_BOT_TOKEN }}
           DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
           SAMPLE: ${{ github.event.inputs.sample || '0' }}
         run: python scripts/challenge_post.py
