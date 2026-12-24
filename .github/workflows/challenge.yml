@@ -26,6 +26,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
+      - name: Which bots are the saved tokens
+        env:
+          T1: ${{ secrets.TPCI_BOT_TOKEN }}
+          T2: ${{ secrets.LEAGUE_BOT_TOKEN }}
+          T3: ${{ secrets.CHALLENGE_BOT_TOKEN }}
+        run: |
+          for v in T1 T2 T3; do t="${!v}"; [ -z "$t" ] && { echo "$v: not set"; continue; }
+            echo "$v: $(curl -s "https://api.telegram.org/bot$t/getMe" | python3 -c 'import sys,json;d=json.load(sys.stdin);print(d.get("result",{}).get("username") or d)')"; done
       - name: Run
         env:
           TPCI_BOT_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
