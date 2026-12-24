@@ -1,0 +1,25 @@
+name: Weekly meta post
+
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "Folder under posts/meta"
+        default: "latest"
+      run_mode:
+        description: "dry-run prints only; post sends to the TPCi topic"
+        type: choice
+        options: [dry-run, post]
+        default: dry-run
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - env:
+          TPCI_BOT_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
+          FOLDER: ${{ github.event.inputs.folder }}
+          DRY_RUN: ${{ github.event.inputs.run_mode == 'post' && '0' || '1' }}
+        run: python scripts/meta_post.py
