@@ -2,6 +2,12 @@ name: Meta report (prints only)
 
 on:
   workflow_dispatch:
+    inputs:
+      script:
+        description: "Which report"
+        type: choice
+        options: [meta_deep, meta_report]
+        default: meta_deep
 
 permissions:
   contents: read
@@ -9,10 +15,11 @@ permissions:
 jobs:
   report:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests
-      - run: python scripts/meta_report.py
+      - run: python scripts/${{ github.event.inputs.script || 'meta_deep' }}.py
