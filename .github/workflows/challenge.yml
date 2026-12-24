@@ -1,0 +1,28 @@
+name: Online challenge finder
+
+on:
+  workflow_dispatch:
+    inputs:
+      debug:
+        description: "Print raw API fields"
+        type: choice
+        options: ["1", "0"]
+        default: "1"
+
+permissions:
+  contents: read
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Dry run (prints only)
+        env:
+          DRY_RUN: "1"
+          DEBUG: ${{ github.event.inputs.debug }}
+        run: python scripts/challenge_post.py
