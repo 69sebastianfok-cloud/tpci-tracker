@@ -1,20 +1,18 @@
-"""Limitless online 'challenge' alerts for the Pokemon group (topic 63411).
+"""Limitless online tournament alerts for the Pokemon group (topic 63411).
 
-Rules: upcoming PTCG online tournaments on play.limitlesstcg.com that start between
-19:00 and 23:59 Singapore time (any day) with at least MIN_PLAYERS registered.
-BO1 or BO3; finishing late is fine.
+Posts every upcoming PTCG online tournament on play.limitlesstcg.com that starts between
+19:00 and 23:59 Singapore time, once it is within LOOKAHEAD_DAYS of starting. No player minimum.
 
-Alerts, each posted once per tournament:
-  1. NEW       - when a tournament first meets the rules
-  2. CLOSING   - within REMIND_MIN minutes of start while registration is still open
-  3. CLOSED    - when Limitless shows registration closed
-  4. STARTED   - when the tournament moves to Ongoing (combined with CLOSED if both at once)
+Per tournament:
+  1. NEW post with SGT start / estimated end, players, prizes, format, BO1/BO3, registration status.
+  2. CLOSING reply (to the NEW post) within REMIND_MIN minutes of start while registration is open.
+  3. CLOSED reply (to the NEW post) when Limitless shows registration closed or the event goes live.
 
-DRY_RUN=1 (default) prints the messages and saves nothing. SAMPLE=1 prints example
-messages for the best current candidate even if it is under the player minimum.
+DRY_RUN=1 (default) prints the messages and saves nothing.
 """
 import html as htmllib
 import json
+import math
 import os
 import re
 from datetime import datetime, timedelta, timezone
@@ -25,8 +23,8 @@ import requests
 PLAY = "https://play.limitlesstcg.com"
 SGT = timezone(timedelta(hours=8))
 UA = {"User-Agent": "Mozilla/5.0 (tpci-tracker)"}
-MIN_PLAYERS = int(os.environ.get("MIN_PLAYERS", "32"))
 START_FROM_H, START_TO_H = 19, 24
+LOOKAHEAD_DAYS = int(os.environ.get("LOOKAHEAD_DAYS", "7"))
 REMIND_MIN = int(os.environ.get("REMIND_MIN", "60"))
 TOKEN = os.environ.get("TPCI_BOT_TOKEN", "")
 CHAT_ID = os.environ.get("CHAT_ID", "-1002721945854")
@@ -38,6 +36,7 @@ STATE = Path("state/challenge.json")
 
 def clean(h):
     h = re.sub(r"<(script|style).*?</\1>", " ", h, flags=re.S)
+    h = re.sub(r"<br\s*/?>|</p>|</li>|</h\d>", " . ", h)
     return htmllib.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h))).strip()
 
 
@@ -65,53 +64,117 @@ def table(path):
     return rows
 
 
-def structure(tid):
+def details(tid):
     t = clean(requests.get(f"{PLAY}/tournament/{tid}/details", headers=UA, timeout=60).text)
-    s = t[t.find("Tournament Structure"):t.find("Help How to Play")] if "Tournament Structure" in t else ""
-    parts = []
-    sw = re.search(r"(\d+) Swiss Rounds? - (BO\d)\s*(?:(\d+) minutes)?", s)
+    i = t.find("Tournament Structure")
+    s = t[i:t.find("Help How to Play")] if i >= 0 else ""
+    body = t[:i] if i >= 0 else t
+    d = {"swiss": None, "swiss_mode": None, "swiss_min": None, "top": None, "top_rounds": None,
+         "top_mode": None, "top_min": None}
+    sw = re.search(r"(\d+) Swiss Rounds? - (BO\d)\s*(?:(\d+) minutes|untimed)?", s)
     if sw:
-        parts.append(f"{sw.group(1)} Swiss rounds {sw.group(2)}" + (f" ({sw.group(3)} min)" if sw.group(3) else ""))
+        d.update(swiss=int(sw.group(1)), swiss_mode=sw.group(2), swiss_min=int(sw.group(3)) if sw.group(3) else None)
+    elif re.search(r"best[- ]of[- ]3|\bBo3\b", body, re.I) and not re.search(r"best[- ]of[- ]1|\bBo1\b", body, re.I):
+        d["swiss_mode"] = "BO3"
+    elif re.search(r"best[- ]of[- ]1|\bBo1\b", body + s, re.I):
+        d["swiss_mode"] = "BO1"
     adv = re.search(r"(\d+) players advance", s)
-    se = re.search(r"Single Elimination (?:Bracket|Rounds?) - (BO\d)", s)
-    if adv or se:
-        parts.append("Top " + (adv.group(1) if adv else "cut") + (f" {se.group(1)}" if se else ""))
-    return " → ".join(parts) or "See details page"
+    if adv:
+        d["top"] = int(adv.group(1))
+    se = re.search(r"(?:(\d+) )?Single Elimination (?:Bracket|Rounds?) - (BO\d)\s*(?:(\d+) minutes)?", s)
+    if se:
+        d.update(top_rounds=int(se.group(1)) if se.group(1) else None, top_mode=se.group(2),
+                 top_min=int(se.group(3)) if se.group(3) else None)
+        if not d["top"] and d["top_rounds"]:
+            d["top"] = 2 ** d["top_rounds"]
+    d["prize"] = prize(body)
+    return d
 
 
-def when(dt):
-    return f"{dt:%a %d %b}, {dt:%I:%M%p}".replace(" 0", " ").replace("AM", "am").replace("PM", "pm")
+def prize(body):
+    txt = re.sub(r"\s*\.\s*(\.\s*)+", ". ", body)
+    m = re.search(r"(?:Prizes?|Prizing|Payout|Rewards?)\s*[:\-–]?\s*(.{10,220}?)(?:\.\s|$)", txt, re.I)
+    if m:
+        return re.sub(r"\s+", " ", m.group(1)).strip(" .:-")[:200]
+    hits = re.findall(r"(?:US)?\$\s?\d[\d,]*(?:\.\d\d)?(?: USD)?|\d+\+?\s*(?:TCG Live |PTCGL |game )?codes", txt, re.I)
+    seen = []
+    for h in hits:
+        if h.lower() not in [x.lower() for x in seen]:
+            seen.append(h)
+    return ", ".join(seen[:4]) if seen else ""
 
 
-def card(r, header):
-    cap = f" / {r['cap']}" if r["cap"] else ""
+def est_end(r, d):
+    n = max(r["players"], 4)
+    swiss = d["swiss"] or max(3, math.ceil(math.log2(n)))
+    sm = d["swiss_min"] or (50 if d["swiss_mode"] == "BO3" else 30)
+    minutes = swiss * (sm + 5)
+    top = d["top"] if d["top"] and d["top"] < n else 0
+    if top >= 2:
+        rounds = d["top_rounds"] or int(math.log2(top))
+        tm = d["top_min"] or (50 if (d["top_mode"] or d["swiss_mode"]) == "BO3" else 30)
+        minutes += rounds * (tm + 5)
+    return r["start"] + timedelta(minutes=minutes), swiss
+
+
+def t12(dt):
+    return f"{dt:%I:%M%p}".lstrip("0").replace("AM", "am").replace("PM", "pm")
+
+
+def day(dt):
+    return f"{dt:%a} {dt.day} {dt:%b}"
+
+
+def reg_line(r, closed=False):
+    if closed or not r["reg_open"] and r["start"] <= datetime.now(SGT):
+        return "🔴 <b>Registration CLOSED</b>"
+    if r["reg_open"]:
+        return "🟢 Registration open"
+    return "⚪ Registration not open yet"
+
+
+def new_post(r, d):
+    end, swiss = est_end(r, d)
+    mode = d["swiss_mode"] or "?"
+    struct = f"{swiss} Swiss rounds, {mode}" + (f" ({d['swiss_min']} min)" if d["swiss_min"] else "")
+    if d["top"] and d["top"] >= 2:
+        struct += f" → Top {d['top']}" + (f" {d['top_mode']}" if d["top_mode"] else "")
+    cap = f" / {r['cap']} cap" if r["cap"] else ""
+    end_day = "" if end.date() == r["start"].date() else f" ({day(end)})"
     return "\n".join([
-        f"<b>{header}</b>",
+        "<b>🆕 ONLINE TOURNAMENT</b>",
         "",
         f"🏆 <b>{esc(r['name'])}</b>",
         f"👤 {esc(r['org'])}",
-        f"🕖 {when(r['start'])} (SGT)",
-        f"👥 {r['players']}{cap} registered",
-        f"🃏 {esc(r.get('format') or 'Format: see page')} · {esc(r.get('platform') or '')}",
-        f"⚔️ {esc(r.get('structure') or 'See details page')}",
+        "",
+        f"📅 <b>{day(r['start'])} · Singapore time</b>",
+        f"🕖 Start: <b>{t12(r['start'])}</b>",
+        f"🏁 Est. end: <b>~{t12(end)}</b>{end_day}",
+        "",
+        f"👥 Players: {r['players']} registered{cap}",
+        f"🎁 Prizes: {esc(d['prize']) or 'not listed'}",
+        f"🃏 Format: {esc(r['format'] or 'see page')} · {esc(r['platform'] or 'online')}",
+        f"⚔️ <b>{mode}</b> · {struct}",
+        reg_line(r),
+        "",
         f"🔗 {PLAY}/tournament/{r['id']}/details",
+        "<i>End time is an estimate from the current registrations.</i>",
     ])
 
 
-def send(text):
+def send(text, reply_to=None):
     if DRY:
-        print("----- [dry-run] message -----\n" + text + "\n")
-        return True
-    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage", timeout=60, data={
-        "chat_id": CHAT_ID, "message_thread_id": THREAD_ID, "text": text,
-        "parse_mode": "HTML", "disable_web_page_preview": "true"})
+        print(f"----- [dry-run] message{' (reply to ' + str(reply_to) + ')' if reply_to else ''} -----\n{text}\n")
+        return 1
+    data = {"chat_id": CHAT_ID, "message_thread_id": THREAD_ID, "text": text,
+            "parse_mode": "HTML", "disable_web_page_preview": "true"}
+    if reply_to:
+        data["reply_parameters"] = json.dumps({"message_id": reply_to, "allow_sending_without_reply": True})
+    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage", data=data, timeout=60)
     if not r.ok:
         print("telegram error", r.status_code, r.text[:300])
-    return r.ok
-
-
-def in_window(dt):
-    return START_FROM_H <= dt.hour < START_TO_H
+        return None
+    return r.json()["result"]["message_id"]
 
 
 def main():
@@ -119,57 +182,49 @@ def main():
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     up = table("/tournaments/upcoming")
     ongoing = table("/tournaments/ongoing")
-    print(f"dry_run={DRY} min_players={MIN_PLAYERS}; {len(up)} upcoming, {len(ongoing)} ongoing, {len(state)} tracked")
+    window = sorted((r for r in up.values() if START_FROM_H <= r["start"].hour < START_TO_H
+                     and r["start"] - now <= timedelta(days=LOOKAHEAD_DAYS)), key=lambda x: x["start"])
+    print(f"dry_run={DRY}; {len(up)} upcoming, {len(ongoing)} ongoing, {len(window)} in window, {len(state)} tracked")
 
-    window = [r for r in up.values() if in_window(r["start"])]
-    for r in sorted(window, key=lambda x: x["start"]):
-        print(f"  window: {when(r['start'])} | {r['players']}{'/'+str(r['cap']) if r['cap'] else ''} | {r['name'][:60]}")
-
-    # 1. NEW
     for r in window:
-        if r["id"] in state or r["players"] < MIN_PLAYERS:
+        if r["id"] in state:
             continue
-        r["structure"] = structure(r["id"])
-        if send(card(r, "🆕 NEW ONLINE CHALLENGE")):
-            state[r["id"]] = {"name": r["name"], "start": r["start"].isoformat(), "structure": r["structure"],
-                              "closing": False, "closed": False, "started": False}
+        mid = send(new_post(r, details(r["id"])))
+        if mid:
+            state[r["id"]] = {"name": r["name"], "start": r["start"].isoformat(), "msg": mid,
+                              "closing": False, "closed": False}
 
-    # 2-4. follow-ups for tracked tournaments
     for tid, s in list(state.items()):
         start = datetime.fromisoformat(s["start"])
-        r = up.get(tid) or ongoing.get(tid)
-        if r:
-            r["structure"] = s.get("structure")
-        is_on = tid in ongoing
-        if r and not is_on and r["reg_open"] and not s["closing"] and timedelta(0) < start - now <= timedelta(minutes=REMIND_MIN):
-            mins = int((start - now).total_seconds() // 60)
-            if send(card(r, f"⏳ REGISTRATION CLOSING — starts in about {mins} min. Check-in is open!")):
+        r = up.get(tid)
+        live = tid in ongoing
+        title = f"🏆 <b>{esc(s['name'])}</b>\n🕖 {day(start)}, {t12(start)} (SGT)"
+        if r and r["reg_open"] and not s["closing"] and not s["closed"] \
+                and timedelta(0) < start - now <= timedelta(minutes=REMIND_MIN):
+            mins = max(1, int((start - now).total_seconds() // 60))
+            if send(f"⏳ <b>REGISTRATION CLOSING SOON</b> — starts in ~{mins} min. Check-in is open!\n"
+                    f"{title}\n👥 {r['players']} registered\n🔗 {PLAY}/tournament/{tid}/register", s["msg"]):
                 s["closing"] = True
-        closed_now = not s["closed"] and r is not None and (not r["reg_open"] or is_on)
-        started_now = not s["started"] and is_on
-        if closed_now and started_now:
-            if send(card(r, "🔒 REGISTRATION CLOSED · ▶️ TOURNAMENT HAS STARTED")):
-                s["closed"] = s["started"] = True
-        elif closed_now:
-            if send(card(r, "🔒 REGISTRATION CLOSED")):
+        if not s["closed"] and ((r and not r["reg_open"] and now >= start - timedelta(hours=2)) or live
+                                or (r is None and now >= start)):
+            players = (r or ongoing.get(tid) or {}).get("players")
+            if send(f"🔴 <b>REGISTRATION CLOSED</b>\n{title}" + (f"\n👥 Final: {players} players" if players else ""), s["msg"]):
                 s["closed"] = True
-        elif started_now:
-            if send(card(r, "▶️ TOURNAMENT HAS STARTED — good luck everyone!")):
-                s["started"] = True
-        if now - start > timedelta(days=1) or (r is None and now > start + timedelta(hours=2)):
+        if now - start > timedelta(days=1):
             del state[tid]
 
     if SAMPLE and window:
-        r = max(window, key=lambda x: x["players"])
-        r["structure"] = structure(r["id"])
-        print("===== SAMPLE messages (best current candidate, ignoring the player minimum) =====")
-        for h in ["🆕 NEW ONLINE CHALLENGE", "⏳ REGISTRATION CLOSING — starts in about 60 min. Check-in is open!",
-                  "🔒 REGISTRATION CLOSED", "▶️ TOURNAMENT HAS STARTED — good luck everyone!"]:
-            print("----- sample -----\n" + card(r, h) + "\n")
+        r = window[0]
+        start = r["start"]
+        title = f"🏆 <b>{esc(r['name'])}</b>\n🕖 {day(start)}, {t12(start)} (SGT)"
+        print("===== SAMPLE follow-up replies for the first one =====")
+        send(f"⏳ <b>REGISTRATION CLOSING SOON</b> — starts in ~60 min. Check-in is open!\n{title}\n"
+             f"👥 {r['players']} registered\n🔗 {PLAY}/tournament/{r['id']}/register", "<first post>")
+        send(f"🔴 <b>REGISTRATION CLOSED</b>\n{title}\n👥 Final: {r['players']} players", "<first post>")
 
     if not DRY:
         STATE.parent.mkdir(exist_ok=True)
-        STATE.write_text(json.dumps(state, indent=2))
+        STATE.write_text(json.dumps(state, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":
