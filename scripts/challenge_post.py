@@ -64,7 +64,7 @@ def table(path):
     return rows
 
 
-def details(tid):
+def details(tid, name=""):
     t = clean(requests.get(f"{PLAY}/tournament/{tid}/details", headers=UA, timeout=60).text)
     i = t.find("Tournament Structure")
     s = t[i:t.find("Help How to Play")] if i >= 0 else ""
@@ -74,9 +74,9 @@ def details(tid):
     sw = re.search(r"(\d+) Swiss Rounds? - (BO\d)\s*(?:(\d+) minutes|untimed)?", s)
     if sw:
         d.update(swiss=int(sw.group(1)), swiss_mode=sw.group(2), swiss_min=int(sw.group(3)) if sw.group(3) else None)
-    elif re.search(r"best[- ]of[- ]3|\bBo3\b", body, re.I) and not re.search(r"best[- ]of[- ]1|\bBo1\b", body, re.I):
+    elif ("Swiss" in s or not s) and re.search(r"best[- ]of[- ]3|\bBo3\b", body, re.I) and not re.search(r"best[- ]of[- ]1|\bBo1\b", body, re.I):
         d["swiss_mode"] = "BO3"
-    elif re.search(r"best[- ]of[- ]1|\bBo1\b", body + s, re.I):
+    elif ("Swiss" in s or not s) and re.search(r"best[- ]of[- ]1|\bBo1\b", body + s, re.I):
         d["swiss_mode"] = "BO1"
     adv = re.search(r"(\d+) players advance", s)
     if adv:
@@ -87,25 +87,31 @@ def details(tid):
                  top_min=int(se.group(3)) if se.group(3) else None)
         if not d["top"] and d["top_rounds"]:
             d["top"] = 2 ** d["top_rounds"]
-    d["prize"] = prize(body)
+    d["prize"] = prize(name, body)
     return d
 
 
-def prize(body):
+AMOUNT = r"(?:US)?\$\s?\d[\d,]*(?:\.\d\d)?(?:\s?USD)?|\d+\+?\s*(?:TCG Live |PTCGL |game |prize )?codes?|\d+\s*(?:USD|EUR|€|£)"
+
+
+def prize(name, body):
     txt = re.sub(r"\s*\.\s*(\.\s*)+", ". ", body)
-    m = re.search(r"(?:Prizes?|Prizing|Payout|Rewards?)\s*[:\-–]?\s*(.{10,220}?)(?:\.\s|$)", txt, re.I)
-    if m:
-        return re.sub(r"\s+", " ", m.group(1)).strip(" .:-")[:200]
-    hits = re.findall(r"(?:US)?\$\s?\d[\d,]*(?:\.\d\d)?(?: USD)?|\d+\+?\s*(?:TCG Live |PTCGL |game )?codes", txt, re.I)
+    for m in re.finditer(r"(?:Prizes?|Prizing|Payout|Rewards?)\b\s*[:\-–]?\s*(.{5,200}?)(?:\.\s|$)", txt, re.I):
+        if re.search(AMOUNT, m.group(1), re.I) or re.search(r"\b1st\b|1\. ?place|first place", m.group(1), re.I):
+            return re.sub(r"\s+", " ", m.group(1)).strip(" .:-")[:180]
     seen = []
-    for h in hits:
+    for h in re.findall(AMOUNT, name + " . " + txt, re.I):
+        h = h.strip()
         if h.lower() not in [x.lower() for x in seen]:
             seen.append(h)
-    return ", ".join(seen[:4]) if seen else ""
+    return ", ".join(seen[:4])
 
 
 def est_end(r, d):
     n = max(r["players"], 4)
+    if not d["swiss"] and d["top_mode"] and not d["swiss_mode"]:
+        rounds = math.ceil(math.log2(n))
+        return r["start"] + timedelta(minutes=rounds * ((d["top_min"] or (50 if d["top_mode"] == "BO3" else 30)) + 5)), 0
     swiss = d["swiss"] or max(3, math.ceil(math.log2(n)))
     sm = d["swiss_min"] or (50 if d["swiss_mode"] == "BO3" else 30)
     minutes = swiss * (sm + 5)
@@ -125,19 +131,22 @@ def day(dt):
     return f"{dt:%a} {dt.day} {dt:%b}"
 
 
-def reg_line(r, closed=False):
-    if closed or not r["reg_open"] and r["start"] <= datetime.now(SGT):
-        return "🔴 <b>Registration CLOSED</b>"
+def reg_line(r):
     if r["reg_open"]:
-        return "🟢 Registration open"
+        return "🟢 Registration OPEN"
+    if r["start"] - datetime.now(SGT) <= timedelta(hours=2):
+        return "🔴 <b>Registration CLOSED</b>"
     return "⚪ Registration not open yet"
 
 
 def new_post(r, d):
     end, swiss = est_end(r, d)
-    mode = d["swiss_mode"] or "?"
-    struct = f"{swiss} Swiss rounds, {mode}" + (f" ({d['swiss_min']} min)" if d["swiss_min"] else "")
-    if d["top"] and d["top"] >= 2:
+    mode = d["swiss_mode"] or d["top_mode"] or "?"
+    if not d["swiss"] and d["top_mode"] and not d["swiss_mode"]:
+        struct = f"Single elimination, {d['top_mode']}"
+    else:
+        struct = f"{swiss} Swiss rounds, {mode}" + (f" ({d['swiss_min']} min)" if d["swiss_min"] else "")
+    if d["swiss"] and d["top"] and d["top"] >= 2:
         struct += f" → Top {d['top']}" + (f" {d['top_mode']}" if d["top_mode"] else "")
     cap = f" / {r['cap']} cap" if r["cap"] else ""
     end_day = "" if end.date() == r["start"].date() else f" ({day(end)})"
@@ -152,7 +161,7 @@ def new_post(r, d):
         f"🏁 Est. end: <b>~{t12(end)}</b>{end_day}",
         "",
         f"👥 Players: {r['players']} registered{cap}",
-        f"🎁 Prizes: {esc(d['prize']) or 'not listed'}",
+        f"🎁 Prizes: {esc(d['prize']) or 'see tournament page'}",
         f"🃏 Format: {esc(r['format'] or 'see page')} · {esc(r['platform'] or 'online')}",
         f"⚔️ <b>{mode}</b> · {struct}",
         reg_line(r),
@@ -189,7 +198,9 @@ def main():
     for r in window:
         if r["id"] in state:
             continue
-        mid = send(new_post(r, details(r["id"])))
+        if not r["reg_open"] and r["start"] - now <= timedelta(hours=2):
+            continue  # already closed, too late to join
+        mid = send(new_post(r, details(r["id"], r["name"])))
         if mid:
             state[r["id"]] = {"name": r["name"], "start": r["start"].isoformat(), "msg": mid,
                               "closing": False, "closed": False}
