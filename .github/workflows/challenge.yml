@@ -1,19 +1,24 @@
-name: Online challenge finder
+name: Online challenge alerts
 
 on:
   workflow_dispatch:
     inputs:
-      debug:
-        description: "Print raw API fields"
+      run_mode:
+        description: "dry-run prints only; post sends to the group"
+        type: choice
+        options: [dry-run, post]
+        default: dry-run
+      sample:
+        description: "Print sample messages for the best current candidate"
         type: choice
         options: ["1", "0"]
         default: "1"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
-  find:
+  check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -21,8 +26,20 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Dry run (prints only)
+      - name: Run
         env:
-          DRY_RUN: "1"
-          DEBUG: ${{ github.event.inputs.debug }}
+          TPCI_BOT_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
+          SAMPLE: ${{ github.event.inputs.sample || '0' }}
         run: python scripts/challenge_post.py
+      - name: Save state
+        if: ${{ github.event.inputs.run_mode == 'post' || github.event_name == 'schedule' }}
+        run: |
+          if [ -n "$(git status --porcelain state)" ]; then
+            git config user.name "tpci-tracker"
+            git config user.email "tpci-tracker@users.noreply.github.com"
+            git add state
+            git commit -m "Challenge alerts state"
+            git pull --rebase -q origin main
+            git push -q origin main
+          fi
