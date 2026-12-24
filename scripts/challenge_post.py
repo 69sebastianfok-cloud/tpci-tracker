@@ -42,20 +42,26 @@ def parse_dt(s):
 
 
 def upcoming():
-    now = datetime.now(timezone.utc)
-    seen, out = set(), []
-    for page in range(1, 8):
-        items = get("/tournaments", game="PTCG", limit=100, page=page)
-        if not items:
-            break
-        for t in items:
-            if t["id"] in seen or not t.get("date"):
-                continue
-            seen.add(t["id"])
-            if parse_dt(t["date"]) > now:
-                out.append(t)
-        if all(parse_dt(t["date"]) < now for t in items if t.get("date")):
-            break
+    """Scrape the Upcoming tab (the API list only returns past events)."""
+    import re
+    html = requests.get(f"{PLAY}/tournaments/upcoming", params={"game": "PTCG"}, timeout=60,
+                        headers={"User-Agent": "Mozilla/5.0"}).text
+    if DEBUG:
+        i = html.find("/tournament/")
+        print("RAW HTML ROW", html[max(0, i - 900):i + 900].replace("\n", " "))
+    out, seen = [], set()
+    for row in re.findall(r"<tr[^>]*>.*?</tr>", html, flags=re.S):
+        m = re.search(r"/tournament/([0-9a-f]{24})/", row)
+        if not m or m.group(1) in seen:
+            continue
+        tid = m.group(1)
+        seen.add(tid)
+        name = re.sub(r"<[^>]+>", "", (re.search(r'/details"[^>]*>(.*?)</a>', row, re.S) or m).group(1)).strip()
+        reg = re.search(r"(\d+)\s*(?:/\s*(\d+))?\s*Registration", re.sub(r"<[^>]+>", " ", row))
+        attrs = dict(re.findall(r'data-([a-z-]+)="([^"]*)"', row))
+        out.append({"id": tid, "name": name, "players": int(reg.group(1)) if reg else 0,
+                    "cap": int(reg.group(2)) if reg and reg.group(2) else None,
+                    "open": "/register" in row, "attrs": attrs})
     return out
 
 
@@ -84,15 +90,18 @@ def main():
     items = upcoming()
     print(f"upcoming PTCG tournaments: {len(items)}")
     picks = []
-    for i, t in enumerate(sorted(items, key=lambda x: x["date"])):
+    for i, t in enumerate(items):
         d = get(f"/tournaments/{t['id']}/details")
         if DEBUG and i < 2:
-            print("RAW LIST ITEM", json.dumps(t)[:600])
-            print("RAW DETAILS", json.dumps(d)[:1500])
+            print("RAW ROW", json.dumps(t)[:600])
+            print("RAW DETAILS", json.dumps(d)[:2500])
+        t["date"] = d.get("date") or t["attrs"].get("time")
+        if not t["date"]:
+            print("skip  no date:", t["name"]); continue
         start = parse_dt(t["date"]).astimezone(SGT)
         modes, swiss, cut = phases_info(d)
         players = int(t.get("players") or 0)
-        cap = d.get("maxPlayers") or d.get("playerCap") or d.get("max_players")
+        cap = t.get("cap") or d.get("maxPlayers") or d.get("playerCap")
         rounds, top = est_rounds(max(players, MIN_PLAYERS + 1), swiss, cut)
         end = start + timedelta(minutes=(rounds + top) * ROUND_MIN_BO3)
         midnight = start.replace(hour=0, minute=0, second=0, microsecond=0) + timedelta(hours=END_BY_H)
@@ -105,7 +114,7 @@ def main():
             reasons.append(f"ends ~{end:%H:%M}")
         if players <= MIN_PLAYERS:
             reasons.append(f"{players} reg (cap {cap})")
-        line = (f"{start:%a %d %b %H:%M} SGT | {t['name'][:55]} | {t.get('format')} | "
+        line = (f"{start:%a %d %b %H:%M} SGT | {t['name'][:55]} | {d.get('format')} | "
                 f"{players} reg, cap {cap} | {'/'.join(sorted(m for m in modes if m)) or '?'} | "
                 f"swiss {swiss or '?'} est {rounds}+{top} rds -> ends ~{end:%H:%M}")
         print(("PICK  " if not reasons else "skip  ") + line + ("" if not reasons else "  [" + "; ".join(reasons) + "]"))
