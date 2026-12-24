@@ -1,0 +1,14 @@
+name: Online challenge intro message
+
+on:
+  workflow_dispatch:
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - env:
+          BOT_TOKEN: ${{ secrets.LEAGUE_BOT_TOKEN }}
+        run: python scripts/challenge_announce.py
