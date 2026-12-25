@@ -1,11 +1,4 @@
 {
-  "6b2d08be5f0cd3586df62d00": {
-    "name": "Merry Christmas TCG Tour 🎄",
-    "start": "2026-12-24T21:00:00+08:00",
-    "msg": 63559,
-    "closing": true,
-    "closed": true
-  },
   "6b2c904c5f0cd3586df62ad7": {
     "name": "SEASAC League Challenge #13 (SEASON 7) [50 CODES]",
     "start": "2026-12-25T19:30:00+08:00",
@@ -18,7 +11,7 @@
     "start": "2026-12-25T21:00:00+08:00",
     "msg": 63561,
     "closing": true,
-    "closed": false
+    "closed": true
   },
   "6b2c90765f0cd3586df62ad8": {
     "name": "SEASAC League Challenge #14 (SEASON 7) [50 CODES]",
