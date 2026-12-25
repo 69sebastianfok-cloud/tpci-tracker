@@ -17,7 +17,7 @@
     "name": "Expanded Showroom - PTCGL Expanded #5",
     "start": "2026-12-25T21:00:00+08:00",
     "msg": 63561,
-    "closing": false,
+    "closing": true,
     "closed": false
   },
   "6b2c90765f0cd3586df62ad8": {
