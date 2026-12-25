@@ -1,10 +1,12 @@
 name: cardshow-tracker
 
 # Daily 6am SGT: Monday roundup of the week's shows, new/changed shows on other days.
+# Daily 8pm SGT: reminder of the shows running tomorrow.
 # A push that changes the script runs a dry-run roundup and saves it to previews/cardshow_preview.txt.
 on:
   schedule:
     - cron: "0 22 * * *"   # 22:00 UTC = 6:00am Singapore
+    - cron: "0 12 * * *"   # 12:00 UTC = 8:00pm Singapore: reminder of tomorrow's shows
   push:
     branches: [main]
     paths: ["scripts/cardshow_post.py", ".github/workflows/cardshow.yml"]
@@ -44,7 +46,7 @@ jobs:
           CARDSHOW_BOT_TOKEN: ${{ secrets.CARDSHOW_BOT_TOKEN }}
           CARDSHOW_THREAD_ID: ${{ vars.CARDSHOW_THREAD_ID }}
           CARDSHOW_HOOK_URL: ${{ secrets.CARDSHOW_HOOK_URL }}
-          MODE: ${{ github.event.inputs.mode || (github.event_name == 'push' && 'roundup' || 'auto') }}
+          MODE: ${{ github.event.inputs.mode || (github.event_name == 'push' && 'roundup') || (github.event.schedule == '0 12 * * *' && 'tomorrow') || 'auto' }}
           DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
         run: python scripts/cardshow_post.py
       - name: Save state and preview
