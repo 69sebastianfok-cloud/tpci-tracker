@@ -454,6 +454,45 @@
    "region": "Central",
    "firstSeen": "2026-12-22",
    "changedAt": ""
+  },
+  "award-x-tcg-tradeshow-2027-03-06": {
+   "id": "award-x-tcg-tradeshow-2027-03-06",
+   "name": "Award X TCG Tradeshow",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "hours": "11am–8pm",
+   "venue": "Tan Boon Liat Building",
+   "admission": "",
+   "url": "https://www.zayntcg.com/trade-shows",
+   "region": "Central",
+   "firstSeen": "2026-12-26",
+   "changedAt": ""
+  },
+  "sg-collectibles-card-show-sccs-2027-03-06": {
+   "id": "sg-collectibles-card-show-sccs-2027-03-06",
+   "name": "SG Collectibles & Card Show (SCCS)",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "hours": "",
+   "venue": "Singapore Expo",
+   "admission": "",
+   "url": "https://www.zayntcg.com/trade-shows",
+   "region": "East",
+   "firstSeen": "2026-12-26",
+   "changedAt": ""
+  },
+  "the-playground-tradeshow-2027-03-06": {
+   "id": "the-playground-tradeshow-2027-03-06",
+   "name": "The Playground Tradeshow",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "hours": "11am–9pm",
+   "venue": "PICO Singapore",
+   "admission": "",
+   "url": "https://www.zayntcg.com/trade-shows",
+   "region": "Central",
+   "firstSeen": "2026-12-26",
+   "changedAt": ""
   }
  },
  "lastRoundup": "2026-12-22",
