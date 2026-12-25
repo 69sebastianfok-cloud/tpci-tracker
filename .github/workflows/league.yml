@@ -3,6 +3,7 @@ name: league-tracker
 on:
   schedule:
     - cron: "*/15 * * * *"   # every 15 min: new SG league events, registration open/close, lottery, news
+    - cron: "0 22 * * 4"     # Thu 22:00 UTC = Fri 6:00am SGT: roundup of next week's events
   workflow_dispatch:
     inputs:
       mode:
@@ -37,7 +38,7 @@ jobs:
         env:
           LEAGUE_BOT_TOKEN: ${{ secrets.LEAGUE_BOT_TOKEN }}
           LEAGUE_THREAD_ID: "23356"
-          MODE: ${{ github.event.inputs.mode || 'check' }}
+          MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 22 * * 4' && 'weekly') || 'check' }}
           DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
         run: python scripts/league_post.py
       - name: Save state / previews
