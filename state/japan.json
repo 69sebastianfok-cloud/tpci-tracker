@@ -1,13 +1,13 @@
 {
   "events": {
     "cl2027-宮城": {
-      "status": "Details not announced yet",
-      "url": null,
+      "status": "Details out, entry dates TBA",
+      "url": "https://www.pokemon-card.com/info/005787.html",
       "entry_from": "",
       "entry_to": "",
       "lottery": "",
       "capacity": "",
-      "fee": "",
+      "fee": "無料",
       "start": "2027-02-12",
       "venue": "夢メッセみやぎ"
     },
@@ -201,9 +201,11 @@
     "https://www.pokemon-card.com/info/005767.html",
     "https://www.pokemon-card.com/info/005783.html",
     "https://www.pokemon-card.com/info/005786.html",
+    "https://www.pokemon-card.com/info/005787.html",
     "https://www.pokemon-card.com/info/005815.html",
     "https://www.pokemon-card.com/info/005816.html",
     "https://www.pokemon-card.com/info/005819.html",
+    "https://www.pokemon-card.com/info/005827.html",
     "https://www.pokemon-card.com/products/mega/mg.html",
     "https://www.pokemon-card.com/rules/index.html#s1",
     "https://www.pokemon-team-masters.com/pages/news/news-detail/news-detail?id=11",
