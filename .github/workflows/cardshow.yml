@@ -44,7 +44,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CARDSHOW_BOT_TOKEN: ${{ secrets.CARDSHOW_BOT_TOKEN }}
-          CARDSHOW_THREAD_ID: ${{ vars.CARDSHOW_THREAD_ID }}
+          CARDSHOW_THREAD_ID: ${{ vars.CARDSHOW_THREAD_ID || '61613' }}
           CARDSHOW_HOOK_URL: ${{ secrets.CARDSHOW_HOOK_URL }}
           MODE: ${{ github.event.inputs.mode || (github.event_name == 'push' && 'roundup') || (github.event.schedule == '0 12 * * *' && 'tomorrow') || 'auto' }}
           DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
