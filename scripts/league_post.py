@@ -7,7 +7,8 @@ Watches the Singapore Pokemon TCG Trainers Website and posts to the league topic
   * new league news (registration open, deadlines, waiting lists, results)
 
 Modes (MODE env): check (default) posts what is new; seed marks everything current as
-seen without posting; digest posts every upcoming tracked event (one-off).
+seen without posting; digest posts every upcoming tracked event (one-off); weekly posts the
+roundup of next week's events (Mon-Sun), run on Fridays.
 DRY_RUN=1 prints and writes previews/league_preview.txt instead of posting.
 """
 import datetime as dt
@@ -379,6 +380,41 @@ def run_events(state, post_all=False):
     state["events"] = {e["id"]: snap_of(e["d"]) for e in tracked}
 
 
+def run_weekly(state):
+    """Friday roundup of every tracked event next Mon-Sun. Leaves the alert state alone so the
+    15-minute checks still announce every change."""
+    today = dt.datetime.now(SGT).date()
+    mon = today + dt.timedelta(days=(7 - today.weekday()) % 7 or 7)
+    sun = mon + dt.timedelta(days=6)
+    week = mon.isoformat()
+    if state.get("weekly_last") == week:
+        print(f"weekly roundup for {week} already sent")
+        return
+    known = state["events"] if isinstance(state["events"], dict) else {}
+    tracked = [e for e in list_events() if TRACK.search(e["title"])]
+    nxt = []
+    for e in tracked:
+        e["d"] = event_details(e["id"])
+        old = known.get(e["id"]) or {}
+        if not any(e["d"].get(k) for k in ("reg_open", "reg_close", "lottery")):
+            for k in ("reg_open", "reg_close", "lottery"):
+                if old.get(k):
+                    e["d"][k] = old[k]
+        e["d"]["status"] = reg_status(e["d"])
+        start = e["d"].get("start")
+        if start and mon <= start.date() <= sun:
+            nxt.append(e)
+    span = f"{mon.strftime('%a %-d %b')} – {sun.strftime('%a %-d %b')}"
+    print(f"next week {span}: {len(nxt)} events")
+    header = f"📅 <b><u>NEXT WEEK'S LEAGUE EVENTS</u></b>\n🗓 {span}"
+    if nxt:
+        post_events(nxt, header)
+    else:
+        send(f"{header}\n\nNo GBL, UBL, PBL, MBL, Build &amp; Battle or 3v3 events are listed for next week yet. "
+             f"New events will still be posted here as soon as they're announced.")
+    state["weekly_last"] = week
+
+
 # ---------- news ----------
 
 def list_news():
@@ -411,6 +447,8 @@ def main():
         state["events"] = sorted({e["id"] for e in list_events() if TRACK.search(e["title"])})  # baseline next run
         state["news"] = [n["url"] for n in list_news()]
         print(f"seeded {len(state['events'])} events, {len(state['news'])} news")
+    elif MODE == "weekly":
+        run_weekly(state)
     elif MODE == "digest":
         run_events(state, post_all=True)
         state["news"] = sorted(set(state["news"]) | {n["url"] for n in list_news()})

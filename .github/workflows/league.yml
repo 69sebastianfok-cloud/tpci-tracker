@@ -8,7 +8,7 @@ on:
       mode:
         description: "check = post what's new, seed = mark current as seen, digest = post all upcoming"
         type: choice
-        options: [check, seed, digest]
+        options: [check, seed, digest, weekly]
         default: check
       run_mode:
         description: "dry-run prints only; post sends to the group"

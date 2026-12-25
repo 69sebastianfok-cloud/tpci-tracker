@@ -232,6 +232,23 @@ def key_name(s):
     return re.sub(r"[^a-z0-9]", "", (s or "").lower().replace("!", "i"))
 
 
+# Organisers' own pages, used instead of the listing sites the shows are read from.
+# Only links checked against the organiser are listed here; add more as they're confirmed.
+OFFICIAL_LINKS = [
+    (re.compile(r"singapore card show", re.I), "https://www.sgcardshow.com"),
+    (re.compile(r"\bnexus\b", re.I), "https://www.instagram.com/thenexustradeshow/"),
+]
+AGGREGATORS = re.compile(r"zayntcg|tcgtalk|thesmartlocal", re.I)
+
+
+def official_link(s):
+    for pat, url in OFFICIAL_LINKS:
+        if pat.search(s.get("name", "")):
+            return url
+    url = s.get("url") or ""
+    return "" if not url or AGGREGATORS.search(url) else url
+
+
 def show_block(s, marker, with_region=True):
     lines = [f"{marker}{s['name']}", f"📅 {date_range(s['start'], s['end'])}"]
     if s.get("hours"):
@@ -297,8 +314,8 @@ def tomorrow_messages(shows, tomorrow):
             b += f"\n🔁 Day {n} of {total}"
         elif s["end"] > s["start"]:
             b += f"\n🔁 Day 1 of {(d(s['end']) - d(s['start'])).days + 1}"
-        if s.get("url"):
-            b += f"\n🔗 {s['url']}"
+        if official_link(s):
+            b += f"\n🔗 {official_link(s)}"
         blocks.append(b)
     footer = "Details come from organiser pages and event listings, so check with the organiser before you go."
     return pack(header, blocks, footer)
@@ -306,8 +323,8 @@ def tomorrow_messages(shows, tomorrow):
 
 def new_show_message(s):
     lines = ["🆕 New card show announced", "", show_block(s, "")]
-    if s.get("url"):
-        lines.append(f"🔗 {s['url']}")
+    if official_link(s):
+        lines.append(f"🔗 {official_link(s)}")
     return "\n".join(lines)
 
 
@@ -315,8 +332,8 @@ def changed_show_message(s, changes):
     lines = [f"⏰ Card show update: {s['name']}", ""]
     lines += [f"{f}: {b or 'not given'} → {a}" for f, b, a in changes]
     lines += ["", "Latest details:", show_block(s, "")]
-    if s.get("url"):
-        lines.append(f"🔗 {s['url']}")
+    if official_link(s):
+        lines.append(f"🔗 {official_link(s)}")
     return "\n".join(lines)
 
 
@@ -344,6 +361,12 @@ def main():
     first_run = not state["shows"] and not state["lastRoundup"]
     mode = MODE if MODE != "auto" else ("seed" if first_run else "roundup" if now.weekday() == 0 else "updates")
     print(f"today {today} · mode {mode}")
+    if TOKEN:
+        try:
+            me = requests.get(f"https://api.telegram.org/bot{TOKEN}/getMe", timeout=30).json()
+            print("posting as @" + str(me.get("result", {}).get("username")) if me.get("ok") else f"bot token check failed: {me.get('description')}")
+        except Exception as e:  # noqa: BLE001
+            print("bot token check error:", type(e).__name__)
 
     found, pages_read = [], 0
     for url in SOURCES:
