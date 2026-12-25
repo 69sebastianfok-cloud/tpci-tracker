@@ -7,6 +7,7 @@ sgcardshow.com and tcgtalk.com, and the ZaynTCG trade-show list (name, dates, ho
 
 MODE: auto (default: roundup on Mondays, updates otherwise; seed on the very first run)
       | roundup | updates | seed (save the list, post nothing)
+      | tomorrow (evening reminder of shows running tomorrow; only records that the reminder went out)
 DRY_RUN=1 prints and writes previews/cardshow_preview.txt instead of posting or saving.
 
 Posting: either straight to Telegram with CARDSHOW_BOT_TOKEN + CARDSHOW_THREAD_ID, or, if no
@@ -282,6 +283,27 @@ def roundup_messages(shows, today, last_roundup):
     return pack(header, blocks, footer)
 
 
+def tomorrow_messages(shows, tomorrow):
+    items = sorted([s for s in shows if s["start"] <= tomorrow <= s["end"]], key=lambda s: (region_of(s), s["start"], s["name"]))
+    if not items:
+        return []
+    header = f"⏰ REMINDER · Card shows TOMORROW ({day_label(tomorrow)})"
+    blocks = []
+    for s in items:
+        b = show_block(s, "• ")
+        if s["start"] < tomorrow:
+            n = (d(tomorrow) - d(s["start"])).days + 1
+            total = (d(s["end"]) - d(s["start"])).days + 1
+            b += f"\n🔁 Day {n} of {total}"
+        elif s["end"] > s["start"]:
+            b += f"\n🔁 Day 1 of {(d(s['end']) - d(s['start'])).days + 1}"
+        if s.get("url"):
+            b += f"\n🔗 {s['url']}"
+        blocks.append(b)
+    footer = "Details come from organiser pages and event listings, so check with the organiser before you go."
+    return pack(header, blocks, footer)
+
+
 def new_show_message(s):
     lines = ["🆕 New card show announced", "", show_block(s, "")]
     if s.get("url"):
@@ -399,6 +421,12 @@ def main():
     messages = []
     if mode == "roundup":
         messages = roundup_messages(upcoming, today, state["lastRoundup"] or "0000-00-00")
+    elif mode == "tomorrow":
+        tomorrow = (now.date() + dt.timedelta(days=1)).isoformat()
+        if state.get("lastReminder") == tomorrow:
+            print(f"Reminder for {tomorrow} already sent.")
+        else:
+            messages = tomorrow_messages(upcoming, tomorrow)
     elif mode == "updates":
         messages = [new_show_message(s) for s in sorted(added, key=lambda s: s["start"])]
         messages += [changed_show_message(s, c) for s, c in changed]
@@ -427,6 +455,16 @@ def main():
     if messages and not (HOOK_URL or (TOKEN and THREAD_ID)):
         print("Posting is not set up yet (add the CARDSHOW_HOOK_URL secret); list not saved so nothing is lost.")
         return
+    if mode == "tomorrow":
+        # Leave the tracked list untouched so the 6am run still announces any changes it finds;
+        # only record that tomorrow's reminder has gone out.
+        if messages:
+            state["lastReminder"] = (now.date() + dt.timedelta(days=1)).isoformat()
+            STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n")
+        for m in messages:
+            send(m)
+        return
+    next_state["lastReminder"] = state.get("lastReminder", "")
     STATE.write_text(json.dumps(next_state, ensure_ascii=False, indent=1) + "\n")  # save first: never post twice
     for m in messages:
         send(m)
