@@ -1,18 +1,5 @@
 {
   "events": {
-    "9135": {
-      "reg_open": "10.29.2026",
-      "reg_close": "12.24.2026 00:00",
-      "lottery": "12.24.2026 00:00",
-      "capacity": "32 People",
-      "fee": "$15 (Include any pack of shop choice)",
-      "deck_reg": "No need",
-      "status": "Lottery results out",
-      "start": "2026-12-26T12:30:00",
-      "reminded": "2026-12-26",
-      "deck_due": "",
-      "deck_reminded": []
-    },
     "8993": {
       "reg_open": "10.29.2026",
       "reg_close": "01.14.2027 00:00",
