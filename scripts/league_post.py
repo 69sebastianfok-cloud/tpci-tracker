@@ -188,6 +188,7 @@ def parse_details(page_html):
     lot = soup.select_one(".lotterySchedule time")
     d["lottery"] = lot.get_text(strip=True) if lot else None
     d["deck_reg"] = cell("Deck Registration")
+    d["deck_due"] = cell("Deck Submission Deadline")
     d["fee"] = cell("Registration Fee")
     d["capacity"] = cell("Capacity")
     d["other"] = cell("Other")
@@ -310,6 +311,16 @@ def nice(datestr):
     return out
 
 
+def deadline_text(datestr):
+    """'02.20.2027 00:00' -> 'Fri 19 Feb, 11:59pm' (a 00:00 deadline means the end of the day before)."""
+    t = sg_dt(datestr)
+    if not t:
+        return datestr
+    if t.hour == 0 and t.minute == 0:
+        t -= dt.timedelta(minutes=1)
+    return t.strftime("%a %-d %b, ") + t.strftime("%-I:%M%p").lower()
+
+
 def league_of(title):
     labels = dict(LEAGUES)
     if re.search(r"3v3|3 vs 3|Showdown|Team Battle", title, re.I):
@@ -352,7 +363,9 @@ def event_line(e):
     if d.get("lottery"):
         lines.append(f"🎲 Lottery results {nice(d['lottery'])}")
     dr = d.get("deck_reg")
-    if dr and dr.lower() not in ("no need", "-", ""):
+    if d.get("deck_due") and re.match(r"\d{2}\.", d["deck_due"]):
+        lines.append(f"🗂 Deck list due <b>{deadline_text(d['deck_due'])}</b>")
+    elif dr and dr.lower() not in ("no need", "-", ""):
         lines.append(f"🗂 Deck list due {nice(dr)}" if re.match(r"\d{2}\.", dr) else "🗂 Deck list required")
     extra = []
     cap = re.sub(r"\s*people\s*$", "", (d.get("capacity") or "").strip(), flags=re.I)
@@ -419,7 +432,8 @@ def reg_status(d, now=None):
 def snap_of(d):
     return {k: d.get(k) or "" for k in ("reg_open", "reg_close", "lottery", "capacity", "fee", "deck_reg")} | {
         "status": d.get("status", ""), "start": d["start"].isoformat() if d.get("start") else "",
-        "reminded": d.get("reminded", "")}
+        "reminded": d.get("reminded", ""), "deck_due": d.get("deck_due") or "",
+        "deck_reminded": d.get("deck_reminded") or []}
 
 
 REMIND_FROM_HOUR = 8  # "happening today" reminder goes out on the first run from 8am SGT on the event day
@@ -442,11 +456,12 @@ def run_events(state, post_all=False):
                 if old.get(k):
                     e["d"][k] = old[k]
         e["d"]["reminded"] = old.get("reminded", "")
+        e["d"]["deck_reminded"] = list(old.get("deck_reminded") or [])
         e["d"]["status"] = reg_status(e["d"])
     if post_all:
         post_events(tracked, "📅 <b>Upcoming SG league events</b>")
     else:
-        buckets = {k: [] for k in ("today", "new", "dates_new", "dates_upd", "Open", "Closed", "Lottery results out", "other")}
+        buckets = {k: [] for k in ("deck_2d", "deck_6h", "today", "new", "dates_new", "dates_upd", "Open", "Closed", "Lottery results out", "other")}
         now = dt.datetime.now(SGT).replace(tzinfo=None)
         today = now.date().isoformat()
         for e in tracked:
@@ -455,6 +470,20 @@ def run_events(state, post_all=False):
                     and e["id"] in known and e["d"].get("reminded") != today):
                 buckets["today"].append(e)
                 e["d"]["reminded"] = today
+        # deck list reminders: ~2 days and ~6 hours before the submission deadline (once each)
+        now_aware = dt.datetime.now(SGT)
+        for e in tracked:
+            due = sg_dt(e["d"].get("deck_due"))
+            if not due or e["id"] not in known or due <= now_aware:
+                continue
+            left = due - now_aware
+            sent = e["d"]["deck_reminded"]
+            if left <= dt.timedelta(hours=6) and "6h" not in sent:
+                buckets["deck_6h"].append(e)
+                sent += [x for x in ("2d", "6h") if x not in sent]
+            elif left <= dt.timedelta(days=2) and "2d" not in sent:
+                buckets["deck_2d"].append(e)
+                sent.append("2d")
         for e in tracked:
             snap = snap_of(e["d"])
             if e["id"] not in known:
@@ -476,7 +505,10 @@ def run_events(state, post_all=False):
                 for stage in STAGES[start_i:STAGES.index(n_st) + 1]:
                     if stage in buckets:
                         buckets[stage].append(e)
+        deck_how = "Submit it on the Trainers Website: My Page → Currently Registered Events (selected players only)."
         heads = [
+            ("deck_6h", f"🚨 <b><u>DECK LIST DUE IN A FEW HOURS</u></b>\n{deck_how}"),
+            ("deck_2d", f"🗂 <b><u>DECK LIST DUE IN 2 DAYS</u></b>\n{deck_how}"),
             ("today", "⏰ <b><u>REMINDER – HAPPENING TODAY</u></b>"),
             ("new", "🆕 <b><u>EVENT DETAILS ANNOUNCED</u></b>"),
             ("dates_new", "🗓 <b><u>REGISTRATION DATES ANNOUNCED</u></b>"),
