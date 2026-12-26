@@ -11,6 +11,11 @@ on:
         type: choice
         options: [check, seed, digest, weekly]
         default: check
+      timings:
+        description: "Show shop check-in / walk-in / start times"
+        type: choice
+        options: ["default", "1", "0"]
+        default: "default"
       run_mode:
         description: "dry-run prints only; post sends to the group"
         type: choice
@@ -38,6 +43,7 @@ jobs:
         env:
           LEAGUE_BOT_TOKEN: ${{ secrets.LEAGUE_BOT_TOKEN }}
           LEAGUE_THREAD_ID: "23356"
+          SHOW_TIMINGS: ${{ (github.event.inputs.timings && github.event.inputs.timings != 'default') && github.event.inputs.timings || '0' }}
           MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 22 * * 4' && 'weekly') || 'check' }}
           DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
         run: python scripts/league_post.py

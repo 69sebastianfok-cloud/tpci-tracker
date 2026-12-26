@@ -190,9 +190,112 @@ def parse_details(page_html):
     d["deck_reg"] = cell("Deck Registration")
     d["fee"] = cell("Registration Fee")
     d["capacity"] = cell("Capacity")
+    d["other"] = cell("Other")
     shop = soup.select_one("#host .name")
     d["store"] = shop.get_text(strip=True) if shop else ""
     return d
+
+
+# ---------- shop timing notes ----------
+_T = r"\d{1,2}(?:[:.]\d{2})?\s*(?:am|pm|nn|noon|hrs?|h)?(?![\d])|\d{4}\s*(?:hrs?)?(?![\d])"
+_RANGE = re.compile(rf"(?<![\d$])(~?\s*(?:{_T}))(?:\s*(?:-|–|to|till|until)\s*(~?\s*(?:{_T})))?(\s*onwards)?", re.I)
+_SPLIT = re.compile(r"(?<=[a-z0-9)])\.\s+(?=[A-Z0-9])|(?<!/)(?=\b(?:Elected|Selected|Pre-?registered|Walk[\s-]*in|Event\s+(?:estimated\s+)?start|Tournament\s+(?:start|running)|"
+                    r"Round\s*1|Balloting|Check[\s-]*in\s+timing|Pay\s+Online|Online\s+payment|Expected\s+rounds|Join\s+our|For\s+more|"
+                    r"Entry:|Participation|Top\s+\d|Venue)\b)", re.I)
+
+
+def _clock(t, ref_pm=None):
+    t = t.strip().lower().lstrip("~").strip()
+    m = re.fullmatch(r"(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm|nn|noon|hrs?|h)?", t) or re.fullmatch(r"(\d{2})(\d{2})\s*(hrs?)?", t)
+    if not m:
+        return None
+    h, mi, suf = int(m[1]), int(m[2] or 0), (m[3] or "")
+    if h > 23 or mi > 59:
+        return None
+    if suf in ("nn", "noon"):
+        suf = "pm"
+    if suf == "pm" and h < 12:
+        h += 12
+    elif suf == "am" and h == 12:
+        h = 0
+    elif suf in ("", "hrs", "hr", "h") and h < 12 and ref_pm:
+        h += 12
+    if suf == "" and not m[2] and len(m[1]) <= 2 and not ref_pm and h < 8:
+        h += 12  # "2" with no am/pm in an afternoon event
+    ap = "am" if h < 12 else "pm"
+    h12 = h % 12 or 12
+    return f"{h12}:{mi:02d}{ap}" if mi else f"{h12}{ap}"
+
+
+def _ranges(seg, start_hour):
+    out = []
+    for m in _RANGE.finditer(seg):
+        raw = m.group(0)
+        if re.fullmatch(r"\s*\d{1,2}\s*", raw) and not re.search(r"(am|pm|hrs?|[:.])", raw, re.I):
+            continue  # bare numbers like "9-10 Swiss rounds"
+        if re.search(r"\d+\s*hrs?\b", raw, re.I) and not re.search(r"\d{3,4}\s*hrs?", raw, re.I) and not re.search(r"[:.]", raw):
+            continue  # durations like "4hrs"
+        pm = start_hour is not None and start_hour >= 12
+        a = _clock(m.group(1), pm)
+        b = _clock(m.group(2), pm) if m.group(2) else None
+        if not a:
+            continue
+        txt = a + (f"–{b}" if b else "") + (" onwards" if m.group(3) else "")
+        if txt not in out:
+            out.append(txt)
+    return out
+
+
+def extract_timings(other, start_hour=None):
+    """Shop notes -> {'checkin': [...], 'walkin': [...], 'start': [...], 'notes': [...]} (display strings)."""
+    if not other:
+        return {}
+    text = re.sub(r"https?://\S+|linktr\.ee/\S+|chat\.whatsapp\S*", " ", other)
+    text = re.sub(r"onwards\s+(till|until|to)", r"\1", text, flags=re.I)
+    text = re.sub(r"Walk\s*-\s*in", "Walk-in", text, flags=re.I)
+    res = {"checkin": [], "walkin": [], "start": [], "notes": []}
+    for seg in [s.strip(" .,/") for s in _SPLIT.split(text) if s and s.strip(" .,/")]:
+        low = seg.lower()
+        if re.match(r"(pay online|online payment|join our|for more|entry:|participation|top \d|venue|expected rounds)", low):
+            continue
+        times = _ranges(seg, start_hour)
+        sub = ""
+        if "walk" in low:
+            if "registration" in low:
+                sub = "registration "
+            elif "queue" in low:
+                sub = "queue number from "
+            elif "check" in low:
+                sub = "check-in "
+        if re.match(r"check[\s-]*in timing", low):
+            res["notes"].append(seg[:140])
+            continue
+        if not times:
+            continue
+        est = " (est.)" if re.search(r"estimat|~", low) else ""
+        if re.search(r"\blate\b", low):
+            continue
+        if re.search(r"closure|closes|close at", low):
+            res["notes"].append(f"Check-in closes {times[0]}")
+            continue
+        if "start of ballot" in low or re.match(r"ballot", low):
+            res["notes"].append(f"Walk-in ballot {times[0]}")
+            continue
+        if re.search(r"\bstart", low) or re.match(r"tournament running time", low):
+            res["start"].append(times[0] + est)
+        elif "walk" in low and re.search(r"elected|selected", low):
+            res["checkin"].append(", ".join(times))
+            res["walkin"].append(", ".join(times))
+        elif "walk" in low:
+            res["walkin"].append(sub + ", ".join(times))
+        elif re.search(r"elected|selected|pre-?reg|report", low):
+            res["checkin"].append(", ".join(times))
+        elif re.search(r"ballot|closure", low):
+            res["notes"].append(f"{'Ballot' if 'ballot' in low else 'Check-in closes'} {times[0]}")
+    return {k: v for k, v in res.items() if v}
+
+
+SHOW_TIMINGS = os.environ.get("SHOW_TIMINGS", "0") == "1"
 
 
 def nice(datestr):
@@ -230,6 +333,16 @@ def event_line(e):
     lines = [f"🗓 <b>{html.escape(head)}</b>{division}", f"🏪 {store}"]
     if d.get("address"):
         lines.append(f"📍 {html.escape(d['address'], quote=False)}")
+    if SHOW_TIMINGS:
+        tm = extract_timings(d.get("other", ""), when.hour if when else None)
+        if tm.get("checkin"):
+            lines.append("⏱ Check-in (elected): " + html.escape("; ".join(tm["checkin"])))
+        if tm.get("walkin"):
+            lines.append("🚶 Walk-in: " + html.escape("; ".join(tm["walkin"])))
+        if tm.get("start"):
+            lines.append("▶️ Start (per shop): " + html.escape("; ".join(tm["start"])))
+        if tm.get("notes"):
+            lines.append("📝 " + html.escape(" · ".join(tm["notes"])))
     if d.get("status"):
         lines.append(f"📌 Registration: <b>{html.escape(d['status'])}</b>")
     if d.get("reg_open"):
