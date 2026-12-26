@@ -26,19 +26,6 @@
    "firstSeen": "2026-12-22",
    "changedAt": ""
   },
-  "the-trade-t-ng-2026-12-25": {
-   "id": "the-trade-t-ng-2026-12-25",
-   "name": "The Trade T!ng",
-   "start": "2026-12-25",
-   "end": "2026-12-26",
-   "hours": "11am–9pm",
-   "venue": "Kallang Leisure Park Atrium (beside Stadium MRT)",
-   "admission": "",
-   "url": "https://www.zayntcg.com/trade-shows",
-   "region": "Central",
-   "firstSeen": "2026-12-22",
-   "changedAt": ""
-  },
   "asia-cards-collectibles-expo-acce-doomsd-2026-12-26": {
    "id": "asia-cards-collectibles-expo-acce-doomsd-2026-12-26",
    "name": "Asia Cards & Collectibles Expo (ACCE): Doomsday Edition",
@@ -297,6 +284,19 @@
    "url": "https://www.zayntcg.com/trade-shows",
    "region": "Central",
    "firstSeen": "2026-12-22",
+   "changedAt": ""
+  },
+  "lion-city-collector-fest-2027-01-30": {
+   "id": "lion-city-collector-fest-2027-01-30",
+   "name": "Lion City Collector Fest",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "hours": "",
+   "venue": "Sands Expo & Convention Centre, Lvl4 Melati Ballroom",
+   "admission": "",
+   "url": "https://www.zayntcg.com/trade-shows",
+   "region": "Other",
+   "firstSeen": "2026-12-27",
    "changedAt": ""
   },
   "award-x-tcg-tradeshow-2027-02-08": {
