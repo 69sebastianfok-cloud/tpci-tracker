@@ -342,7 +342,7 @@ def event_line(e):
         if tm.get("start"):
             lines.append("▶️ Start (per shop): " + html.escape("; ".join(tm["start"])))
         if tm.get("notes"):
-            lines.append("📝 " + html.escape(" · ".join(tm["notes"])))
+            lines.append("ℹ️ " + html.escape(" · ".join(tm["notes"])))
     if d.get("status"):
         lines.append(f"📌 Registration: <b>{html.escape(d['status'])}</b>")
     if d.get("reg_open"):
