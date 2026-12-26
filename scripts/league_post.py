@@ -493,6 +493,47 @@ def run_events(state, post_all=False):
     state["events"] = {e["id"]: snap_of(e["d"]) for e in tracked}
 
 
+def fetch_tracked(state):
+    """Current tracked events with details and status, keeping registration dates the site has dropped."""
+    known = state["events"] if isinstance(state["events"], dict) else {}
+    tracked = [e for e in list_events() if TRACK.search(e["title"])]
+    for e in tracked:
+        e["d"] = event_details(e["id"])
+        old = known.get(e["id"]) or {}
+        if not any(e["d"].get(k) for k in ("reg_open", "reg_close", "lottery")):
+            for k in ("reg_open", "reg_close", "lottery"):
+                if old.get(k):
+                    e["d"][k] = old[k]
+        e["d"]["status"] = reg_status(e["d"])
+    return tracked
+
+
+def run_announce(state):
+    """One-off: tell the group about the new timing lines and repost every upcoming event with them.
+    Alert state is left alone."""
+    now = dt.datetime.now(SGT).replace(tzinfo=None)
+    upcoming = [e for e in fetch_tracked(state) if e["d"].get("start") and e["d"]["start"] >= now]
+    send("📣 <b>NEW: CHECK-IN, WALK-IN AND START TIMES</b>\n\n"
+         "League posts here now also show each shop's <b>elected check-in</b>, <b>walk-in</b> and "
+         "<b>start</b> times, taken from the shop's notes on the official Pokémon TCG Asia event page.\n\n"
+         "Here's every upcoming event again with its timings. Shops can change these, so check the event page "
+         "or the shop's chat before you go.")
+    post_events(upcoming, "📅 <b>All upcoming SG league events (with timings)</b>")
+
+
+def run_today(state):
+    """Reminder of today's events (with timings), marking them reminded so the 8am reminder isn't repeated."""
+    now = dt.datetime.now(SGT).replace(tzinfo=None)
+    todays = [e for e in fetch_tracked(state) if e["d"].get("start") and e["d"]["start"].date() == now.date() and e["d"]["start"] > now]
+    print(f"today's upcoming events: {[e['id'] for e in todays]}")
+    if todays:
+        post_events(todays, "⏰ <b><u>REMINDER – HAPPENING TODAY</u></b>")
+        if isinstance(state["events"], dict):
+            for e in todays:
+                if e["id"] in state["events"]:
+                    state["events"][e["id"]]["reminded"] = now.date().isoformat()
+
+
 def run_weekly(state):
     """Friday roundup of every tracked event next Mon-Sun. Leaves the alert state alone so the
     15-minute checks still announce every change."""
@@ -562,6 +603,10 @@ def main():
         print(f"seeded {len(state['events'])} events, {len(state['news'])} news")
     elif MODE == "weekly":
         run_weekly(state)
+    elif MODE == "announce":
+        run_announce(state)
+    elif MODE == "today":
+        run_today(state)
     elif MODE == "digest":
         run_events(state, post_all=True)
         state["news"] = sorted(set(state["news"]) | {n["url"] for n in list_news()})
