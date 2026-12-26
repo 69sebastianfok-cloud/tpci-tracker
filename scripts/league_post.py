@@ -354,14 +354,17 @@ def event_line(e):
             lines.append("▶️ Start (per shop): " + html.escape("; ".join(tm["start"])))
         if tm.get("notes"):
             lines.append("ℹ️ " + html.escape(" · ".join(tm["notes"])))
-    if d.get("status"):
-        lines.append(f"📌 Registration: <b>{html.escape(d['status'])}</b>")
-    if d.get("reg_open"):
-        lines.append(f"📝 Reg opens {nice(d['reg_open'])}")
-    if d.get("reg_close"):
-        lines.append(f"⏰ Reg closes {nice(d['reg_close'])}")
-    if d.get("lottery"):
-        lines.append(f"🎲 Lottery results {nice(d['lottery'])}")
+    lot = sg_dt(d.get("lottery"))
+    lottery_done = d.get("status") == "Lottery results out" or bool(lot and dt.datetime.now(SGT) >= lot)
+    if not lottery_done:  # once the lottery is out, the post is just about the event itself
+        if d.get("status"):
+            lines.append(f"📌 Registration: <b>{html.escape(d['status'])}</b>")
+        if d.get("reg_open"):
+            lines.append(f"📝 Reg opens {nice(d['reg_open'])}")
+        if d.get("reg_close"):
+            lines.append(f"⏰ Reg closes {nice(d['reg_close'])}")
+        if d.get("lottery"):
+            lines.append(f"🎲 Lottery results {nice(d['lottery'])}")
     dr = d.get("deck_reg")
     if d.get("deck_due") and re.match(r"\d{2}\.", d["deck_due"]):
         lines.append(f"🗂 Deck list due <b>{deadline_text(d['deck_due'])}</b>")
@@ -378,7 +381,8 @@ def event_line(e):
         extra.append("💵 " + html.escape(fee, quote=False))
     if extra:
         lines.append("   ".join(extra))
-    lines.append(f'🔗 <a href="{SG}/event-search/{e["id"]}/">Register here</a>')
+    link_text = "Event page" if lottery_done else "Register here"
+    lines.append(f'🔗 <a href="{SG}/event-search/{e["id"]}/">{link_text}</a>')
     return "\n".join(lines)
 
 
