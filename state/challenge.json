@@ -1,11 +1,4 @@
 {
-  "6b2c904c5f0cd3586df62ad7": {
-    "name": "SEASAC League Challenge #13 (SEASON 7) [50 CODES]",
-    "start": "2026-12-25T19:30:00+08:00",
-    "msg": 63560,
-    "closing": true,
-    "closed": true
-  },
   "6b28789f688eccc4e903ea38": {
     "name": "Expanded Showroom - PTCGL Expanded #5",
     "start": "2026-12-25T21:00:00+08:00",
@@ -18,7 +11,7 @@
     "start": "2026-12-26T19:30:00+08:00",
     "msg": 63562,
     "closing": true,
-    "closed": false
+    "closed": true
   },
   "6b2c90bfef9304f9b97ad07e": {
     "name": "SEASAC League Challenge #15 (SEASON 7) [50 CODES]",
@@ -45,6 +38,13 @@
     "name": "SEASAC League Challenge #16 (SEASON 7) [50 CODES]",
     "start": "2026-12-28T19:30:00+08:00",
     "msg": 63566,
+    "closing": false,
+    "closed": false
+  },
+  "6b2f380605a20e299439ac47": {
+    "name": "SEASAC League Challenge #17 (SEASON 7) [50 CODES]",
+    "start": "2026-12-29T19:30:00+08:00",
+    "msg": 64662,
     "closing": false,
     "closed": false
   }
