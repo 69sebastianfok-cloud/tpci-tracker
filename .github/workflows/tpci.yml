@@ -24,6 +24,9 @@ on:
       only:
         description: "Optional: repost just this tournament id"
         default: ""
+      lookback_hours:
+        description: "Online mode: how far back to look for unposted events"
+        default: "72"
 
 permissions:
   contents: write
@@ -46,6 +49,7 @@ jobs:
           TPCI_THREAD_ID: "23449"
           LIMIT: ${{ github.event.inputs.limit || '0' }}
           ONLY: ${{ github.event.inputs.only || '' }}
+          LOOKBACK_HOURS: ${{ github.event.inputs.lookback_hours || '72' }}
           MODE: ${{ github.event.inputs.mode || (github.event.schedule == '0 22 * * *' && 'online') || 'big' }}
           DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
         run: python scripts/tpci_post.py
