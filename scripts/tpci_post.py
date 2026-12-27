@@ -24,6 +24,7 @@ PLAY = "https://play.limitlesstcg.com"
 SITE = "https://limitlesstcg.com"
 GAME = "PTCG"
 MIN_PLAYERS = 65  # "above 64 pax"
+LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS", "72"))
 BIG_KEYWORDS = ("Regional", "NAIC", "EUIC", "LAIC", "World Championships", "Special Event")
 
 STATE = Path("state/posted.json")
@@ -204,9 +205,25 @@ def post_online(t, state):
 
 
 def run_online(state, limit=0):
-    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
+    # Look back 3 days, not 24 hours: US/EU evening events (11pm-5am SGT) are still running at 6am,
+    # so they only have a winner by the next morning. "posted" stops anything going out twice.
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=LOOKBACK_HOURS)
     posted = set(state["posted"])
-    events = api("/tournaments", game=GAME, limit=200)
+    events, page = [], 1
+    while page <= 10:
+        batch = api("/tournaments", game=GAME, limit=100, page=page)
+        if not batch:
+            break
+        events += batch
+        try:
+            oldest = dt.datetime.fromisoformat(str(batch[-1]["date"]).replace("Z", "+00:00"))
+            if oldest.tzinfo is None:
+                oldest = oldest.replace(tzinfo=dt.timezone.utc)
+            if oldest < cutoff:
+                break
+        except (KeyError, ValueError):
+            break
+        page += 1
     candidates = []
     for t in events:
         if t.get("players", 0) < MIN_PLAYERS or str(t["id"]) in posted:
@@ -219,6 +236,7 @@ def run_online(state, limit=0):
             continue
         if when >= cutoff:
             candidates.append(t)
+    candidates.sort(key=lambda t: str(t["date"]))
     only = os.environ.get("ONLY", "").strip()
     if only:
         candidates = [t for t in events if str(t["id"]) == only]
