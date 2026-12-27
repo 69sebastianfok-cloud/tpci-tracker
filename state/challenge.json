@@ -10,7 +10,7 @@
     "name": "Tournoi amical LEAGUE canto N67° SPECIAL",
     "start": "2026-12-27T21:00:00+08:00",
     "msg": 63564,
-    "closing": false,
+    "closing": true,
     "closed": false
   },
   "6b15b3ab13afd1a674545a4f": {
