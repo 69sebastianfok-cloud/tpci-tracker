@@ -1,0 +1,71 @@
+{
+  "week_label": "21–27 Dec 2026",
+  "prev_label": "7–13 Dec",
+  "h2h_label": "14–27 Dec 2026",
+  "status": {
+    "Dragapult Blaziken": "rising",
+    "Mega Venusaur": "rising",
+    "Mega Greninja": "rising",
+    "Lucario Hariyama": "rising",
+    "Alakazam Dudunsparce": "rising",
+    "Basic Box": "steady",
+    "Rocket's Honchkrow": "steady",
+    "Slowking": "steady",
+    "Dragapult": "falling",
+    "Mega Excadrill": "falling",
+    "N's Zoroark": "falling",
+    "Mega Rayquaza": "falling",
+    "Ogerpon Meganium Hydrapple": "falling"
+  },
+  "tech": [
+    [
+      "Moltres",
+      "Mega Excadrill"
+    ],
+    [
+      "Moltres",
+      "Mega Excadrill",
+      "Basic Box"
+    ],
+    [
+      "Gravity Mountain",
+      "Mega Rayquaza",
+      "N's Zoroark"
+    ],
+    [
+      "Dudunsparce ex",
+      "Mega Greninja",
+      "Dragapult"
+    ],
+    [
+      "Jamming Tower",
+      "Mega Venusaur",
+      "Mega Excadrill"
+    ],
+    [
+      "Jamming Tower",
+      "Lucario Hariyama",
+      "Mega Excadrill"
+    ],
+    [
+      "Shaymin",
+      "Slowking"
+    ],
+    [
+      "Unfair Stamp",
+      "N's Zoroark"
+    ],
+    [
+      "Unfair Stamp",
+      "Mega Venusaur"
+    ],
+    [
+      "Gravity Mountain",
+      "Dragapult"
+    ],
+    [
+      "Tapu Bulu",
+      "Basic Box"
+    ]
+  ]
+}

@@ -11,6 +11,11 @@ on:
         type: choice
         options: [dry-run, post]
         default: dry-run
+      content:
+        description: "What to send: all (text + images), text, or images"
+        type: choice
+        options: [all, text, images]
+        default: all
 
 jobs:
   send:
@@ -21,5 +26,6 @@ jobs:
       - env:
           TPCI_BOT_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
           FOLDER: ${{ github.event.inputs.folder }}
+          CONTENT: ${{ github.event.inputs.content || 'all' }}
           DRY_RUN: ${{ github.event.inputs.run_mode == 'post' && '0' || '1' }}
         run: python scripts/meta_post.py
