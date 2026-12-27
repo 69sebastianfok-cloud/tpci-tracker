@@ -1,70 +1,5 @@
 {
  "shows": {
-  "award-x-tcg-tradeshow-2026-12-25": {
-   "id": "award-x-tcg-tradeshow-2026-12-25",
-   "name": "Award X TCG Tradeshow",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "hours": "11am–8pm",
-   "venue": "Tan Boon Liat Building",
-   "admission": "",
-   "url": "https://www.zayntcg.com/trade-shows",
-   "region": "Central",
-   "firstSeen": "2026-12-22",
-   "changedAt": ""
-  },
-  "cardex-card-show-2026-12-25": {
-   "id": "cardex-card-show-2026-12-25",
-   "name": "CardEx Card Show",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "hours": "11am–9pm",
-   "venue": "SCAPE @ Ground Theatre",
-   "admission": "",
-   "url": "https://www.zayntcg.com/trade-shows",
-   "region": "Central",
-   "firstSeen": "2026-12-22",
-   "changedAt": ""
-  },
-  "asia-cards-collectibles-expo-acce-doomsd-2026-12-26": {
-   "id": "asia-cards-collectibles-expo-acce-doomsd-2026-12-26",
-   "name": "Asia Cards & Collectibles Expo (ACCE): Doomsday Edition",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "hours": "10am–10pm",
-   "venue": "Suntec City, East Atrium Lvl 3 (Corridor outside of Cow Play Cow Moo)",
-   "admission": "",
-   "url": "https://www.zayntcg.com/trade-shows",
-   "region": "Central",
-   "firstSeen": "2026-12-22",
-   "changedAt": ""
-  },
-  "pico-creative-centre-by-playground-x-the-2026-12-26": {
-   "id": "pico-creative-centre-by-playground-x-the-2026-12-26",
-   "name": "Pico Creative Centre by Playground x The Trade Ting",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "hours": "11am–9pm",
-   "venue": "PICO Singapore",
-   "admission": "",
-   "url": "https://www.zayntcg.com/trade-shows",
-   "region": "Central",
-   "firstSeen": "2026-12-22",
-   "changedAt": ""
-  },
-  "covecon-2026-12-26": {
-   "id": "covecon-2026-12-26",
-   "name": "CoveCon",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "hours": "12pm–6pm",
-   "venue": "SCAPE, The Trampoline, 2 Orchard Link",
-   "admission": "Free entry",
-   "url": "https://tcgtalk.com/guides/singapore-pokemon-tradeshows-2026",
-   "region": "Central",
-   "firstSeen": "2026-12-22",
-   "changedAt": ""
-  },
   "card-culture-2026-12-30": {
    "id": "card-culture-2026-12-30",
    "name": "Card & Culture",
@@ -495,6 +430,6 @@
    "changedAt": ""
   }
  },
- "lastRoundup": "2026-12-22",
+ "lastRoundup": "2026-12-28",
  "lastReminder": "2026-12-27"
 }
