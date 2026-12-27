@@ -1,6 +1,6 @@
 """TPCi tracker: posts Limitless results to the MP Pokemon / Team Nakayoshi group.
 
-MODE=online  Limitless Online events with more than 64 players (once daily, 6am SGT).
+MODE=online  Limitless Online Standard-format events with more than 64 players (once daily, 6am SGT).
 MODE=big     Big tournaments (Regionals, NAIC, EUIC, LAIC, World Championships, Special Events),
              checked hourly. Champions League is Japan and is not tracked here.
 MODE=seed    Marks every current big-tournament result as seen without posting.
@@ -228,6 +228,8 @@ def run_online(state, limit=0):
     for t in events:
         if t.get("players", 0) < MIN_PLAYERS or str(t["id"]) in posted:
             continue
+        if str(t.get("format", "")).upper() != "STANDARD":
+            continue  # Standard format only (no Expanded, GLC or custom formats)
         try:
             when = dt.datetime.fromisoformat(str(t["date"]).replace("Z", "+00:00"))
             if when.tzinfo is None:
