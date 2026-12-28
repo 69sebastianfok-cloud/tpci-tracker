@@ -405,6 +405,18 @@
    "name": "Mega Rayquaza\n2nd (pax not stated), 3rd Itadaki e no Yukimichi Cup (Open), Dec 27, player クウヤ",
    "msg": 65692,
    "matchups": true
+  },
+  "20261227-x2137191290081247513-1": {
+   "day": "2026-12-27",
+   "name": "Blaziken Dragapult\n1st of 62 players, 3rd Kuroneko Cup, Dec 27, player わさ",
+   "msg": 65693,
+   "matchups": false
+  },
+  "20261227-x2137191301846360372-1": {
+   "day": "2026-12-27",
+   "name": "Mega Lucario Z\n2nd of 62 players, 3rd Kuroneko Cup, Dec 27, player ひぃ",
+   "msg": 65694,
+   "matchups": false
   }
  },
  "messages": [
@@ -531,17 +543,20 @@
    ],
    "what": "Japan tournament · 3rd Itadaki e no Yukimichi Cup (Open) · Dec 27",
    "at": "2026-12-28T18:10:18+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    65693,
+    65694
+   ],
    "for": [
     "20261227-x2137191290081247513-1",
     "20261227-x2137191301846360372-1"
    ],
    "what": "Japan tournament · 3rd Kuroneko Cup · Dec 27 · 62 players",
-   "at": "2026-12-28T18:10:24+08:00"
+   "at": "2026-12-28T18:10:29+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
