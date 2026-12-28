@@ -417,6 +417,48 @@
    "name": "Mega Lucario Z\n2nd of 62 players, 3rd Kuroneko Cup, Dec 27, player ひぃ",
    "msg": 65694,
    "matchups": false
+  },
+  "20261226-x2137120565618245654-1": {
+   "day": "2026-12-26",
+   "name": "Mega Lucario\n7-0, undefeated, Scramble Battle Kagawa (Solo), Dec 26, player かっくん",
+   "msg": 65721,
+   "matchups": true
+  },
+  "20261226-x2137119710487740619-1": {
+   "day": "2026-12-26",
+   "name": "Slop Box\n7-0, undefeated, Scramble Battle Kagawa (Solo), Dec 26, player ろーる",
+   "msg": 65722,
+   "matchups": true
+  },
+  "20261226-x2136697934435766342-1": {
+   "day": "2026-12-26",
+   "name": "Zoroark\n7-0, undefeated, Scramble Battle Kagawa (Solo), Dec 26, player ほっさん",
+   "msg": 65723,
+   "matchups": true
+  },
+  "20261226-x2136809193302888475-1": {
+   "day": "2026-12-26",
+   "name": "Hydrapple\n6-1, Scramble Battle Kagawa (Solo), Dec 26, player ぱっと",
+   "msg": 65724,
+   "matchups": true
+  },
+  "20261226-x2136775266802503752-1": {
+   "day": "2026-12-26",
+   "name": "Mega Excadrill\n6-1, Scramble Battle Kagawa (Solo), Dec 26, player 近江愁香",
+   "msg": 65725,
+   "matchups": true
+  },
+  "20261226-x2136723658492240269-1": {
+   "day": "2026-12-26",
+   "name": "Mega Kangaskhan Mega Lucario Z\n6-1, Scramble Battle Kagawa (Solo), Dec 26, player ニシモト",
+   "msg": 65726,
+   "matchups": true
+  },
+  "20261226-x2136774918264303802-1": {
+   "day": "2026-12-26",
+   "name": "Slop Box\n6-1, Scramble Battle Kagawa (Solo), Dec 26, player 風うさぎ",
+   "msg": 65727,
+   "matchups": false
   }
  },
  "messages": [
@@ -555,10 +597,17 @@
    ],
    "what": "Japan tournament · 3rd Kuroneko Cup · Dec 27 · 62 players",
    "at": "2026-12-28T18:10:29+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    65721,
+    65722,
+    65723,
+    65724,
+    65725,
+    65726,
+    65727
+   ],
    "for": [
     "20261226-x2137120565618245654-1",
     "20261226-x2137119710487740619-1",
@@ -569,8 +618,23 @@
     "20261226-x2136774918264303802-1"
    ],
    "what": "Japan tournament · Scramble Battle Kagawa (Solo) · Dec 26",
-   "at": "2026-12-28T19:01:23+08:00"
+   "at": "2026-12-28T19:01:28+08:00"
   }
  ],
- "owed_text": []
+ "unconfirmed": [],
+ "owed_text": [
+  {
+   "text": "Japan tournament · Scramble Battle Kagawa (Solo) · Dec 26\n\n1. Deck: Mega Lucario\nResult: 7-0, undefeated, player かっくん\nMatchups:\nAll rounds: Unfezant Gourgeist ✅, Clefairy Mega Absol Z ✅, ぷにぷにサークル (unsure) ✅, Greninja Zoroark ✅, Mega Starmie ✅, Mega Starmie ✅, Team Rocket Mewtwo Spidops ✅\nSource: https://x.com/kakkun0315/status/2137120565618245654\n\n2. Deck: Slop Box\nResult: 7-0, undefeated, player ろーる\nMatchups:\nAll rounds: Slop Box ✅, Bomb Dragapult ✅, Mega Rayquaza ✅, Mega Rayquaza ✅, Marnie's Grimmsnarl ✅, Bomb Dragapult ✅, Mega Rayquaza ✅\nSource: https://x.com/ROLL_poke/status/2137119710487740619\n\n3. Deck: Zoroark\nResult: 7-0, undefeated, player ほっさん\nMatchups:\nAll rounds: Mega Sharpedo/Mega Lucario Z ✅, Dragapult ✅, Crushing Hammer Dragapult ✅, Blaziken Dragapult ✅, Mega Greninja/Mega Froslass/Dusknoir ✅, Bomb Dragapult ✅, Slop Box ✅\nSource: https://x.com/hossan_ryohei/status/2136697934435766342\n\n4. Deck: Hydrapple\nResult: 6-1, player ぱっと\nMatchups:\nAll rounds: Slop Box ✅, Slop Box ✅, Toxtricity Bullet ✅, Slop Box ✅, Crushing Hammer Dragapult ✅, Archaludon ✅, Slop Box ❌\nSource: https://x.com/pat_whisper2010/status/2136809193302888475\n\n5. Deck: Mega Excadrill\nResult: 6-1, player 近江愁香\nMatchups:\nAll rounds: Dragapult ✅, Mega Rayquaza ✅, Sharpedo ✅, Crushing Hammer Dragapult (unsure) ✅, Mega Froslass Starmie ✅, Mega Rayquaza ✅, Archaludon ❌\nSource: https://x.com/konoe_syuka/status/2136775266802503752\n\n6. Deck: Mega Kangaskhan Mega Lucario Z\nResult: 6-1, player ニシモト\nMatchups:\nAll rounds: Mega Excadrill ✅, Blaziken Dragapult ✅, Mega Lucario ✅, Bomb Dragapult ❌, (opponent not named) conceded ✅, Hide n Sneak ✅, Slop Box ✅\n(List is a video screenshot the player shared)\nSource: https://x.com/24motopoke/status/2136723658492240269\n\n7. Deck: Slop Box\nResult: 6-1, player 風うさぎ\nSource: https://x.com/kazeusa2357/status/2136774918264303802",
+   "for": [
+    "20261226-x2137120565618245654-1",
+    "20261226-x2137119710487740619-1",
+    "20261226-x2136697934435766342-1",
+    "20261226-x2136809193302888475-1",
+    "20261226-x2136775266802503752-1",
+    "20261226-x2136723658492240269-1",
+    "20261226-x2136774918264303802-1"
+   ],
+   "after": "20261226-x2137120565618245654-1"
+  }
+ ]
 }
