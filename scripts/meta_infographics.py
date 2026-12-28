@@ -141,9 +141,10 @@ status = cfg.get("status", {})
 def stat(d):
     s = status.get(d)
     if s is None:
-        diff = A[d]["wk0"] - A[d]["wk2"]
+        diff = round(A[d]["wk0"] - A[d]["wk2"], 1)
         s = "rising" if diff >= 0.4 else "falling" if diff <= -0.4 else "steady"
-        check.append(f"WARN status for {d} not in config, computed '{s}' from {A[d]['wk2']}->{A[d]['wk0']}")
+        if status:
+            check.append(f"WARN status for {d} not in config, computed '{s}' from {A[d]['wk2']}->{A[d]['wk0']}")
     return {"rising": "r", "falling": "f", "steady": "s"}[s]
 
 
@@ -153,7 +154,7 @@ for d in reversed(rows):
     check.append(f"{d} | {A[d]['wk2']} -> {A[d]['wk0']} | {A[d]['wr']} | {status.get(d, '?')} | {A[d]['line']}")
 fig = plt.figure(figsize=(10, 8.4), dpi=200, facecolor=BG)
 header(fig, "META SNAPSHOT — who's up, who's down",
-       f"TPCi Standard · past week {cfg['week_label']} vs the 2 weeks before · Limitless TCG online events (32+ players)")
+       f"TPCi Standard · {cfg['prev_label']} → {cfg['week_label']} · Limitless TCG online events (32+ players)")
 card(fig, 0.015, 0.075, 0.97, 0.79)
 ax = fig.add_axes([0.30, 0.185, 0.68, 0.645]); clean(ax)
 N = len(rows)
@@ -190,8 +191,8 @@ for i, d in enumerate(rows):
     _, yf = inv.transform(ax.transData.transform((0, i)))
     badge(fig, 0.055, yf, d); fig.text(0.082, yf, SHORT.get(d, d), fontsize=11, va="center")
 typelegend(fig, 0.095, rows)
-foot(fig, "Badge colour = the deck's main type. Line: blue rising, red falling, grey steady. "
-          "Win rate this week; ties count as 1/3 of a win.", 0.035)
+foot(fig, "Rising / falling = share changed by 0.4 points or more between the two weeks shown; otherwise steady. "
+          "Win rate this week; ties = 1/3 win.", 0.035)
 fig.savefig(OUT / "1_meta_snapshot.png", facecolor=BG); plt.close(fig)
 
 # ---------------- 2. head to head (section B)

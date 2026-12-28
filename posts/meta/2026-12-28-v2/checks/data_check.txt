@@ -1,0 +1,34 @@
+== 1_meta_snapshot: deck | wk2 -> wk0 share | win rate | status | source
+Dragapult | 8.4 -> 6.7 | 54.0 | ? | Dragapult                    wk2:  8.4% WR 52.5 (n=1687) | wk1:  7.7% WR 50.0 (n=1500) | wk0:  6.7% WR 54.0 (n=1501)
+Basic Box | 5.8 -> 6.1 | 51.1 | ? | Basic Box                    wk2:  5.8% WR 50.2 (n=1082) | wk1:  6.6% WR 52.0 (n=1285) | wk0:  6.1% WR 51.1 (n=1246)
+N's Zoroark | 5.1 -> 4.7 | 47.0 | ? | N's Zoroark                  wk2:  5.1% WR 49.3 (n=1017) | wk1:  6.2% WR 49.1 (n=1150) | wk0:  4.7% WR 47.0 (n=967)
+Mega Excadrill | 6.6 -> 4.6 | 46.9 | ? | Mega Excadrill               wk2:  6.6% WR 49.4 (n=1320) | wk1:  6.2% WR 49.9 (n=1244) | wk0:  4.6% WR 46.9 (n=985)
+Slowking | 5.0 -> 4.3 | 48.5 | ? | Slowking                     wk2:  5.0% WR 50.6 (n=1030) | wk1:  4.6% WR 47.0 (n=888) | wk0:  4.3% WR 48.5 (n=984)
+Mega Rayquaza | 5.2 -> 4.3 | 44.3 | ? | Mega Rayquaza                wk2:  5.2% WR 45.8 (n=974) | wk1:  4.8% WR 46.3 (n=938) | wk0:  4.3% WR 44.3 (n=893)
+Mega Venusaur | 3.0 -> 4.2 | 51.5 | ? | Mega Venusaur                wk2:  3.0% WR 52.6 (n=601) | wk1:  3.6% WR 52.8 (n=735) | wk0:  4.2% WR 51.5 (n=890)
+Alakazam Dudunsparce | 3.8 -> 3.9 | 52.1 | ? | Alakazam Dudunsparce         wk2:  3.8% WR 50.9 (n=771) | wk1:  3.3% WR 50.4 (n=660) | wk0:  3.9% WR 52.1 (n=1008)
+Lucario Hariyama | 3.6 -> 3.9 | 52.3 | ? | Lucario Hariyama             wk2:  3.6% WR 52.6 (n=768) | wk1:  3.4% WR 54.5 (n=755) | wk0:  3.9% WR 52.3 (n=857)
+Ogerpon Meganium Hydrapple | 4.5 -> 3.5 | 54.4 | ? | Ogerpon Meganium Hydrapple   wk2:  4.5% WR 51.5 (n=912) | wk1:  4.0% WR 52.8 (n=829) | wk0:  3.5% WR 54.4 (n=834)
+Mega Greninja | 1.3 -> 3.0 | 44.5 | ? | Mega Greninja                wk2:  1.3% WR 45.5 (n=186) | wk1:  2.5% WR 49.8 (n=509) | wk0:  3.0% WR 44.5 (n=626)
+Dragapult Blaziken | 1.7 -> 2.9 | 56.4 | ? | Dragapult Blaziken           wk2:  1.7% WR 47.6 (n=340) | wk1:  2.4% WR 54.8 (n=519) | wk0:  2.9% WR 56.4 (n=717)
+Rocket's Honchkrow | 2.8 -> 2.9 | 50.7 | ? | Rocket's Honchkrow           wk2:  2.8% WR 54.3 (n=598) | wk1:  3.2% WR 52.1 (n=659) | wk0:  2.9% WR 50.7 (n=637)
+
+== 2_head_to_head: row deck vs column deck = win % (games)
+Dragapult: Basic Box 40(165), N's Zoroark 42(139), Excadrill 47(170), Rayquaza 59(108), Slowking 45(133), Venusaur 54(130), Hydrapple 50(113), Lucario 52(128), Alakazam 58(134), Honchkrow 60(80), Greninja 60(85), Blaziken 53(99), Dhelmise 43(81)
+Basic Box: Dragapult 60(165), N's Zoroark 48(142), Excadrill 49(143), Rayquaza 52(126), Slowking 51(123), Venusaur 47(114), Hydrapple 41(100), Lucario 52(97), Alakazam 44(97), Honchkrow 41(82), Greninja 55(61), Blaziken 57(78), Dhelmise 66(44)
+N's Zoroark: Dragapult 57(139), Basic Box 52(142), Excadrill 44(130), Rayquaza 64(85), Slowking 51(94), Venusaur 32(88), Hydrapple 33(97), Lucario 30(76), Alakazam 47(88), Honchkrow 58(60), Greninja 49(65), Blaziken 48(57), Dhelmise 64(58)
+Mega Excadrill: Dragapult 53(170), Basic Box 51(143), N's Zoroark 56(130), Rayquaza 53(94), Slowking 50(94), Venusaur 40(75), Hydrapple 41(76), Lucario 40(81), Alakazam 35(77), Honchkrow 51(79), Greninja 62(53), Blaziken 34(62), Dhelmise 57(67)
+Mega Rayquaza: Dragapult 41(108), Basic Box 47(126), N's Zoroark 36(85), Excadrill 47(94), Slowking 47(91), Venusaur 49(68), Hydrapple 30(76), Lucario 43(70), Alakazam 44(64), Honchkrow 22(45), Greninja 58(48), Blaziken 29(49), Dhelmise 69(39)
+Slowking: Dragapult 55(133), Basic Box 49(123), N's Zoroark 49(94), Excadrill 50(94), Rayquaza 53(91), Venusaur 28(58), Hydrapple 35(83), Lucario 55(64), Alakazam 44(78), Honchkrow 61(66), Greninja 63(35), Blaziken 51(57), Dhelmise 40(60)
+Mega Venusaur: Dragapult 46(130), Basic Box 53(114), N's Zoroark 67(88), Excadrill 59(75), Rayquaza 51(68), Slowking 71(58), Hydrapple 43(60), Lucario 37(51), Alakazam 33(64), Honchkrow 51(44), Greninja 58(50), Blaziken 38(60), Dhelmise 58(31)
+Ogerpon Meganium Hydrapple: Dragapult 50(113), Basic Box 58(100), N's Zoroark 67(97), Excadrill 58(76), Rayquaza 70(76), Slowking 64(83), Venusaur 57(60), Lucario 40(52), Alakazam 39(74), Honchkrow 54(37), Greninja 66(50), Blaziken 42(55), Dhelmise 60(47)
+Lucario Hariyama: Dragapult 48(128), Basic Box 48(97), N's Zoroark 69(76), Excadrill 60(81), Rayquaza 56(70), Slowking 45(64), Venusaur 63(51), Hydrapple 60(52), Alakazam 48(65), Honchkrow 43(45), Greninja 62(52), Blaziken 40(56), Dhelmise 15(49)
+Alakazam Dudunsparce: Dragapult 41(134), Basic Box 56(97), N's Zoroark 53(88), Excadrill 65(77), Rayquaza 56(64), Slowking 56(78), Venusaur 67(64), Hydrapple 61(74), Lucario 51(65), Honchkrow 27(52), Greninja 54(39), Blaziken 34(45), Dhelmise 47(36)
+Rocket's Honchkrow: Dragapult 40(80), Basic Box 59(82), N's Zoroark 42(60), Excadrill 49(79), Rayquaza 78(45), Slowking 39(66), Venusaur 48(44), Hydrapple 46(37), Lucario 56(45), Alakazam 71(52), Greninja 41(37), Blaziken 49(49), Dhelmise 34(32)
+Mega Greninja: Dragapult 40(85), Basic Box 45(61), N's Zoroark 50(65), Excadrill 38(53), Rayquaza 42(48), Slowking 37(35), Venusaur 42(50), Hydrapple 34(50), Lucario 37(52), Alakazam 46(39), Honchkrow 59(37), Blaziken 54(33), Dhelmise 57(28)
+Dragapult Blaziken: Dragapult 47(99), Basic Box 43(78), N's Zoroark 51(57), Excadrill 66(62), Rayquaza 71(49), Slowking 48(57), Venusaur 62(60), Hydrapple 58(55), Lucario 60(56), Alakazam 65(45), Honchkrow 51(49), Greninja 44(33), Dhelmise 43(30)
+Dhelmise: Dragapult 57(81), Basic Box 32(44), N's Zoroark 35(58), Excadrill 42(67), Rayquaza 31(39), Slowking 60(60), Venusaur 42(31), Hydrapple 40(47), Lucario 84(49), Alakazam 53(36), Honchkrow 66(32), Greninja 43(28), Blaziken 57(30)
+
+== 3_tech_impact: card -> deck | effect | z | source line
+Moltres -> Mega Excadrill | -26.0 pooled | z=-4.22 k=2 w=99 | POOL	Mega Excadrill	Moltres	-26.0	99	6.1	-4.22	2
+Shaymin -> Slowking | -15.8 pooled | z=-2.5 k=4 w=112 | POOL	Slowking	Shaymin	-15.8	112	6.3	-2.50	4
