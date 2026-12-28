@@ -785,6 +785,17 @@
    "at": "2026-12-29T06:01:30+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261226-88GYxx-iwfpFr-cax84J",
+    "20261226-x2136762645470728554-2",
+    "20261226-Fbwbvk-jhaI09-kk5V1V",
+    "20261226-x2136762645470728554-4"
+   ],
+   "what": "Japan tournament · Field Cup Winter · Dec 26",
+   "at": "2026-12-29T06:01:36+08:00"
+  }
+ ],
  "owed_text": []
 }
