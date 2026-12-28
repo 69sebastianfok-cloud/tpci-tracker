@@ -881,6 +881,17 @@
    "at": "2026-12-29T06:02:00+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261226-VkkbVk-HOMDJO-1vF1Vk",
+    "20261226-ypyEMM-1NHy1D-UR2MyS",
+    "20261226-x2136756996976308548-3",
+    "20261226-x2136756996976308548-4"
+   ],
+   "what": "Japan tournament · 3rd Seneto King Tournament · Dec 26 · 21 players",
+   "at": "2026-12-29T06:02:05+08:00"
+  }
+ ],
  "owed_text": []
 }
