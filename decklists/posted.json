@@ -369,6 +369,12 @@
    "name": "Slop Box\n1st (pax not stated), 4th Kajicchu Cup, Dec 19, player KJ",
    "msg": 65686,
    "matchups": true
+  },
+  "20261219-yypRpM-fQ6PR6-pUyp32": {
+   "day": "2026-12-19",
+   "name": "Mega Lucario Dudunsparce\n3rd (pax not stated), Asakano Pokeca CS, Dec 19, player あしゅー",
+   "msg": 65687,
+   "matchups": false
   }
  },
  "messages": [
@@ -451,16 +457,18 @@
    ],
    "what": "Japan tournament · 4th Kajicchu Cup · Dec 19",
    "at": "2026-12-28T18:09:41+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    65687
+   ],
    "for": [
     "20261219-yypRpM-fQ6PR6-pUyp32"
    ],
    "what": "Japan tournament · Asakano Pokeca CS · Dec 19",
-   "at": "2026-12-28T18:09:48+08:00"
+   "at": "2026-12-28T18:09:51+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
