@@ -9,4 +9,5 @@ while d <= dt.date(2026, 12, 28):
         if w: out[d.isoformat()] = w
     except Exception as e: print(d, "ERR", e, flush=True)
     d += dt.timedelta(1); time.sleep(1.5)
-json.dump(out, open("out/winners.json", "w"), ensure_ascii=False)
+for k, v in out.items():
+    for w in v: print("ROW", json.dumps([k, w], ensure_ascii=False), flush=True)

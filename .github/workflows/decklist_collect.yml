@@ -11,5 +11,3 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q requests && python scripts/_collect.py
-      - uses: actions/upload-artifact@v4
-        with: {name: winners, path: out/, retention-days: 1}
