@@ -687,6 +687,18 @@
    "name": "Crushing Hammer Dragapult\n1st (pax not stated), Dragapult Mirror Championship, Dec 27, player K-肥後守",
    "msg": 66300,
    "matchups": true
+  },
+  "20261227-kkvFkk-eeMVD8-V1VFkb": {
+   "day": "2026-12-27",
+   "name": "Slop Box\n3rd (pax not stated), Harun Cup Kanagawa, Dec 27, player たこ",
+   "msg": 66301,
+   "matchups": true
+  },
+  "20261227-x2137199337650421822-4": {
+   "day": "2026-12-27",
+   "name": "Crushing Hammer Dragapult\n4th (pax not stated), Harun Cup Kanagawa, Dec 27, player こな",
+   "msg": 66302,
+   "matchups": false
   }
  },
  "messages": [
@@ -1071,17 +1083,20 @@
    ],
    "what": "Japan tournament · Dragapult Mirror Championship · Dec 27",
    "at": "2026-12-29T06:03:15+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66301,
+    66302
+   ],
    "for": [
     "20261227-kkvFkk-eeMVD8-V1VFkb",
     "20261227-x2137199337650421822-4"
    ],
    "what": "Japan tournament · Harun Cup Kanagawa · Dec 27",
-   "at": "2026-12-29T06:03:21+08:00"
+   "at": "2026-12-29T06:03:25+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
