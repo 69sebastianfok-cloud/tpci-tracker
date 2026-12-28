@@ -350,6 +350,16 @@
   ],
   "Hero's Cape": [
    "Alakazam Dudunsparce"
+  ],
+  "Genesect": [
+   "Dragapult",
+   "Dragapult Blaziken",
+   "Dragapult Dudunsparce",
+   "Ogerpon Meganium Hydrapple",
+   "Festival Lead",
+   "Ethan's Typhlosion",
+   "Slowking",
+   "N's Zoroark"
   ]
  },
  "print": {
@@ -431,7 +441,7 @@
     ],
     [
      "Battle Cage",
-     "No damage counters placed on either Bench",
+     "Opponent can't put damage counters on Benches",
      "Dragapult, Dusknoir, Munkidori"
     ],
     [
@@ -501,7 +511,7 @@
     ],
     [
      "Blowtorch",
-     "Discards a Tool, Special Energy or Stadium",
+     "Pay a Fire Energy: remove Tool/Sp. Energy/Stadium",
      "Area Zero (Basic Box), Tools"
     ],
     [

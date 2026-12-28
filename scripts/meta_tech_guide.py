@@ -22,7 +22,7 @@ for l in Path(a.tech).read_text(encoding="utf-8").splitlines():
     if f[0] == "USAGE":
         U[f[1]] = float(f[2])
         D[f[1]] = [(d.rsplit(":", 1)[0], int(d.rsplit(":", 1)[1])) for d in f[4].split(";") if ":" in d]
-SH = {"Alakazam Dudunsparce": "Alakazam", "Mega Excadrill": "Excadrill", "Ogerpon Meganium Hydrapple": "Hydrapple", "Lucario Hariyama": "Lucario", "Mega Venusaur": "Venusaur",
+SH = {"Alakazam Dudunsparce": "Alakazam Dudun", "Mega Excadrill": "Excadrill", "Ogerpon Meganium Hydrapple": "Hydrapple", "Lucario Hariyama": "Lucario Hari", "Mega Venusaur": "Venusaur",
       "Mega Rayquaza": "Rayquaza", "Mega Greninja": "M. Greninja", "Dragapult Dudunsparce": "Pult Dudun", "Dragapult Dusknoir": "Pult Dusknoir", "Dragapult Blaziken": "Pult Blaziken",
       "Lopunny Dudunsparce": "Lopunny Dudun", "Raging Bolt Ogerpon": "Raging Bolt", "N's Zoroark": "Zoroark", "Ethan's Typhlosion": "Typhlosion", "Grimmsnarl Froslass": "Grimmsnarl",
       "Manectric Eelektrik": "Manectric", "Mega Charizard Y": "Charizard Y", "Talonflame Dusknoir": "Talonflame", "Mega Camerupt": "Camerupt", "Kangaskhan Bouffalant": "Bouffalant"}
