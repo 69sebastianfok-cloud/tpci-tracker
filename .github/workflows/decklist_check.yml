@@ -1,0 +1,14 @@
+name: decklist-check
+on:
+  push:
+    branches: [japan-decklists]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python scripts/decklist_check.py
+        env:
+          JAPAN_BOT_TOKEN: ${{ secrets.JAPAN_BOT_TOKEN }}

@@ -206,8 +206,8 @@
    "group": "Blaziken Greninja"
   },
   "ゲコガルーラ": {
-   "en": "Greninja/Kangaskhan",
-   "group": "Greninja"
+   "en": "Greninja Kangaskhan",
+   "group": "Greninja Kangaskhan"
   },
   "シロガブ": {
    "en": "Cynthia's Garchomp",
@@ -266,16 +266,16 @@
    "group": "Honchkrow"
   },
   "ミュウバレット": {
-   "en": "Mew Bullet",
-   "group": "Mew Bullet"
+   "en": "Mew Box",
+   "group": "Mew Box"
   },
   "ミュウバレ": {
-   "en": "Mew Bullet",
-   "group": "Mew Bullet"
+   "en": "Mew Box",
+   "group": "Mew Box"
   },
   "メタングバレット": {
-   "en": "Metang Bullet",
-   "group": "Metang Bullet"
+   "en": "Metang Box",
+   "group": "Metang Box"
   },
   "バチュルバレット": {
    "en": "Joltik Bullet",
@@ -290,24 +290,20 @@
    "group": "Toxtricity Bullet"
   },
   "ドラパルト/ガルーラ": {
-   "en": "Dragapult/Kangaskhan",
-   "group": "Dragapult",
-   "unsure": true
+   "en": "Dragapult Kangaskhan",
+   "group": "Dragapult Kangaskhan"
   },
   "ゲッコウガ/ガルーラ": {
-   "en": "Greninja/Kangaskhan",
-   "group": "Greninja",
-   "unsure": true
+   "en": "Greninja Kangaskhan",
+   "group": "Greninja Kangaskhan"
   },
   "プリズムバレット": {
-   "en": "Prism Bullet",
-   "group": "Prism Bullet",
-   "unsure": true
+   "en": "Prism Box",
+   "group": "Prism Box"
   },
   "宝石ドデカバシ": {
-   "en": "Jewel Toucannon",
-   "group": "Jewel Toucannon",
-   "unsure": true
+   "en": "Tera Toucannon",
+   "group": "Tera Toucannon"
   },
   "ノココッチドラパ": {
    "en": "Dudunsparce Dragapult",
