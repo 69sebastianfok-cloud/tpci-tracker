@@ -13,7 +13,7 @@ on:
       run_mode:
         description: "dry-run prints only; post sends to the group; seed = mark current majors as seen"
         type: choice
-        options: [dry-run, post, seed]
+        options: [dry-run, post, seed, announce]
         default: dry-run
       part:
         type: choice
@@ -21,6 +21,9 @@ on:
         default: all
       lookback_hours:
         default: "72"
+      message:
+        description: "announce only: text to send to the topic (HTML)"
+        default: ""
       limit:
         description: "Max majors per run (0 = no limit)"
         default: "0"
@@ -65,16 +68,28 @@ jobs:
           now=$(TZ=Asia/Singapore date +%s); t=$(TZ=Asia/Singapore date -d "06:00" +%s)
           [ $t -gt $now ] && [ $((t-now)) -lt 7200 ] && sleep $((t-now)) || true
           git pull -q --rebase origin main
+      - name: Announcement
+        if: github.event.inputs.run_mode == 'announce'
+        env: { MESSAGE: "${{ github.event.inputs.message }}" }
+        run: |
+          python - <<'PY'
+          import os, requests
+          r = requests.post(f"https://api.telegram.org/bot{os.environ['BOT_TOKEN']}/sendMessage", data={
+              "chat_id": "-1002721945854", "message_thread_id": os.environ["THREAD_ID"], "text": os.environ["MESSAGE"],
+              "parse_mode": "HTML", "disable_web_page_preview": "true"}, timeout=60).json()
+          print("sent", r.get("ok"), r.get("result", {}).get("message_id"), r.get("description", ""))
+          assert r.get("ok")
+          PY
       - name: Seed majors (record only)
         if: github.event.inputs.run_mode == 'seed'
         env: { MODE: seed }
         run: python scripts/tpci_post.py
       - name: Limitless Online (Expanded + GLC)
-        if: github.event.inputs.run_mode != 'seed' && (env.PART == 'all' || env.PART == 'online')
+        if: github.event.inputs.run_mode != 'seed' && github.event.inputs.run_mode != 'announce' && (env.PART == 'all' || env.PART == 'online')
         env: { MODE: online }
         run: python scripts/tpci_post.py
       - name: Limitless majors (Expanded)
-        if: github.event.inputs.run_mode != 'seed' && (env.PART == 'all' || env.PART == 'majors')
+        if: github.event.inputs.run_mode != 'seed' && github.event.inputs.run_mode != 'announce' && (env.PART == 'all' || env.PART == 'majors')
         env: { MODE: big }
         run: python scripts/tpci_post.py
       - name: Save state
@@ -86,5 +101,5 @@ jobs:
             git commit -qm "Expanded decklists state"; git pull -q --rebase origin main; git push -q origin main
           fi
       - name: Trawl queue (Pokecabook, X)
-        if: github.event.inputs.run_mode != 'seed' && (env.PART == 'all' || env.PART == 'queue')
+        if: github.event.inputs.run_mode != 'seed' && github.event.inputs.run_mode != 'announce' && (env.PART == 'all' || env.PART == 'queue')
         run: python scripts/expanded_queue_post.py
