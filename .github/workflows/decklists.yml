@@ -3,12 +3,12 @@ name: decklists
 # Japanese decklists to the Decklist Sharing topic: City League winners, CS / cup / box battle top 4,
 # and matchup replies. See scripts/decklist_post.py.
 on:
-  # Turned on at the switch from Zapier. GitHub starts timed runs 10 to 40 minutes late, so these start
+  # GitHub starts timed runs 10 to 40 minutes late, so these start
   # early and the job waits until exactly 6:00am Singapore (22:00 UTC). Extra runs find nothing left to post.
-  # schedule:
-  #   - cron: "40 20 * * *"
-  #   - cron: "10 21 * * *"
-  #   - cron: "40 21 * * *"
+  schedule:
+    - cron: "40 20 * * *"
+    - cron: "10 21 * * *"
+    - cron: "40 21 * * *"
   workflow_dispatch:
     inputs:
       run_mode:
