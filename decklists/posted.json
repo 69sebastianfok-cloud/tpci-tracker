@@ -387,6 +387,12 @@
    "name": "Alakazam\n2nd of 96 players, 16th Kagai Jugyo Cup, Dec 20, player 黒イッヌ",
    "msg": 65689,
    "matchups": false
+  },
+  "20261227-9HNHLn-5MfY9W-9nQnnQ": {
+   "day": "2026-12-27",
+   "name": "Blaziken Dragapult\n4th (pax not stated), 5th Star Alchemy Cup, Dec 27, player ライ",
+   "msg": 65690,
+   "matchups": false
   }
  },
  "messages": [
@@ -491,16 +497,18 @@
    ],
    "what": "Japan tournament · 16th Kagai Jugyo Cup · Dec 20 · 96 players",
    "at": "2026-12-28T18:10:00+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    65690
+   ],
    "for": [
     "20261227-9HNHLn-5MfY9W-9nQnnQ"
    ],
    "what": "Japan tournament · 5th Star Alchemy Cup · Dec 27",
-   "at": "2026-12-28T18:10:05+08:00"
+   "at": "2026-12-28T18:10:09+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
