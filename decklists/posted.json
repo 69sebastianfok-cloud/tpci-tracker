@@ -262,7 +262,8 @@
     "k5VkVb-pkUf3Y-bkkdvk": {
      "name": "Crustle\n1st place, City League Card Shop At Home Kagoshima, Kagoshima, Dec 27, player norikaz",
      "msg": 65476,
-     "matchups": false
+     "matchups": true,
+     "reply": 66311
     },
     "nn9nig-vYJ7md-nQi9LQ": {
      "name": "Garchomp\n1st place, City League BOOKOFF SUPER BAZAAR Machida Chuo-dori (Books & Hobby), Tokyo, Dec 27, player はいいろ",
@@ -1183,16 +1184,18 @@
    ],
    "what": "Japan tournament · Shimokitazawa CS · Dec 27 · 60 players",
    "at": "2026-12-29T06:03:52+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66311
+   ],
    "for": [
     "reply:k5VkVb-pkUf3Y-bkkdvk"
    ],
    "what": "matchup reply for Crustle",
-   "at": "2026-12-29T06:03:58+08:00"
+   "at": "2026-12-29T06:04:00+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
