@@ -58,18 +58,50 @@ def tg(method, data):
     raise RuntimeError(f"{method}: rate limited")
 
 
-def caption_for(d):
-    date = f"{MONTHS[int(d['bucket'][4:6]) - 1]} {int(d['bucket'][6:8])}"
-    pax = f" of {d['pax']} players" if d["pax"] else " (pax not stated)"
-    lines = [f"🏆 {d['event']} · {date}" + (f" · {d['region']}" if d["region"] else ""),
-             f"Format: {d['format']}", f"Deck: {d['deck']}",
-             f"Results: {d['place']}{pax}" + (f", player {d['player']}" if d["player"] else "")]
+def when(d):
+    return d["date_note"] or f"{MONTHS[int(d['bucket'][4:6]) - 1]} {int(d['bucket'][6:8])}"
+
+
+def block(n, d):
+    pax = f" of {d['pax']} players" if d["pax"] else ""
+    out = f"{n}. Deck: {d['deck']}\nResult: {d['place']}{pax}" + (f", player {d['player']}" if d["player"] else "")
     if d["matchups"]:
-        lines += ["Matchups:", d["matchups"]]
+        out += "\nMatchups:\n" + d["matchups"]
         if d["matchups_source"] and d["matchups_source"] != d["source"]:
-            lines.append(f"Matchups from: {d['matchups_source']}")
-    lines.append(d["source"])
-    return "\n".join(lines)
+            out += f"\nMatchups from: {d['matchups_source']}"
+    return out
+
+
+def build(decks):
+    """One album per archetype per event (up to 10 photos); single lists of an event share one album."""
+    events = {}
+    for d in decks:
+        events.setdefault((d["bucket"], d["event"].lower()), []).append(d)
+    msgs = []
+    for items in events.values():
+        groups = {}
+        for d in items:
+            groups.setdefault(d["archetype"].lower(), []).append(d)
+        multi = sorted([g for g in groups.values() if len(g) > 1], key=lambda g: (-len(g), g[0]["archetype"]))
+        singles = sorted([g[0] for g in groups.values() if len(g) == 1], key=lambda d: d["archetype"])
+        bundles = [(g[0]["archetype"], g[i:i + 10]) for g in multi for i in range(0, len(g), 10)]
+        bundles += [("Other winning decks" if multi or len(singles) > 1 else singles[0]["archetype"], singles[i:i + 10])
+                    for i in range(0, len(singles), 10)]
+        for title, b in bundles:
+            d0 = b[0]
+            sources = sorted({d["source"] for d in b})
+            head = (f"🏆 {d0['event']} · {when(d0)}" + (f" · {d0['region']}" if d0["region"] else "")
+                    + f"\nFormat: {d0['format']} · {title} · {len(b)} winning list{'s' if len(b) > 1 else ''}")
+            blocks = [block(i + 1, d) for i, d in enumerate(b)]
+            if title == "Other winning decks":
+                blocks = [x.replace(f"{i + 1}. Deck:", f"{i + 1}. [{d['archetype']}] Deck:", 1) for i, (x, d) in enumerate(zip(blocks, b))]
+            full = head + "\n\n" + "\n\n".join(blocks) + "\n\n" + "\n".join(sources)
+            if len(full) <= 1024:
+                msgs.append({"photos": [d["photo"] for d in b], "caption": full, "text": ""})
+            else:
+                msgs.append({"photos": [d["photo"] for d in b], "caption": head + "\nDetails below, in album order.",
+                             "text": full[:4096]})
+    return msgs
 
 
 def main():
@@ -91,7 +123,8 @@ def main():
              "region": s(e.get("region")), "place": s(e.get("place")) or "1st",
              "pax": pax if isinstance(pax, int) and pax > 0 else None, "player": s(e.get("player")),
              "deck": s(e.get("deck")), "photo": photo, "matchups": s(e.get("matchups")),
-             "source": s(e.get("source")), "matchups_source": s(e.get("matchups_source"))}
+             "source": s(e.get("source")), "matchups_source": s(e.get("matchups_source")),
+             "archetype": s(e.get("archetype")) or s(e.get("deck")), "date_note": s(e.get("date_note"))}
         missing = [n for n, bad in (("future date", b > today), ("event", not d["event"]), ("deck", not d["deck"]),
                                     ("decklist", not d["photo"]), ("format", d["format"] not in ("Expanded", "GLC")),
                                     ("source", not d["source"].startswith("https://"))) if bad]
@@ -113,21 +146,21 @@ def main():
                   "(sleep 5 && git pull -q --rebase origin main && git push -q origin main)) || exit 1") == 0 or \
             exit("could not save posted state; stopping so nothing posts twice")
     base = {"chat_id": CHAT_ID, "message_thread_id": THREAD_ID}
-    for k, d in enumerate(decks):
-        cap = caption_for(d)
+    for k, m in enumerate(build(decks)):
         if DRY:
-            print(f"--- DRY sendPhoto {d['photo']}\n{cap}\n")
+            print("--- DRY album\n" + "\n".join(m["photos"]) + "\n" + m["caption"] + ("\n[then text]\n" + m["text"] if m["text"] else "") + "\n")
             continue
         if k:
-            time.sleep(6)
-        if len(cap) <= 1024:
-            tg("sendPhoto", dict(base, photo=d["photo"], caption=cap))
+            time.sleep(8)
+        if len(m["photos"]) == 1:
+            first = tg("sendPhoto", dict(base, photo=m["photos"][0], caption=m["caption"]))["message_id"]
         else:
-            first = cap.split("\nMatchups:")[0]
-            m = tg("sendPhoto", dict(base, photo=d["photo"], caption=first[:1024]))
-            tg("sendMessage", dict(base, text=cap[:4096], disable_web_page_preview="true",
-                                   reply_parameters=json.dumps({"message_id": m["message_id"]})))
-        print(f"sent {d['id']}")
+            media = [dict({"type": "photo", "media": u}, **({"caption": m["caption"]} if i == 0 else {})) for i, u in enumerate(m["photos"])]
+            first = tg("sendMediaGroup", dict(base, media=json.dumps(media)))[0]["message_id"]
+        if m["text"]:
+            tg("sendMessage", dict(base, text=m["text"], disable_web_page_preview="true",
+                                   reply_parameters=json.dumps({"message_id": first})))
+        print(f"sent album of {len(m['photos'])}")
 
 
 if __name__ == "__main__":
