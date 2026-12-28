@@ -6,7 +6,7 @@ on:
       script:
         description: "Which report"
         type: choice
-        options: [meta_deep, meta_report, meta_tech, meta_tech_full, meta_matchups, labs_probe, meta_majors]
+        options: [meta_deep, meta_report, meta_tech, meta_tech_full, meta_matchups, labs_probe, meta_majors, tech_scout]
         default: meta_deep
 
 permissions:
