@@ -50,6 +50,9 @@ def main():
     if not first_run:
         params["offset"] = st["offset"]
     ups = requests.get(f"{API}/getUpdates", params=params, timeout=60).json()
+    if ups.get("error_code") == 409:
+        print("webhook is active: the Cloudflare worker handles welcomes now")
+        return
     if not ups.get("ok"):
         sys.exit(f"getUpdates failed: {ups.get('description')}")
     joined, seen = [], set(st.get("recent", []))

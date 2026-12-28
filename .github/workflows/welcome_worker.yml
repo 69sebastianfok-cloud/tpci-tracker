@@ -1,0 +1,41 @@
+name: welcome-worker-deploy
+
+# Deploys the instant welcome bot to Cloudflare Workers (free) and points the admin bot's webhook at it.
+# Secrets: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, ADMIN_BOT_TOKEN.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["worker/welcome/**"]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Deploy worker
+        working-directory: worker/welcome
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          ADMIN_BOT_TOKEN: ${{ secrets.ADMIN_BOT_TOKEN }}
+        run: |
+          npx --yes wrangler@4 deploy | tee deploy.log
+          printf '%s' "$ADMIN_BOT_TOKEN" | npx --yes wrangler@4 secret put ADMIN_BOT_TOKEN
+          grep -oE 'https://[a-z0-9.-]+\.workers\.dev' deploy.log | head -1 > url.txt
+          echo "worker url: $(cat url.txt)"
+          test -s url.txt
+      - name: Point Telegram webhook at the worker
+        env:
+          ADMIN_BOT_TOKEN: ${{ secrets.ADMIN_BOT_TOKEN }}
+        run: |
+          URL=$(cat worker/welcome/url.txt)
+          SECRET=$(printf 'welcome:%s' "$ADMIN_BOT_TOKEN" | sha256sum | cut -c1-48)
+          curl -s "https://api.telegram.org/bot$ADMIN_BOT_TOKEN/setWebhook" \
+            --data-urlencode "url=$URL" --data-urlencode "secret_token=$SECRET" \
+            --data-urlencode 'allowed_updates=["chat_member"]' -d drop_pending_updates=true | tee hook.json
+          grep -q '"ok":true' hook.json
+          curl -s "https://api.telegram.org/bot$ADMIN_BOT_TOKEN/getWebhookInfo" | python3 -c "import json,sys;r=json.load(sys.stdin)['result'];print('webhook set:', bool(r.get('url')), 'updates:', r.get('allowed_updates'), 'last error:', r.get('last_error_message'))"
