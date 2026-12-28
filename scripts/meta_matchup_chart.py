@@ -94,7 +94,15 @@ def short_ev(name):
 src = f"Limitless online ({head.split(' of ')[0]} events, 32+ players)" + "".join(f" + {short_ev(e[1])} ({int(e[2]):,} players)" for e in EV)
 fig.text(0.03, 0.948, f"TPCi Standard · {a.label} · {src}",
          fontsize=10.5, color="#c9d3ea", va="center")
-ax = fig.add_axes([0.16, 0.045, 0.78, 0.76])
+ax = fig.add_axes([0.19, 0.045, 0.75, 0.76] if a.sort == "blue" else [0.16, 0.045, 0.78, 0.76])
+if a.sort == "blue":  # left-hand guide: better spread at the top, worse at the bottom
+    from matplotlib.patches import FancyArrowPatch
+    x, top, bot, mid = 0.026, 0.803, 0.047, 0.425
+    for y0, y1, c in ((mid + .012, top, "#1757ac"), (mid - .012, bot, "#b8242a")):
+        fig.patches.append(FancyArrowPatch((x, y0), (x, y1), transform=fig.transFigure, figure=fig, arrowstyle="-|>", mutation_scale=30, lw=5, color=c, shrinkA=0, shrinkB=0))
+    for y, t, c in ((0.62, "BETTER MATCHUP SPREAD", "#1757ac"), (0.23, "WORSE MATCHUP SPREAD", "#b8242a")):
+        fig.text(x, y, t, rotation=90, ha="center", va="center", fontsize=13, fontweight="bold", color=c,
+                 bbox=dict(facecolor=BG, edgecolor="none", pad=6))
 grid = np.full((K, K + 1), np.nan)
 check = [f"{head}", "majors: " + "; ".join(f"{e[0]} {e[1]} ({e[2]} players)" for e in EV), "row deck | column deck | win% | games | z | online win% (games) | majors win% (matches) | flag"]
 for i, r in enumerate(decks):
