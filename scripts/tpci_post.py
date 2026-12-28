@@ -23,15 +23,19 @@ API = "https://play.limitlesstcg.com/api"
 PLAY = "https://play.limitlesstcg.com"
 SITE = "https://limitlesstcg.com"
 GAME = "PTCG"
-MIN_PLAYERS = 65  # "above 64 pax"
+MIN_PLAYERS = int(os.environ.get("MIN_PLAYERS", "65"))  # "above 64 pax" (TPCi); the Expanded bot sets its own
 LOOKBACK_HOURS = int(os.environ.get("LOOKBACK_HOURS", "72"))
-BIG_KEYWORDS = ("Regional", "NAIC", "EUIC", "LAIC", "World Championships", "Special Event")
+BIG_KEYWORDS = tuple(k for k in os.environ.get(
+    "BIG_KEYWORDS", "Regional|NAIC|EUIC|LAIC|World Championships|Special Event").split("|") if k)  # empty = every row
+BIG_URL = os.environ.get("BIG_URL", "/tournaments?game=POKEMON")
+FORMATS = {f.strip().upper() for f in os.environ.get("FORMATS", "STANDARD").split(",") if f.strip()}
+LABEL = os.environ.get("FORMAT_LABEL", "")  # e.g. "Expanded" shown in captions
 
-STATE = Path("state/posted.json")
+STATE = Path(os.environ.get("STATE_FILE", "state/posted.json"))
 OUT = Path("out")
 OUT.mkdir(exist_ok=True)
 
-TOKEN = os.environ.get("TPCI_BOT_TOKEN", "")
+TOKEN = os.environ.get("TPCI_BOT_TOKEN", "") or os.environ.get("BOT_TOKEN", "")
 CHAT_ID = os.environ.get("TPCI_CHAT_ID", "-1002721945854")
 THREAD_ID = os.environ.get("TPCI_THREAD_ID", "23449")
 MODE = os.environ.get("MODE", "online")
@@ -193,7 +197,8 @@ def post_online(t, state):
 
     caption = (
         f"🏆 {t['name']}\n"
-        f"Deck: {deck_name(winner)}\n"
+        + (f"Format: {'GLC' if str(t.get('format','')).upper() == 'GLC' else 'Expanded'}\n" if LABEL else "")
+        + f"Deck: {deck_name(winner)}\n"
         f"Results: Champion of {t['players']} players\n"
         f"{PLAY}/tournament/{tid}/standings"
     )
@@ -228,8 +233,8 @@ def run_online(state, limit=0):
     for t in events:
         if t.get("players", 0) < MIN_PLAYERS or str(t["id"]) in posted:
             continue
-        if str(t.get("format", "")).upper() != "STANDARD":
-            continue  # Standard format only (no Expanded, GLC or custom formats)
+        if str(t.get("format", "")).upper() not in FORMATS:
+            continue  # TPCi bot: Standard only. Expanded bot: EXPANDED and GLC.
         try:
             when = dt.datetime.fromisoformat(str(t["date"]).replace("Z", "+00:00"))
             if when.tzinfo is None:
@@ -251,11 +256,11 @@ def run_online(state, limit=0):
 
 def big_rows():
     """Yield (tournament_id, row_text) for big tournaments on the Limitless results list."""
-    html = requests.get(f"{SITE}/tournaments?game=POKEMON", timeout=60).text
+    html = requests.get(f"{SITE}{BIG_URL}", timeout=60).text
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
         link = re.search(r'href="/tournaments/(\d+)', row)
         label = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", row)).strip()
-        if link and any(k in label for k in BIG_KEYWORDS):
+        if link and (not BIG_KEYWORDS or any(k in label for k in BIG_KEYWORDS)):
             yield link.group(1), label
 
 
@@ -366,7 +371,8 @@ def run_big(state, limit=0):
         decklist_snap(list_url or f"{SITE}/tournaments/{tid}", str(img))
         caption = (
             f"🏆 {event}\n"
-            f"Deck: {deck}\n"
+            + (f"Format: {LABEL}\n" if LABEL else "")
+            + f"Deck: {deck}\n"
             f"Results: Champion of {players} players\n"
             f"{SITE}/tournaments/{tid}"
         )

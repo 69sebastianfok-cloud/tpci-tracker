@@ -1,0 +1,87 @@
+name: expanded-decklists
+
+# Expanded / GLC winning lists to topic 11374 via @expandedtcg_bot (secret EXPANDED_BOT_TOKEN).
+#  1. Limitless Online: Expanded + GLC events with MIN_PLAYERS+ players, winner list + matchups.
+#  2. Limitless majors: new rows on the Expanded / Expanded (JP) results list, winner list (+ Labs matchups).
+#  3. Queue from the 5am trawl (Pokecabook エクストラ, X): state/expanded_queue.json.
+# Daily run starts 5:30am SGT and waits until 6:00 (GitHub's schedule is often late).
+on:
+  # Switched on once the dry run is approved:
+  # schedule:
+  #   - cron: "30 21 * * *"   # 21:30 UTC = 5:30am Singapore
+  workflow_dispatch:
+    inputs:
+      run_mode:
+        description: "dry-run prints only; post sends to the group; seed = mark current majors as seen"
+        type: choice
+        options: [dry-run, post, seed]
+        default: dry-run
+      part:
+        type: choice
+        options: [all, online, majors, queue]
+        default: all
+      lookback_hours:
+        default: "72"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: expanded-decklists
+  cancel-in-progress: false
+
+env:
+  BOT_TOKEN: ${{ secrets.EXPANDED_BOT_TOKEN }}
+  TPCI_THREAD_ID: "11374"
+  THREAD_ID: "11374"
+  STATE_FILE: state/expanded_posted.json
+  FORMATS: EXPANDED,GLC
+  FORMAT_LABEL: Expanded
+  MIN_PLAYERS: "16"
+  BIG_URL: "/tournaments?time=all&type=all&format=expanded%2Cexpanded-jp&region=all"
+  BIG_KEYWORDS: ""
+  LOOKBACK_HOURS: ${{ github.event.inputs.lookback_hours || '72' }}
+  DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
+  PART: ${{ github.event.inputs.part || 'all' }}
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install requests playwright pillow numpy
+          python -m playwright install --with-deps chromium
+      - name: Wait until 6:00am SGT
+        if: github.event_name == 'schedule'
+        run: |
+          now=$(TZ=Asia/Singapore date +%s); t=$(TZ=Asia/Singapore date -d "06:00" +%s)
+          [ $t -gt $now ] && [ $((t-now)) -lt 7200 ] && sleep $((t-now)) || true
+          git pull -q --rebase origin main
+      - name: Seed majors (record only)
+        if: github.event.inputs.run_mode == 'seed'
+        env: { MODE: seed }
+        run: python scripts/tpci_post.py
+      - name: Limitless Online (Expanded + GLC)
+        if: github.event.inputs.run_mode != 'seed' && (env.PART == 'all' || env.PART == 'online')
+        env: { MODE: online }
+        run: python scripts/tpci_post.py
+      - name: Limitless majors (Expanded)
+        if: github.event.inputs.run_mode != 'seed' && (env.PART == 'all' || env.PART == 'majors')
+        env: { MODE: big }
+        run: python scripts/tpci_post.py
+      - name: Save state
+        if: always() && (env.DRY_RUN == '0' || github.event.inputs.run_mode == 'seed')
+        run: |
+          git config user.name "tpci-tracker"; git config user.email "tpci-tracker@users.noreply.github.com"
+          git add state/expanded_posted.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "Expanded decklists state"; git pull -q --rebase origin main; git push -q origin main
+          fi
+      - name: Trawl queue (Pokecabook, X)
+        if: github.event.inputs.run_mode != 'seed' && (env.PART == 'all' || env.PART == 'queue')
+        run: python scripts/expanded_queue_post.py
