@@ -459,6 +459,60 @@
    "name": "Slop Box\n6-1, Scramble Battle Kagawa (Solo), Dec 26, player 風うさぎ",
    "msg": 65727,
    "matchups": false
+  },
+  "20261227-x2137135737632166096-1": {
+   "day": "2026-12-27",
+   "name": "Blaziken Dragapult\n7-0 individual record (team 5-2), Scramble Battle Kagawa (Trio), Dec 27, player キリカ",
+   "msg": 65730,
+   "matchups": false
+  },
+  "20261227-x2137121903869661619-1": {
+   "day": "2026-12-27",
+   "name": "Kangaskhan Zoroark\n7-0 individual record (team 7-0), Scramble Battle Kagawa (Trio), Dec 27, player ゆうりん",
+   "msg": 65731,
+   "matchups": false
+  },
+  "20261227-x2137136834673336503-1": {
+   "day": "2026-12-27",
+   "name": "Slop Box\n7-0 individual record (team 5-2), Scramble Battle Kagawa (Trio), Dec 27, player みやぴー",
+   "msg": 65732,
+   "matchups": true
+  },
+  "20261227-x2137119496171331726-1": {
+   "day": "2026-12-27",
+   "name": "Crushing Hammer Dragapult\n6-1 individual record, Scramble Battle Kagawa (Trio), Dec 27, player Yui.",
+   "msg": 65733,
+   "matchups": false
+  },
+  "20261227-x2137130804014952912-1": {
+   "day": "2026-12-27",
+   "name": "Mega Rayquaza\n6-1 individual record, Scramble Battle Kagawa (Trio), Dec 27, player TAKA",
+   "msg": 65734,
+   "matchups": true
+  },
+  "20261227-x2137064153831632990-1": {
+   "day": "2026-12-27",
+   "name": "Mega Venusaur\n6-1 individual record (team 6-1), Scramble Battle Kagawa (Trio), Dec 27, player あーずー",
+   "msg": 65735,
+   "matchups": true
+  },
+  "20261227-x2137103999786750146-1": {
+   "day": "2026-12-27",
+   "name": "Slop Box\n6-1 individual record (team 4-3), Scramble Battle Kagawa (Trio), Dec 27, player ジュン",
+   "msg": 65736,
+   "matchups": true
+  },
+  "20261227-x2137121784738795539-1": {
+   "day": "2026-12-27",
+   "name": "Slop Box (Legendary Pyroduct)\n6-1 individual record (team 3-4), Scramble Battle Kagawa (Trio), Dec 27, player うまごん",
+   "msg": 65737,
+   "matchups": true
+  },
+  "20261227-x2137123591959584928-1": {
+   "day": "2026-12-27",
+   "name": "Slowking\n6-1 individual record (team 5-2), Scramble Battle Kagawa (Trio), Dec 27, player ヒビキ。",
+   "msg": 65738,
+   "matchups": true
   }
  },
  "messages": [
@@ -629,10 +683,19 @@
    ],
    "what": "details for Japan tournament · Scramble Battle Kagawa (Solo) · Dec 26",
    "at": "2026-12-28T19:01:36+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    65730,
+    65731,
+    65732,
+    65733,
+    65734,
+    65735,
+    65736,
+    65737,
+    65738
+   ],
    "for": [
     "20261227-x2137135737632166096-1",
     "20261227-x2137121903869661619-1",
@@ -645,8 +708,25 @@
     "20261227-x2137123591959584928-1"
    ],
    "what": "Japan tournament · Scramble Battle Kagawa (Trio) · Dec 27",
-   "at": "2026-12-28T19:01:45+08:00"
+   "at": "2026-12-28T19:01:49+08:00"
   }
  ],
- "owed_text": []
+ "unconfirmed": [],
+ "owed_text": [
+  {
+   "text": "Japan tournament · Scramble Battle Kagawa (Trio) · Dec 27\n\n1. Deck: Blaziken Dragapult\nResult: 7-0 individual record (team 5-2), player キリカ\nSource: https://x.com/kirikapokeca/status/2137135737632166096\n\n2. Deck: Kangaskhan Zoroark\nResult: 7-0 individual record (team 7-0), player ゆうりん\nSource: https://x.com/yurinpoke/status/2137121903869661619\n\n3. Deck: Slop Box\nResult: 7-0 individual record (team 5-2), player みやぴー\nMatchups:\nAll rounds: Slowking ✅, Mega Lucario Z ✅, Mega Lucario Z ✅, Mega Charizard ✅, Cynthia's Garchomp ✅, Ceruledge ✅, Festival Lead ✅\nSource: https://x.com/miyashi333/status/2137136834673336503\n\n4. Deck: Crushing Hammer Dragapult\nResult: 6-1 individual record, player Yui.\nSource: https://x.com/yu_tcg_poke/status/2137119496171331726\n\n5. Deck: Mega Rayquaza\nResult: 6-1 individual record, player TAKA\nMatchups:\nAll rounds: Garchomp ✅, Cinderace Box ✅, Slowking ❌, Festival Lead ✅, Blaziken Dragapult ✅, Greninja ✅, Festival Lead ✅\nSource: https://x.com/TAKA46107610/status/2137130804014952912\n\n6. Deck: Mega Venusaur\nResult: 6-1 individual record (team 6-1), player あーずー\nMatchups:\nAll rounds: Mega Lucario ✅, Blaziken Dragapult ❌, Alakazam ✅, Slowking ✅, Slowking ✅, Mega Excadrill ✅, Archaludon ✅\nSource: https://x.com/azu_poke1009/status/2137064153831632990\n\n7. Deck: Slop Box\nResult: 6-1 individual record (team 4-3), player ジュン\nMatchups:\nAll rounds: Mega Rayquaza ✅, Blaziken Dragapult ❌, Festival Lead ✅, Greninja ✅, Crushing Hammer Dragapult ✅, Archaludon ✅, Eeveelution Rayquaza ✅\nSource: https://x.com/y3mf69216/status/2137103999786750146\n\n8. Deck: Slop Box (Legendary Pyroduct)\nResult: 6-1 individual record (team 3-4), player うまごん\nMatchups:\nAll rounds: Slop Box ✅, Mega Lucario ✅, Meowth Box ✅, Alakazam Toucannon ✅, Mega Diancie ✅, Crushing Hammer Dragapult ❌, (opponent not named) ✅\nSource: https://x.com/Umagon_Pokeka/status/2137121784738795539\n\n9. Deck: Slowking\nResult: 6-1 individual record (team 5-2), player ヒビキ。\nMatchups:\nAll rounds: Gengar Zoroark ✅, Ceruledge ✅, Alakazam Absol ✅, Slop Box ✅, Crushing Hammer Dragapult ✅, Blaziken Dragapult ✅, Greninja Zoroark ❌\nSource: https://x.com/pokeca_hibi/status/2137123591959584928",
+   "for": [
+    "20261227-x2137135737632166096-1",
+    "20261227-x2137121903869661619-1",
+    "20261227-x2137136834673336503-1",
+    "20261227-x2137119496171331726-1",
+    "20261227-x2137130804014952912-1",
+    "20261227-x2137064153831632990-1",
+    "20261227-x2137103999786750146-1",
+    "20261227-x2137121784738795539-1",
+    "20261227-x2137123591959584928-1"
+   ],
+   "after": "20261227-x2137135737632166096-1"
+  }
+ ]
 }
