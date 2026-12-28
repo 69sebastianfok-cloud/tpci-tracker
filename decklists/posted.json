@@ -699,6 +699,30 @@
    "name": "Crushing Hammer Dragapult\n4th (pax not stated), Harun Cup Kanagawa, Dec 27, player こな",
    "msg": 66302,
    "matchups": false
+  },
+  "20261227-x2137080945140240559-1": {
+   "day": "2026-12-27",
+   "name": "Alakazam\n1st of 20 players, Izumo Enmusubi Cup, Dec 27, player アラくん",
+   "msg": 66303,
+   "matchups": false
+  },
+  "20261227-x2137138898560311543-1": {
+   "day": "2026-12-27",
+   "name": "Slop Box (Legendary Pyroduct)\n2nd of 20 players, Izumo Enmusubi Cup, Dec 27, player カジケン",
+   "msg": 66304,
+   "matchups": true
+  },
+  "20261227-x2137080945140240559-3": {
+   "day": "2026-12-27",
+   "name": "Slowking\nTop 4 of 20 players, Izumo Enmusubi Cup, Dec 27, player りひと",
+   "msg": 66305,
+   "matchups": false
+  },
+  "20261227-x2137080945140240559-4": {
+   "day": "2026-12-27",
+   "name": "Festival Lead\nTop 4 of 20 players, Izumo Enmusubi Cup, Dec 27, player もぐもぐ",
+   "msg": 66306,
+   "matchups": false
   }
  },
  "messages": [
@@ -1095,10 +1119,14 @@
    ],
    "what": "Japan tournament · Harun Cup Kanagawa · Dec 27",
    "at": "2026-12-29T06:03:25+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66303,
+    66304,
+    66305,
+    66306
+   ],
    "for": [
     "20261227-x2137080945140240559-1",
     "20261227-x2137138898560311543-1",
@@ -1106,8 +1134,9 @@
     "20261227-x2137080945140240559-4"
    ],
    "what": "Japan tournament · Izumo Enmusubi Cup · Dec 27 · 20 players",
-   "at": "2026-12-29T06:03:30+08:00"
+   "at": "2026-12-29T06:03:34+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
