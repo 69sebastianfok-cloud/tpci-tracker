@@ -46,9 +46,9 @@ def s(v):
     return v.strip() if isinstance(v, str) else ""
 
 
-def tg(method, data):
+def tg(method, data, files=None):
     for _ in range(4):
-        j = requests.post(f"https://api.telegram.org/bot{TOKEN}/{method}", data=data, timeout=90).json()
+        j = requests.post(f"https://api.telegram.org/bot{TOKEN}/{method}", data=data, files=files, timeout=120).json()
         if j.get("ok"):
             return j["result"]
         if j.get("error_code") == 429:
@@ -97,9 +97,9 @@ def build(decks):
                 blocks = [x if d["deck"].lower().startswith(d["archetype"].lower()) else x.replace(f"{i + 1}. Deck:", f"{i + 1}. [{d['archetype']}] Deck:", 1) for i, (x, d) in enumerate(zip(blocks, b))]
             full = head + "\n\n" + "\n\n".join(blocks) + "\n\n" + "\n".join(sources)
             if len(full) <= 1024:
-                msgs.append({"photos": [d["photo"] for d in b], "caption": full, "text": ""})
+                msgs.append({"photos": [(d["photo"], d["backup"]) for d in b], "caption": full, "text": ""})
             else:
-                msgs.append({"photos": [d["photo"] for d in b], "caption": head + "\nDetails below, in album order.",
+                msgs.append({"photos": [(d["photo"], d["backup"]) for d in b], "caption": head + "\nDetails below, in album order.",
                              "text": full[:4096]})
     return msgs
 
@@ -118,13 +118,14 @@ def main():
         code, img = s(e.get("code")), s(e.get("img"))
         photo = (f"https://www.pokemon-card.com/deck/deckView.php/deckID/{code}.png" if CODE_RE.match(code)
                  else img if img.startswith(IMG_OK) else "")
+        backup = img if img.startswith(IMG_OK) and img != photo else ""
         pax = e.get("pax")
         d = {"id": id_, "bucket": b, "event": s(e.get("event")), "format": s(e.get("format")) or "Expanded",
              "region": s(e.get("region")), "place": s(e.get("place")) or "1st",
              "pax": pax if isinstance(pax, int) and pax > 0 else None, "player": s(e.get("player")),
              "deck": s(e.get("deck")), "photo": photo, "matchups": s(e.get("matchups")),
              "source": s(e.get("source")), "matchups_source": s(e.get("matchups_source")),
-             "archetype": s(e.get("archetype")) or s(e.get("deck")), "date_note": s(e.get("date_note"))}
+             "archetype": s(e.get("archetype")) or s(e.get("deck")), "date_note": s(e.get("date_note")), "backup": backup}
         missing = [n for n, bad in (("future date", b > today), ("event", not d["event"]), ("deck", not d["deck"]),
                                     ("decklist", not d["photo"]), ("format", d["format"] not in ("Expanded", "GLC")),
                                     ("source", not d["source"].startswith("https://"))) if bad]
@@ -148,19 +149,36 @@ def main():
     base = {"chat_id": CHAT_ID, "message_thread_id": THREAD_ID}
     for k, m in enumerate(build(decks)):
         if DRY:
-            print("--- DRY album\n" + "\n".join(m["photos"]) + "\n" + m["caption"] + ("\n[then text]\n" + m["text"] if m["text"] else "") + "\n")
+            print("--- DRY album\n" + "\n".join(p for p, _ in m["photos"]) + "\n" + m["caption"] + ("\n[then text]\n" + m["text"] if m["text"] else "") + "\n")
             continue
         if k:
             time.sleep(8)
-        if len(m["photos"]) == 1:
-            first = tg("sendPhoto", dict(base, photo=m["photos"][0], caption=m["caption"]))["message_id"]
+        files = {}
+        for i, (url, backup) in enumerate(m["photos"]):
+            files[f"p{i}"] = (f"p{i}.png", fetch_image(url, backup))
+        if len(files) == 1:
+            first = tg("sendPhoto", dict(base, photo="attach://p0", caption=m["caption"]), files)["message_id"]
         else:
-            media = [dict({"type": "photo", "media": u}, **({"caption": m["caption"]} if i == 0 else {})) for i, u in enumerate(m["photos"])]
-            first = tg("sendMediaGroup", dict(base, media=json.dumps(media)))[0]["message_id"]
+            media = [dict({"type": "photo", "media": f"attach://p{i}"}, **({"caption": m["caption"]} if i == 0 else {})) for i in range(len(files))]
+            first = tg("sendMediaGroup", dict(base, media=json.dumps(media)), files)[0]["message_id"]
         if m["text"]:
             tg("sendMessage", dict(base, text=m["text"], disable_web_page_preview="true",
                                    reply_parameters=json.dumps({"message_id": first})))
-        print(f"sent album of {len(m['photos'])}")
+        print(f"sent album of {len(files)}")
+
+
+def fetch_image(url, backup=""):
+    """Downloads the decklist image here, so Telegram never has to fetch it itself."""
+    for u in [x for x in (url, backup) if x]:
+        for _ in range(3):
+            try:
+                r = requests.get(u, timeout=60, headers={"User-Agent": "Mozilla/5.0"})
+                if r.ok and r.content[:4] in (b"\x89PNG", b"\xff\xd8\xff\xe0", b"\xff\xd8\xff\xe1", b"\xff\xd8\xff\xdb") or (r.ok and r.headers.get("content-type", "").startswith("image/")):
+                    return r.content
+            except requests.RequestException:
+                pass
+            time.sleep(3)
+    raise RuntimeError(f"could not download decklist image {url}")
 
 
 if __name__ == "__main__":
