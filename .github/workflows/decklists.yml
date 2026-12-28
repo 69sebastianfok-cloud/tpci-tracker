@@ -3,8 +3,12 @@ name: decklists
 # Japanese decklists to the Decklist Sharing topic: City League winners, CS / cup / box battle top 4,
 # and matchup replies. See scripts/decklist_post.py.
 on:
-  push:
-    branches: [japan-decklists]     # dry run only
+  # Turned on at the switch from Zapier. GitHub starts timed runs 10 to 40 minutes late, so these start
+  # early and the job waits until exactly 6:00am Singapore (22:00 UTC). Extra runs find nothing left to post.
+  # schedule:
+  #   - cron: "40 20 * * *"
+  #   - cron: "10 21 * * *"
+  #   - cron: "40 21 * * *"
   workflow_dispatch:
     inputs:
       run_mode:
@@ -45,21 +49,8 @@ jobs:
         env:
           DECKLIST_BOT_TOKEN: ${{ (inputs.run_mode == 'post' || github.event_name == 'schedule') && (secrets.JAPAN_BOT_TOKEN || secrets.TPCI_BOT_TOKEN) || '' }}
           DRY_RUN: ${{ (inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
-          DAYS: ${{ inputs.days || '2026-12-26 2026-12-27 2026-12-28' }}
+          DAYS: ${{ inputs.days || '' }}
         run: |
           git config user.name "tpci-tracker"
           git config user.email "tpci-tracker@users.noreply.github.com"
           python scripts/decklist_post.py
-      - name: Sample of the CS and cup format
-        run: |
-          mkdir -p /tmp/s && cat > /tmp/s/events_queue.json <<'J'
-          {"20261220-xD888x-FWTwzv-x8YxxG": {"event": "Kagai Jugyo Cup", "place": "1st", "team": false, "pax": null, "player": "レモンティー", "deck": "Slowking", "code": "xD888x-FWTwzv-x8YxxG", "img": "", "matchups": "", "source": "https://x.com/kirikapokeca/status/2134624344290832805"},
-           "20261220-MMMXRy-pAglXe-RyyMyM": {"event": "Kagai Jugyo Cup", "place": "2nd", "team": false, "pax": null, "player": "黒イッヌ", "deck": "Alakazam", "code": "MMMXRy-pAglXe-RyyMyM", "img": "", "matchups": "", "source": "https://x.com/kirikapokeca/status/2134624355808383121"}}
-          J
-          DECKLIST_DIR=/tmp/s DAYS=2026-12-01 DRY_RUN=1 python scripts/decklist_post.py
-          python - <<'P'
-          import sys; sys.path.insert(0, "scripts")
-          import decklist_post as p
-          for c in ("FVkdkF-ky1tUS-k5bVdk","JcxY8x-c4Tb2L-88cG8x","kVbkFk-z32peJ-dkvvFv","gn99n6-SWc3XJ-LnHgnn","xD888x-FWTwzv-x8YxxG","MMMXRy-pAglXe-RyyMyM"):
-              b = p.picture([f"https://www.pokemon-card.com/deck/deckView.php/deckID/{c}.png"]); print("PICTURE", c, len(b) if b else None)
-          P
