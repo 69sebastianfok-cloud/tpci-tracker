@@ -1009,6 +1009,15 @@
    "at": "2026-12-29T06:02:48+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261227-x2137079815719247928-1",
+    "20261227-MpyXpM-UWVHMW-ySMyUR"
+   ],
+   "what": "Japan tournament · 7th Chimpan Cup · Dec 27 · 38 players",
+   "at": "2026-12-29T06:02:53+08:00"
+  }
+ ],
  "owed_text": []
 }
