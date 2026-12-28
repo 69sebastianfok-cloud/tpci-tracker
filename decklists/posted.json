@@ -591,6 +591,30 @@
    "name": "Crushing Hammer Dragapult\nTop 4 of 18 players, FUMO TCG CUP #5 Grand Final, Dec 26, player くらぽん",
    "msg": 66284,
    "matchups": false
+  },
+  "20261226-VkkbVk-HOMDJO-1vF1Vk": {
+   "day": "2026-12-26",
+   "name": "Mega Lucario Z\n1st of 21 players, 3rd Seneto King Tournament, Dec 26, player まっくす",
+   "msg": 66285,
+   "matchups": true
+  },
+  "20261226-ypyEMM-1NHy1D-UR2MyS": {
+   "day": "2026-12-26",
+   "name": "Excadrill\n2nd of 21 players, 3rd Seneto King Tournament, Dec 26, player もとき",
+   "msg": 66286,
+   "matchups": true
+  },
+  "20261226-x2136756996976308548-3": {
+   "day": "2026-12-26",
+   "name": "Mega Excadrill\n3rd of 21 players, 3rd Seneto King Tournament, Dec 26, player はじ",
+   "msg": 66287,
+   "matchups": false
+  },
+  "20261226-x2136756996976308548-4": {
+   "day": "2026-12-26",
+   "name": "Mega Lucario Z\n4th of 21 players, 3rd Seneto King Tournament, Dec 26, player 卵かけご飯",
+   "msg": 66288,
+   "matchups": false
   }
  },
  "messages": [
@@ -879,10 +903,14 @@
    ],
    "what": "Japan tournament · FUMO TCG CUP #5 Grand Final · Dec 26 · 18 players",
    "at": "2026-12-29T06:02:00+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66285,
+    66286,
+    66287,
+    66288
+   ],
    "for": [
     "20261226-VkkbVk-HOMDJO-1vF1Vk",
     "20261226-ypyEMM-1NHy1D-UR2MyS",
@@ -890,8 +918,9 @@
     "20261226-x2136756996976308548-4"
    ],
    "what": "Japan tournament · 3rd Seneto King Tournament · Dec 26 · 21 players",
-   "at": "2026-12-29T06:02:05+08:00"
+   "at": "2026-12-29T06:02:10+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
