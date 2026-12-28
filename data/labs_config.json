@@ -1,6 +1,6 @@
 {
   "_doc": "meta_majors.py: majors whose last day is within 'days' are pooled with online data. 'include' forces an event id (trial use only), 'exclude' drops one.",
   "days": 21,
-  "include": ["0083"],
+  "include": [],
   "exclude": []
 }

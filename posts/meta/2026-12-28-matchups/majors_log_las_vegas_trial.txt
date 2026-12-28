@@ -1,0 +1,2251 @@
+﻿2026-12-28T00:28:43.1569497Z ##[group]Run python scripts/meta_majors.py
+[36;1mpython scripts/meta_majors.py[0m
+shell: /usr/bin/bash -e {0}
+env:
+  pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+##[endgroup]
+83 events on Labs home; majors in the last 21 days or included: ['0083']
+EVENT	0083	Regional Championship Las Vegas December 4–6, 2026	2026-12-06	2876
+CHECK	0083	Alakazam Dudunsparce	397	377	173
+MAJ	0083	Alakazam Dudunsparce	Dragapult	183	53	95	35	35.3
+MAJ	0083	Alakazam Dudunsparce	Basic Box	80	40	32	8	53.3
+MAJ	0083	Alakazam Dudunsparce	Ogerpon Meganium Hydrapple	75	44	22	9	62.7
+MAJ	0083	Alakazam Dudunsparce	N's Zoroark	68	27	26	15	47.1
+MAJ	0083	Alakazam Dudunsparce	Slowking	60	43	8	9	76.7
+MAJ	0083	Alakazam Dudunsparce	Mega Excadrill	49	23	17	9	53.1
+MAJ	0083	Alakazam Dudunsparce	Dragapult Blaziken	43	17	13	13	49.6
+MAJ	0083	Alakazam Dudunsparce	Dhelmise	32	11	12	9	43.8
+MAJ	0083	Alakazam Dudunsparce	Mega Rayquaza	29	11	10	8	47.1
+MAJ	0083	Alakazam Dudunsparce	Crustle	28	1	24	3	7.1
+MAJ	0083	Alakazam Dudunsparce	Dragapult Dudunsparce	22	8	10	4	42.4
+MAJ	0083	Alakazam Dudunsparce	Festival Lead	17	8	5	4	54.9
+MAJ	0083	Alakazam Dudunsparce	Talonflame Dusknoir	16	6	10	0	37.5
+MAJ	0083	Alakazam Dudunsparce	Dragapult Dusknoir	14	7	4	3	57.1
+MAJ	0083	Alakazam Dudunsparce	Lucario Hariyama	14	7	4	3	57.1
+MAJ	0083	Alakazam Dudunsparce	Mega Venusaur	13	10	2	1	79.5
+MAJ	0083	Alakazam Dudunsparce	Rocket's Honchkrow	12	4	5	3	41.7
+MAJ	0083	Alakazam Dudunsparce	Lopunny Dudunsparce	11	2	7	2	24.2
+MAJ	0083	Alakazam Dudunsparce	Mega Lucario	11	7	3	1	66.7
+MAJ	0083	Alakazam Dudunsparce	Cynthia's Garchomp	10	2	6	2	26.7
+MAJ	0083	Alakazam Dudunsparce	Sharpedo Toxtricity	10	3	3	4	43.3
+MAJ	0083	Alakazam Dudunsparce	Rocket's Mewtwo	9	2	4	3	33.3
+MAJ	0083	Alakazam Dudunsparce	Ethan's Typhlosion	8	6	0	2	83.3
+MAJ	0083	Alakazam Dudunsparce	Grimmsnarl Froslass	7	2	4	1	33.3
+MAJ	0083	Alakazam Dudunsparce	Mega Greninja	7	3	4	0	42.9
+MAJ	0083	Alakazam Dudunsparce	Ceruledge	6	2	3	1	38.9
+MAJ	0083	Alakazam Dudunsparce	Hop's Trevenant	5	0	4	1	6.7
+MAJ	0083	Alakazam Dudunsparce	Other	5	3	1	1	66.7
+MAJ	0083	Alakazam Dudunsparce	Alakazam Dusknoir	5	2	2	1	46.7
+MAJ	0083	Alakazam Dudunsparce	Beedrill	5	2	1	2	53.3
+MAJ	0083	Alakazam Dudunsparce	Mew Box	4	1	1	2	41.7
+MAJ	0083	Alakazam Dudunsparce	Manectric Eelektrik	3	3	0	0	100.0
+MAJ	0083	Alakazam Dudunsparce	Raging Bolt Ogerpon	3	2	1	0	66.7
+MAJ	0083	Alakazam Dudunsparce	Greninja	3	1	2	0	33.3
+MAJ	0083	Alakazam Dudunsparce	Ogerpon Meganium Arboliva	3	2	0	1	77.8
+MAJ	0083	Alakazam Dudunsparce	Toucannon	3	0	3	0	0.0
+MAJ	0083	Alakazam Dudunsparce	Lopunny Dusknoir	3	1	2	0	33.3
+MAJ	0083	Alakazam Dudunsparce	Mega Starmie	2	1	1	0	50.0
+MAJ	0083	Alakazam Dudunsparce	Okidogi Barbaracle	2	2	0	0	100.0
+MAJ	0083	Alakazam Dudunsparce	Starmie Froslass	2	0	1	1	16.7
+MAJ	0083	Alakazam Dudunsparce	Doublade	2	0	2	0	0.0
+MAJ	0083	Alakazam Dudunsparce	Cinccino	2	1	1	0	50.0
+MAJ	0083	Alakazam Dudunsparce	Iono's Bellibolt	1	0	1	0	0.0
+MAJ	0083	Alakazam Dudunsparce	Gengar	1	1	0	0	100.0
+MAJ	0083	Alakazam Dudunsparce	Eelektrik	1	1	0	0	100.0
+MAJ	0083	Alakazam Dudunsparce	Mega Dragonite	1	1	0	0	100.0
+MAJ	0083	Alakazam Dudunsparce	Palafin	1	0	0	1	33.3
+MAJ	0083	Alakazam Dudunsparce	Mega Charizard Y	1	1	0	0	100.0
+MAJ	0083	Alakazam Dudunsparce	Clefairy Ogerpon	1	0	1	0	0.0
+MAJ	0083	Alakazam Dudunsparce	Yanmega	1	1	0	0	100.0
+MAJ	0083	Alakazam Dudunsparce	Seaking Festival Lead	1	1	0	0	100.0
+MAJ	0083	Alakazam Dudunsparce	Toxtricity Box	1	0	0	1	33.3
+MAJ	0083	Alakazam Dudunsparce	Azumarill	1	1	0	0	100.0
+CHECK	0083	Alakazam Dusknoir	53	52	15
+MAJ	0083	Alakazam Dusknoir	Dragapult	27	8	13	6	37.0
+MAJ	0083	Alakazam Dusknoir	Basic Box	10	5	4	1	53.3
+MAJ	0083	Alakazam Dusknoir	Mega Excadrill	9	7	1	1	81.5
+MAJ	0083	Alakazam Dusknoir	Ogerpon Meganium Hydrapple	9	6	1	2	74.1
+MAJ	0083	Alakazam Dusknoir	Slowking	7	6	1	0	85.7
+MAJ	0083	Alakazam Dusknoir	Dhelmise	6	0	5	1	5.6
+MAJ	0083	Alakazam Dusknoir	Crustle	5	2	3	0	40.0
+MAJ	0083	Alakazam Dusknoir	Dragapult Dudunsparce	5	1	4	0	20.0
+MAJ	0083	Alakazam Dusknoir	Alakazam Dudunsparce	5	2	2	1	46.7
+MAJ	0083	Alakazam Dusknoir	N's Zoroark	4	1	2	1	33.3
+MAJ	0083	Alakazam Dusknoir	Rocket's Honchkrow	4	0	4	0	0.0
+MAJ	0083	Alakazam Dusknoir	Dragapult Blaziken	4	4	0	0	100.0
+MAJ	0083	Alakazam Dusknoir	Lopunny Dudunsparce	3	1	2	0	33.3
+MAJ	0083	Alakazam Dusknoir	Ethan's Typhlosion	2	2	0	0	100.0
+MAJ	0083	Alakazam Dusknoir	Mega Lucario	2	1	1	0	50.0
+MAJ	0083	Alakazam Dusknoir	Festival Lead	2	2	0	0	100.0
+MAJ	0083	Alakazam Dusknoir	Cynthia's Garchomp	2	0	1	1	16.7
+MAJ	0083	Alakazam Dusknoir	Toxtricity Box	1	0	1	0	0.0
+MAJ	0083	Alakazam Dusknoir	Lopunny Dusknoir	1	0	1	0	0.0
+MAJ	0083	Alakazam Dusknoir	Dragapult Dusknoir	1	0	1	0	0.0
+MAJ	0083	Alakazam Dusknoir	Seaking Festival Lead	1	0	1	0	0.0
+MAJ	0083	Alakazam Dusknoir	Other	1	1	0	0	100.0
+MAJ	0083	Alakazam Dusknoir	Mew Box	1	0	1	0	0.0
+MAJ	0083	Alakazam Dusknoir	Joltik Box	1	1	0	0	100.0
+MAJ	0083	Alakazam Dusknoir	Mega Venusaur	1	0	1	0	0.0
+MAJ	0083	Alakazam Dusknoir	Misty's Gyarados	1	1	0	0	100.0
+MAJ	0083	Alakazam Dusknoir	Okidogi Barbaracle	1	0	0	1	33.3
+MAJ	0083	Alakazam Dusknoir	Miraidon	1	1	0	0	100.0
+MAJ	0083	Alakazam Dusknoir	Grimmsnarl Froslass	1	1	0	0	100.0
+MAJ	0083	Alakazam Dusknoir	Mega Darkrai	1	0	1	0	0.0
+MAJ	0083	Alakazam Dusknoir	Mega Rayquaza	1	0	1	0	0.0
+CHECK	0083	Archaludon	1	3	0
+MAJ	0083	Archaludon	Lucario Hariyama	1	0	1	0	0.0
+MAJ	0083	Archaludon	Dragapult Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Archaludon	Talonflame Dusknoir	1	0	1	0	0.0
+MAJ	0083	Archaludon	Basic Box	1	0	1	0	0.0
+CHECK	0083	Azumarill	3	5	0
+MAJ	0083	Azumarill	N's Zoroark	2	0	2	0	0.0
+MAJ	0083	Azumarill	Mega Greninja	1	1	0	0	100.0
+MAJ	0083	Azumarill	Ceruledge	1	0	1	0	0.0
+MAJ	0083	Azumarill	Ogerpon Meganium Hydrapple	1	1	0	0	100.0
+MAJ	0083	Azumarill	Mega Excadrill	1	1	0	0	100.0
+MAJ	0083	Azumarill	Alakazam Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Azumarill	Dragapult	1	0	1	0	0.0
+CHECK	0083	Basic Box	968	879	223
+MAJ	0083	Basic Box	Dragapult	387	202	126	59	57.3
+MAJ	0083	Basic Box	Slowking	142	75	54	13	55.9
+MAJ	0083	Basic Box	Ogerpon Meganium Hydrapple	126	42	71	13	36.8
+MAJ	0083	Basic Box	N's Zoroark	121	43	74	4	36.6
+MAJ	0083	Basic Box	Mega Excadrill	119	47	63	9	42.0
+MAJ	0083	Basic Box	Alakazam Dudunsparce	80	32	40	8	43.3
+MAJ	0083	Basic Box	Mega Rayquaza	73	37	33	3	52.1
+MAJ	0083	Basic Box	Crustle	69	30	32	7	46.9
+MAJ	0083	Basic Box	Dhelmise	64	32	21	11	55.7
+MAJ	0083	Basic Box	Dragapult Dudunsparce	63	33	23	7	56.1
+MAJ	0083	Basic Box	Lucario Hariyama	63	39	20	4	64.0
+MAJ	0083	Basic Box	Dragapult Blaziken	62	29	21	12	53.2
+MAJ	0083	Basic Box	Rocket's Honchkrow	49	22	22	5	48.3
+MAJ	0083	Basic Box	Festival Lead	35	22	12	1	63.8
+MAJ	0083	Basic Box	Talonflame Dusknoir	34	16	15	3	50.0
+MAJ	0083	Basic Box	Sharpedo Toxtricity	31	11	19	1	36.6
+MAJ	0083	Basic Box	Dragapult Dusknoir	31	16	10	5	57.0
+MAJ	0083	Basic Box	Ethan's Typhlosion	23	7	13	3	34.8
+MAJ	0083	Basic Box	Lopunny Dudunsparce	20	7	12	1	36.7
+MAJ	0083	Basic Box	Other	18	9	6	3	55.6
+MAJ	0083	Basic Box	Cynthia's Garchomp	17	8	7	2	51.0
+MAJ	0083	Basic Box	Greninja	14	4	10	0	28.6
+MAJ	0083	Basic Box	Mega Lucario	13	10	2	1	79.5
+MAJ	0083	Basic Box	Seaking Festival Lead	12	4	5	3	41.7
+MAJ	0083	Basic Box	Mega Venusaur	11	7	3	1	66.7
+MAJ	0083	Basic Box	Alakazam Dusknoir	10	4	5	1	43.3
+MAJ	0083	Basic Box	Mega Greninja	9	4	4	1	48.1
+MAJ	0083	Basic Box	Grimmsnarl Froslass	9	7	1	1	81.5
+MAJ	0083	Basic Box	Rocket's Mewtwo	9	4	2	3	55.6
+MAJ	0083	Basic Box	Mew Box	8	7	0	1	91.7
+MAJ	0083	Basic Box	Raging Bolt Ogerpon	8	6	2	0	75.0
+MAJ	0083	Basic Box	Starmie Froslass	8	3	2	3	50.0
+MAJ	0083	Basic Box	Toucannon	7	1	6	0	14.3
+MAJ	0083	Basic Box	Beedrill	6	1	4	1	22.2
+MAJ	0083	Basic Box	Ogerpon Meganium Arboliva	6	1	2	3	33.3
+MAJ	0083	Basic Box	Okidogi Barbaracle	6	3	3	0	50.0
+MAJ	0083	Basic Box	Lopunny Dusknoir	6	3	2	1	55.6
+MAJ	0083	Basic Box	Hop's Trevenant	6	3	3	0	50.0
+MAJ	0083	Basic Box	Clefairy Ogerpon	6	3	2	1	55.6
+MAJ	0083	Basic Box	Ceruledge	5	4	0	1	86.7
+MAJ	0083	Basic Box	Toxtricity Box	4	0	4	0	0.0
+MAJ	0083	Basic Box	Mega Starmie	4	2	2	0	50.0
+MAJ	0083	Basic Box	Mega Charizard X	4	1	1	2	41.7
+MAJ	0083	Basic Box	Mega Charizard Y	4	2	2	0	50.0
+MAJ	0083	Basic Box	Igglybuff	3	2	1	0	66.7
+MAJ	0083	Basic Box	Cinccino	3	2	0	1	77.8
+MAJ	0083	Basic Box	Raging Bolt Bellibolt	3	2	1	0	66.7
+MAJ	0083	Basic Box	Mega Absol Box	2	1	0	1	66.7
+MAJ	0083	Basic Box	Sinistcha Ogerpon	2	1	0	1	66.7
+MAJ	0083	Basic Box	Manectric Eelektrik	2	0	1	1	16.7
+MAJ	0083	Basic Box	Starmie Dusknoir	2	2	0	0	100.0
+MAJ	0083	Basic Box	Mega Golisopod	2	1	0	1	66.7
+MAJ	0083	Basic Box	Ursaluna Lunatone	2	2	0	0	100.0
+MAJ	0083	Basic Box	Eelektrik	2	0	1	1	16.7
+MAJ	0083	Basic Box	Greninja Blaziken	1	1	0	0	100.0
+MAJ	0083	Basic Box	Mega Chandelure	1	1	0	0	100.0
+MAJ	0083	Basic Box	Ogerpon Meganium	1	0	0	1	33.3
+MAJ	0083	Basic Box	Absol Audino	1	1	0	0	100.0
+MAJ	0083	Basic Box	Flareon Noctowl	1	0	1	0	0.0
+MAJ	0083	Basic Box	Kangaskhan Bouffalant	1	1	0	0	100.0
+MAJ	0083	Basic Box	Mega Zygarde	1	1	0	0	100.0
+MAJ	0083	Basic Box	Gengar	1	1	0	0	100.0
+MAJ	0083	Basic Box	Dragapult Froslass	1	0	1	0	0.0
+MAJ	0083	Basic Box	Yanmega	1	0	1	0	0.0
+MAJ	0083	Basic Box	Archaludon	1	1	0	0	100.0
+MAJ	0083	Basic Box	Joltik Box	1	0	1	0	0.0
+MAJ	0083	Basic Box	Miraidon	1	1	0	0	100.0
+MAJ	0083	Basic Box	Palafin	1	0	1	0	0.0
+MAJ	0083	Basic Box	Doublade	1	0	1	0	0.0
+CHECK	0083	Beedrill	44	58	22
+MAJ	0083	Beedrill	Dragapult	23	5	15	3	26.1
+MAJ	0083	Beedrill	Ogerpon Meganium Hydrapple	12	6	3	3	58.3
+MAJ	0083	Beedrill	N's Zoroark	8	5	1	2	70.8
+MAJ	0083	Beedrill	Slowking	6	1	3	2	27.8
+MAJ	0083	Beedrill	Basic Box	6	4	1	1	72.2
+MAJ	0083	Beedrill	Dragapult Blaziken	5	2	1	2	53.3
+MAJ	0083	Beedrill	Other	5	3	0	2	73.3
+MAJ	0083	Beedrill	Mega Excadrill	5	2	3	0	40.0
+MAJ	0083	Beedrill	Alakazam Dudunsparce	5	1	2	2	33.3
+MAJ	0083	Beedrill	Dragapult Dudunsparce	4	2	1	1	58.3
+MAJ	0083	Beedrill	Lucario Hariyama	4	2	1	1	58.3
+MAJ	0083	Beedrill	Mega Rayquaza	4	1	3	0	25.0
+MAJ	0083	Beedrill	Crustle	4	0	4	0	0.0
+MAJ	0083	Beedrill	Festival Lead	3	0	2	1	11.1
+MAJ	0083	Beedrill	Sharpedo Toxtricity	3	1	2	0	33.3
+MAJ	0083	Beedrill	Mega Lucario	3	1	2	0	33.3
+MAJ	0083	Beedrill	Starmie Froslass	3	1	1	1	44.4
+MAJ	0083	Beedrill	Ethan's Typhlosion	3	0	3	0	0.0
+MAJ	0083	Beedrill	Greninja	2	1	1	0	50.0
+MAJ	0083	Beedrill	Seaking Festival Lead	2	2	0	0	100.0
+MAJ	0083	Beedrill	Dragapult Dusknoir	2	2	0	0	100.0
+MAJ	0083	Beedrill	Manectric Eelektrik	1	0	1	0	0.0
+MAJ	0083	Beedrill	Mega Starmie	1	0	1	0	0.0
+MAJ	0083	Beedrill	Ursaluna Lunatone	1	0	1	0	0.0
+MAJ	0083	Beedrill	Ogerpon Meganium Arboliva	1	0	0	1	33.3
+MAJ	0083	Beedrill	Gengar	1	0	1	0	0.0
+MAJ	0083	Beedrill	Cinccino	1	0	1	0	0.0
+MAJ	0083	Beedrill	Dhelmise	1	0	1	0	0.0
+MAJ	0083	Beedrill	Cynthia's Garchomp	1	1	0	0	100.0
+MAJ	0083	Beedrill	Talonflame Dusknoir	1	1	0	0	100.0
+MAJ	0083	Beedrill	Rocket's Honchkrow	1	0	1	0	0.0
+CHECK	0083	Bronzong	3	4	0
+MAJ	0083	Bronzong	N's Zoroark	2	1	1	0	50.0
+MAJ	0083	Bronzong	Dragapult	2	1	1	0	50.0
+MAJ	0083	Bronzong	Seaking Festival Lead	1	1	0	0	100.0
+MAJ	0083	Bronzong	Slowking	1	0	1	0	0.0
+MAJ	0083	Bronzong	Talonflame Dusknoir	1	0	1	0	0.0
+CHECK	0083	Ceruledge	18	32	6
+MAJ	0083	Ceruledge	Dragapult	8	2	6	0	25.0
+MAJ	0083	Ceruledge	Slowking	7	0	7	0	0.0
+MAJ	0083	Ceruledge	Alakazam Dudunsparce	6	3	2	1	55.6
+MAJ	0083	Ceruledge	Basic Box	5	0	4	1	6.7
+MAJ	0083	Ceruledge	N's Zoroark	4	1	2	1	33.3
+MAJ	0083	Ceruledge	Ogerpon Meganium Hydrapple	4	3	1	0	75.0
+MAJ	0083	Ceruledge	Dragapult Dusknoir	2	0	1	1	16.7
+MAJ	0083	Ceruledge	Dragapult Dudunsparce	2	0	2	0	0.0
+MAJ	0083	Ceruledge	Mega Excadrill	2	0	1	1	16.7
+MAJ	0083	Ceruledge	Dhelmise	2	1	1	0	50.0
+MAJ	0083	Ceruledge	Talonflame Dusknoir	2	0	2	0	0.0
+MAJ	0083	Ceruledge	Rocket's Honchkrow	2	1	1	0	50.0
+MAJ	0083	Ceruledge	Grimmsnarl Froslass	1	1	0	0	100.0
+MAJ	0083	Ceruledge	Crustle	1	0	1	0	0.0
+MAJ	0083	Ceruledge	Mega Venusaur	1	1	0	0	100.0
+MAJ	0083	Ceruledge	Cynthia's Garchomp	1	1	0	0	100.0
+MAJ	0083	Ceruledge	Ogerpon Meganium Arboliva	1	1	0	0	100.0
+MAJ	0083	Ceruledge	Festival Lead	1	0	0	1	33.3
+MAJ	0083	Ceruledge	Azumarill	1	1	0	0	100.0
+MAJ	0083	Ceruledge	Steven's Metagross	1	1	0	0	100.0
+MAJ	0083	Ceruledge	Dragapult Blaziken	1	0	1	0	0.0
+CHECK	0083	Cinccino	15	19	9
+MAJ	0083	Cinccino	Dragapult	7	2	5	0	28.6
+MAJ	0083	Cinccino	Dragapult Dusknoir	3	1	1	1	44.4
+MAJ	0083	Cinccino	Basic Box	3	0	2	1	11.1
+MAJ	0083	Cinccino	Mega Rayquaza	3	1	0	2	55.6
+MAJ	0083	Cinccino	Dragapult Dudunsparce	3	1	2	0	33.3
+MAJ	0083	Cinccino	Dhelmise	2	2	0	0	100.0
+MAJ	0083	Cinccino	Slowking	2	1	1	0	50.0
+MAJ	0083	Cinccino	Ogerpon Meganium Hydrapple	2	1	1	0	50.0
+MAJ	0083	Cinccino	Mega Excadrill	2	0	1	1	16.7
+MAJ	0083	Cinccino	Alakazam Dudunsparce	2	1	1	0	50.0
+MAJ	0083	Cinccino	Dragapult Froslass	1	0	1	0	0.0
+MAJ	0083	Cinccino	Mega Greninja	1	0	0	1	33.3
+MAJ	0083	Cinccino	Lucario Hariyama	1	0	0	1	33.3
+MAJ	0083	Cinccino	Crustle	1	1	0	0	100.0
+MAJ	0083	Cinccino	Sinistcha Ogerpon	1	0	1	0	0.0
+MAJ	0083	Cinccino	Festival Lead	1	0	0	1	33.3
+MAJ	0083	Cinccino	Grimmsnarl Froslass	1	1	0	0	100.0
+MAJ	0083	Cinccino	Mega Starmie	1	0	1	0	0.0
+MAJ	0083	Cinccino	Manectric Eelektrik	1	0	0	1	33.3
+MAJ	0083	Cinccino	Beedrill	1	1	0	0	100.0
+MAJ	0083	Cinccino	Mega Charizard Y	1	0	1	0	0.0
+MAJ	0083	Cinccino	Rocket's Mewtwo	1	1	0	0	100.0
+MAJ	0083	Cinccino	N's Zoroark	1	0	1	0	0.0
+MAJ	0083	Cinccino	Dragapult Blaziken	1	1	0	0	100.0
+CHECK	0083	Clefairy Ogerpon	16	8	4
+MAJ	0083	Clefairy Ogerpon	Dragapult	6	3	1	2	61.1
+MAJ	0083	Clefairy Ogerpon	Basic Box	6	2	3	1	38.9
+MAJ	0083	Clefairy Ogerpon	N's Zoroark	4	2	2	0	50.0
+MAJ	0083	Clefairy Ogerpon	Cynthia's Garchomp	2	2	0	0	100.0
+MAJ	0083	Clefairy Ogerpon	Ogerpon Meganium Hydrapple	2	1	1	0	50.0
+MAJ	0083	Clefairy Ogerpon	Seaking Festival Lead	1	1	0	0	100.0
+MAJ	0083	Clefairy Ogerpon	Alakazam Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Clefairy Ogerpon	Slowking	1	0	1	0	0.0
+MAJ	0083	Clefairy Ogerpon	Mew Box	1	1	0	0	100.0
+MAJ	0083	Clefairy Ogerpon	Dragapult Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Clefairy Ogerpon	Crustle	1	1	0	0	100.0
+MAJ	0083	Clefairy Ogerpon	Lucario Hariyama	1	1	0	0	100.0
+CHECK	0083	Crustle	354	284	120
+MAJ	0083	Crustle	Dragapult	176	89	46	41	58.3
+MAJ	0083	Crustle	Basic Box	69	32	30	7	49.8
+MAJ	0083	Crustle	N's Zoroark	57	40	11	6	73.7
+MAJ	0083	Crustle	Slowking	55	21	28	6	41.8
+MAJ	0083	Crustle	Ogerpon Meganium Hydrapple	46	20	10	16	55.1
+MAJ	0083	Crustle	Mega Excadrill	39	5	29	5	17.1
+MAJ	0083	Crustle	Alakazam Dudunsparce	28	24	1	3	89.3
+MAJ	0083	Crustle	Dhelmise	26	14	10	2	56.4
+MAJ	0083	Crustle	Lucario Hariyama	21	4	15	2	22.2
+MAJ	0083	Crustle	Dragapult Blaziken	20	11	4	5	63.3
+MAJ	0083	Crustle	Mega Rayquaza	19	6	12	1	33.3
+MAJ	0083	Crustle	Dragapult Dudunsparce	19	5	11	3	31.6
+MAJ	0083	Crustle	Talonflame Dusknoir	15	2	10	3	20.0
+MAJ	0083	Crustle	Dragapult Dusknoir	14	7	4	3	57.1
+MAJ	0083	Crustle	Ethan's Typhlosion	12	4	5	3	41.7
+MAJ	0083	Crustle	Festival Lead	11	5	4	2	51.5
+MAJ	0083	Crustle	Sharpedo Toxtricity	10	8	1	1	83.3
+MAJ	0083	Crustle	Rocket's Honchkrow	7	3	3	1	47.6
+MAJ	0083	Crustle	Cynthia's Garchomp	7	5	1	1	76.2
+MAJ	0083	Crustle	Mega Venusaur	7	0	4	3	14.3
+MAJ	0083	Crustle	Greninja	6	1	5	0	16.7
+MAJ	0083	Crustle	Lopunny Dudunsparce	6	0	3	3	16.7
+MAJ	0083	Crustle	Raging Bolt Ogerpon	5	2	2	1	46.7
+MAJ	0083	Crustle	Alakazam Dusknoir	5	3	2	0	60.0
+MAJ	0083	Crustle	Other	5	3	2	0	60.0
+MAJ	0083	Crustle	Lopunny Dusknoir	5	0	5	0	0.0
+MAJ	0083	Crustle	Rocket's Mewtwo	4	3	0	1	83.3
+MAJ	0083	Crustle	Seaking Festival Lead	4	4	0	0	100.0
+MAJ	0083	Crustle	Beedrill	4	4	0	0	100.0
+MAJ	0083	Crustle	Toucannon	3	2	0	1	77.8
+MAJ	0083	Crustle	Okidogi Barbaracle	3	0	3	0	0.0
+MAJ	0083	Crustle	Mega Greninja	3	2	1	0	66.7
+MAJ	0083	Crustle	Mega Lucario	3	1	2	0	33.3
+MAJ	0083	Crustle	Misty's Gyarados	2	2	0	0	100.0
+MAJ	0083	Crustle	Grimmsnarl Froslass	2	1	1	0	50.0
+MAJ	0083	Crustle	Mega Starmie	2	2	0	0	100.0
+MAJ	0083	Crustle	Eelektrik	1	1	0	0	100.0
+MAJ	0083	Crustle	Ceruledge	1	1	0	0	100.0
+MAJ	0083	Crustle	Ogerpon Meganium Arboliva	1	1	0	0	100.0
+MAJ	0083	Crustle	Iono's Bellibolt	1	1	0	0	100.0
+MAJ	0083	Crustle	Starmie Froslass	1	0	1	0	0.0
+MAJ	0083	Crustle	Dragapult Froslass	1	0	1	0	0.0
+MAJ	0083	Crustle	Cinccino	1	0	1	0	0.0
+MAJ	0083	Crustle	Palafin	1	0	1	0	0.0
+MAJ	0083	Crustle	Froslass Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Crustle	Manectric Eelektrik	1	1	0	0	100.0
+MAJ	0083	Crustle	Kangaskhan Bouffalant	1	1	0	0	100.0
+MAJ	0083	Crustle	Mew Box	1	1	0	0	100.0
+MAJ	0083	Crustle	Clefairy Ogerpon	1	0	1	0	0.0
+MAJ	0083	Crustle	Toxtricity Box	1	0	1	0	0.0
+CHECK	0083	Cynthia's Garchomp	98	83	28
+MAJ	0083	Cynthia's Garchomp	Dragapult	42	20	14	8	54.0
+MAJ	0083	Cynthia's Garchomp	Slowking	22	13	7	2	62.1
+MAJ	0083	Cynthia's Garchomp	Basic Box	17	7	8	2	45.1
+MAJ	0083	Cynthia's Garchomp	Mega Excadrill	13	9	4	0	69.2
+MAJ	0083	Cynthia's Garchomp	N's Zoroark	11	6	5	0	54.5
+MAJ	0083	Cynthia's Garchomp	Alakazam Dudunsparce	10	6	2	2	66.7
+MAJ	0083	Cynthia's Garchomp	Mega Rayquaza	8	2	6	0	25.0
+MAJ	0083	Cynthia's Garchomp	Ogerpon Meganium Hydrapple	8	0	7	1	4.2
+MAJ	0083	Cynthia's Garchomp	Crustle	7	1	5	1	19.0
+MAJ	0083	Cynthia's Garchomp	Dhelmise	6	2	2	2	44.4
+MAJ	0083	Cynthia's Garchomp	Lopunny Dudunsparce	5	5	0	0	100.0
+MAJ	0083	Cynthia's Garchomp	Ethan's Typhlosion	4	1	1	2	41.7
+MAJ	0083	Cynthia's Garchomp	Talonflame Dusknoir	4	2	2	0	50.0
+MAJ	0083	Cynthia's Garchomp	Mega Greninja	4	1	1	2	41.7
+MAJ	0083	Cynthia's Garchomp	Dragapult Blaziken	4	4	0	0	100.0
+MAJ	0083	Cynthia's Garchomp	Mega Lucario	3	0	3	0	0.0
+MAJ	0083	Cynthia's Garchomp	Dragapult Dusknoir	3	3	0	0	100.0
+MAJ	0083	Cynthia's Garchomp	Dragapult Dudunsparce	3	2	1	0	66.7
+MAJ	0083	Cynthia's Garchomp	Rocket's Mewtwo	2	0	1	1	16.7
+MAJ	0083	Cynthia's Garchomp	Seaking Festival Lead	2	0	1	1	16.7
+MAJ	0083	Cynthia's Garchomp	Rocket's Honchkrow	2	1	1	0	50.0
+MAJ	0083	Cynthia's Garchomp	Raging Bolt Ogerpon	2	1	1	0	50.0
+MAJ	0083	Cynthia's Garchomp	Mega Charizard Y	2	2	0	0	100.0
+MAJ	0083	Cynthia's Garchomp	Clefairy Ogerpon	2	0	2	0	0.0
+MAJ	0083	Cynthia's Garchomp	Alakazam Dusknoir	2	1	0	1	66.7
+MAJ	0083	Cynthia's Garchomp	Sharpedo Toxtricity	2	2	0	0	100.0
+MAJ	0083	Cynthia's Garchomp	Mega Venusaur	2	0	2	0	0.0
+MAJ	0083	Cynthia's Garchomp	Toxtricity	1	0	1	0	0.0
+MAJ	0083	Cynthia's Garchomp	Raging Bolt Bellibolt	1	1	0	0	100.0
+MAJ	0083	Cynthia's Garchomp	Festival Lead	1	0	1	0	0.0
+MAJ	0083	Cynthia's Garchomp	Ceruledge	1	0	1	0	0.0
+MAJ	0083	Cynthia's Garchomp	Rocket's Spidops	1	1	0	0	100.0
+MAJ	0083	Cynthia's Garchomp	Absol Audino	1	0	0	1	33.3
+MAJ	0083	Cynthia's Garchomp	Ogerpon Meganium Arboliva	1	0	1	0	0.0
+MAJ	0083	Cynthia's Garchomp	Manectric Eelektrik	1	0	1	0	0.0
+MAJ	0083	Cynthia's Garchomp	Starmie Froslass	1	0	0	1	33.3
+MAJ	0083	Cynthia's Garchomp	Mega Chandelure	1	1	0	0	100.0
+MAJ	0083	Cynthia's Garchomp	Beedrill	1	0	1	0	0.0
+MAJ	0083	Cynthia's Garchomp	Metagross	1	1	0	0	100.0
+MAJ	0083	Cynthia's Garchomp	Other	1	1	0	0	100.0
+MAJ	0083	Cynthia's Garchomp	Lucario Hariyama	1	0	0	1	33.3
+CHECK	0083	Dhelmise	304	309	112
+MAJ	0083	Dhelmise	Dragapult	139	74	46	19	57.8
+MAJ	0083	Dhelmise	Basic Box	64	21	32	11	38.5
+MAJ	0083	Dhelmise	Ogerpon Meganium Hydrapple	48	13	30	5	30.6
+MAJ	0083	Dhelmise	N's Zoroark	44	8	33	3	20.5
+MAJ	0083	Dhelmise	Slowking	43	24	12	7	61.2
+MAJ	0083	Dhelmise	Mega Excadrill	32	7	17	8	30.2
+MAJ	0083	Dhelmise	Alakazam Dudunsparce	32	12	11	9	46.9
+MAJ	0083	Dhelmise	Mega Rayquaza	29	10	13	6	41.4
+MAJ	0083	Dhelmise	Crustle	26	10	14	2	41.0
+MAJ	0083	Dhelmise	Dragapult Blaziken	22	7	10	5	39.4
+MAJ	0083	Dhelmise	Dragapult Dudunsparce	19	12	6	1	64.9
+MAJ	0083	Dhelmise	Dragapult Dusknoir	17	9	6	2	56.9
+MAJ	0083	Dhelmise	Lucario Hariyama	14	12	0	2	90.5
+MAJ	0083	Dhelmise	Rocket's Honchkrow	14	7	4	3	57.1
+MAJ	0083	Dhelmise	Festival Lead	12	4	7	1	36.1
+MAJ	0083	Dhelmise	Talonflame Dusknoir	11	7	4	0	63.6
+MAJ	0083	Dhelmise	Ethan's Typhlosion	10	6	3	1	63.3
+MAJ	0083	Dhelmise	Lopunny Dudunsparce	9	3	5	1	37.0
+MAJ	0083	Dhelmise	Mega Greninja	8	2	4	2	33.3
+MAJ	0083	Dhelmise	Sharpedo Toxtricity	8	1	7	0	12.5
+MAJ	0083	Dhelmise	Greninja	7	6	0	1	90.5
+MAJ	0083	Dhelmise	Alakazam Dusknoir	6	5	0	1	88.9
+MAJ	0083	Dhelmise	Cynthia's Garchomp	6	2	2	2	44.4
+MAJ	0083	Dhelmise	Other	6	4	1	1	72.2
+MAJ	0083	Dhelmise	Mega Lucario	5	5	0	0	100.0
+MAJ	0083	Dhelmise	Mega Venusaur	5	0	4	1	6.7
+MAJ	0083	Dhelmise	Mega Starmie	4	1	3	0	25.0
+MAJ	0083	Dhelmise	Mew Box	4	1	3	0	25.0
+MAJ	0083	Dhelmise	Rocket's Mewtwo	4	3	0	1	83.3
+MAJ	0083	Dhelmise	Lopunny Dusknoir	3	1	1	1	44.4
+MAJ	0083	Dhelmise	Seaking Festival Lead	3	1	1	1	44.4
+MAJ	0083	Dhelmise	Raging Bolt Ogerpon	3	2	0	1	77.8
+MAJ	0083	Dhelmise	Joltik Box	2	1	0	1	66.7
+MAJ	0083	Dhelmise	Cinccino	2	0	2	0	0.0
+MAJ	0083	Dhelmise	Grimmsnarl Froslass	2	0	2	0	0.0
+MAJ	0083	Dhelmise	Mega Chandelure	2	1	1	0	50.0
+MAJ	0083	Dhelmise	Hop's Trevenant	2	1	0	1	66.7
+MAJ	0083	Dhelmise	Mega Charizard Y	2	1	1	0	50.0
+MAJ	0083	Dhelmise	Toxtricity Box	2	1	1	0	50.0
+MAJ	0083	Dhelmise	Manectric Eelektrik	2	0	1	1	16.7
+MAJ	0083	Dhelmise	Ogerpon Meganium Arboliva	2	1	0	1	66.7
+MAJ	0083	Dhelmise	Toucannon	2	0	0	2	33.3
+MAJ	0083	Dhelmise	Mega Golisopod	2	0	2	0	0.0
+MAJ	0083	Dhelmise	Ceruledge	2	1	1	0	50.0
+MAJ	0083	Dhelmise	Kangaskhan Bouffalant	1	0	1	0	0.0
+MAJ	0083	Dhelmise	Ogerpon Meganium	1	0	0	1	33.3
+MAJ	0083	Dhelmise	Froslass Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Dhelmise	Eelektrik	1	1	0	0	100.0
+MAJ	0083	Dhelmise	Hop's Zacian	1	0	1	0	0.0
+MAJ	0083	Dhelmise	Mega Charizard X	1	0	1	0	0.0
+MAJ	0083	Dhelmise	Dragapult Toucannon	1	0	0	1	33.3
+MAJ	0083	Dhelmise	Mega Darkrai	1	0	1	0	0.0
+MAJ	0083	Dhelmise	Beedrill	1	1	0	0	100.0
+MAJ	0083	Dhelmise	Mega Zygarde	1	0	1	0	0.0
+MAJ	0083	Dhelmise	Misty's Gyarados	1	0	0	1	33.3
+MAJ	0083	Dhelmise	Diancie Dusknoir	1	0	1	0	0.0
+CHECK	0083	Diancie Dusknoir	3	4	1
+MAJ	0083	Diancie Dusknoir	N's Zoroark	2	0	2	0	0.0
+MAJ	0083	Diancie Dusknoir	Ogerpon	1	0	1	0	0.0
+MAJ	0083	Diancie Dusknoir	Dragapult Dusknoir	1	1	0	0	100.0
+MAJ	0083	Diancie Dusknoir	Mew Box	1	0	1	0	0.0
+MAJ	0083	Diancie Dusknoir	Rocket's Honchkrow	1	1	0	0	100.0
+MAJ	0083	Diancie Dusknoir	Dragapult	1	0	0	1	33.3
+MAJ	0083	Diancie Dusknoir	Dhelmise	1	1	0	0	100.0
+CHECK	0083	Doublade	8	7	2
+MAJ	0083	Doublade	Dragapult	3	1	2	0	33.3
+MAJ	0083	Doublade	Alakazam Dudunsparce	2	2	0	0	100.0
+MAJ	0083	Doublade	Festival Lead	1	1	0	0	100.0
+MAJ	0083	Doublade	Rocket's Honchkrow	1	0	1	0	0.0
+MAJ	0083	Doublade	Toxtricity	1	1	0	0	100.0
+MAJ	0083	Doublade	Ethan's Typhlosion	1	0	1	0	0.0
+MAJ	0083	Doublade	N's Zoroark	1	0	0	1	33.3
+MAJ	0083	Doublade	Mega Charizard Y	1	0	1	0	0.0
+MAJ	0083	Doublade	Talonflame Dusknoir	1	0	1	0	0.0
+MAJ	0083	Doublade	Mega Starmie	1	1	0	0	100.0
+MAJ	0083	Doublade	Sharpedo Toxtricity	1	1	0	0	100.0
+MAJ	0083	Doublade	Mega Excadrill	1	0	1	0	0.0
+MAJ	0083	Doublade	Ogerpon Meganium Hydrapple	1	0	0	1	33.3
+MAJ	0083	Doublade	Basic Box	1	1	0	0	100.0
+CHECK	0083	Dragapult Blaziken	302	312	144
+MAJ	0083	Dragapult Blaziken	Dragapult	155	57	70	28	42.8
+MAJ	0083	Dragapult Blaziken	Basic Box	62	21	29	12	40.3
+MAJ	0083	Dragapult Blaziken	Ogerpon Meganium Hydrapple	54	23	21	10	48.8
+MAJ	0083	Dragapult Blaziken	Slowking	50	20	23	7	44.7
+MAJ	0083	Dragapult Blaziken	N's Zoroark	45	11	26	8	30.4
+MAJ	0083	Dragapult Blaziken	Alakazam Dudunsparce	43	13	17	13	40.3
+MAJ	0083	Dragapult Blaziken	Mega Excadrill	40	24	9	7	65.8
+MAJ	0083	Dragapult Blaziken	Lucario Hariyama	22	10	5	7	56.1
+MAJ	0083	Dragapult Blaziken	Dhelmise	22	10	7	5	53.0
+MAJ	0083	Dragapult Blaziken	Crustle	20	4	11	5	28.3
+MAJ	0083	Dragapult Blaziken	Ethan's Typhlosion	18	14	3	1	79.6
+MAJ	0083	Dragapult Blaziken	Rocket's Honchkrow	18	9	7	2	53.7
+MAJ	0083	Dragapult Blaziken	Mega Rayquaza	18	5	11	2	31.5
+MAJ	0083	Dragapult Blaziken	Dragapult Dudunsparce	16	7	8	1	45.8
+MAJ	0083	Dragapult Blaziken	Dragapult Dusknoir	15	5	7	3	40.0
+MAJ	0083	Dragapult Blaziken	Sharpedo Toxtricity	10	2	7	1	23.3
+MAJ	0083	Dragapult Blaziken	Festival Lead	9	3	3	3	44.4
+MAJ	0083	Dragapult Blaziken	Lopunny Dudunsparce	8	6	1	1	79.2
+MAJ	0083	Dragapult Blaziken	Mega Greninja	8	3	1	4	54.2
+MAJ	0083	Dragapult Blaziken	Talonflame Dusknoir	8	6	2	0	75.0
+MAJ	0083	Dragapult Blaziken	Raging Bolt Ogerpon	7	4	3	0	57.1
+MAJ	0083	Dragapult Blaziken	Rocket's Mewtwo	6	1	1	4	38.9
+MAJ	0083	Dragapult Blaziken	Other	6	5	1	0	83.3
+MAJ	0083	Dragapult Blaziken	Greninja	6	4	2	0	66.7
+MAJ	0083	Dragapult Blaziken	Beedrill	5	1	2	2	33.3
+MAJ	0083	Dragapult Blaziken	Mega Lucario	5	1	2	2	33.3
+MAJ	0083	Dragapult Blaziken	Mega Venusaur	5	3	1	1	66.7
+MAJ	0083	Dragapult Blaziken	Cynthia's Garchomp	4	0	4	0	0.0
+MAJ	0083	Dragapult Blaziken	Alakazam Dusknoir	4	0	4	0	0.0
+MAJ	0083	Dragapult Blaziken	Grimmsnarl Froslass	4	1	3	0	25.0
+MAJ	0083	Dragapult Blaziken	Mew Box	3	2	1	0	66.7
+MAJ	0083	Dragapult Blaziken	Seaking Festival Lead	3	2	1	0	66.7
+MAJ	0083	Dragapult Blaziken	Eelektrik	3	3	0	0	100.0
+MAJ	0083	Dragapult Blaziken	Mega Starmie	3	2	1	0	66.7
+MAJ	0083	Dragapult Blaziken	Ursaluna Lunatone	2	1	1	0	50.0
+MAJ	0083	Dragapult Blaziken	Mega Charizard Y	2	0	1	1	16.7
+MAJ	0083	Dragapult Blaziken	Flareon Noctowl	1	1	0	0	100.0
+MAJ	0083	Dragapult Blaziken	Manectric Eelektrik	1	1	0	0	100.0
+MAJ	0083	Dragapult Blaziken	Starmie Froslass	1	0	0	1	33.3
+MAJ	0083	Dragapult Blaziken	Mega Charizard X	1	1	0	0	100.0
+MAJ	0083	Dragapult Blaziken	Mega Camerupt	1	1	0	0	100.0
+MAJ	0083	Dragapult Blaziken	Steven's Metagross	1	0	1	0	0.0
+MAJ	0083	Dragapult Blaziken	Mega Golisopod	1	1	0	0	100.0
+MAJ	0083	Dragapult Blaziken	Ceruledge	1	1	0	0	100.0
+MAJ	0083	Dragapult Blaziken	Greninja Blaziken	1	1	0	0	100.0
+MAJ	0083	Dragapult Blaziken	Okidogi Barbaracle	1	1	0	0	100.0
+MAJ	0083	Dragapult Blaziken	Ogerpon Meganium Arboliva	1	0	1	0	0.0
+MAJ	0083	Dragapult Blaziken	Cinccino	1	0	1	0	0.0
+CHECK	0083	Dragapult Dudunsparce	295	262	88
+MAJ	0083	Dragapult Dudunsparce	Dragapult	134	59	60	15	47.8
+MAJ	0083	Dragapult Dudunsparce	Basic Box	63	23	33	7	40.2
+MAJ	0083	Dragapult Dudunsparce	Ogerpon Meganium Hydrapple	55	30	20	5	57.6
+MAJ	0083	Dragapult Dudunsparce	N's Zoroark	41	11	18	12	36.6
+MAJ	0083	Dragapult Dudunsparce	Slowking	36	21	12	3	61.1
+MAJ	0083	Dragapult Dudunsparce	Mega Excadrill	34	9	20	5	31.4
+MAJ	0083	Dragapult Dudunsparce	Alakazam Dudunsparce	22	10	8	4	51.5
+MAJ	0083	Dragapult Dudunsparce	Mega Rayquaza	20	9	9	2	48.3
+MAJ	0083	Dragapult Dudunsparce	Dhelmise	19	6	12	1	33.3
+MAJ	0083	Dragapult Dudunsparce	Crustle	19	11	5	3	63.2
+MAJ	0083	Dragapult Dudunsparce	Dragapult Dusknoir	18	6	10	2	37.0
+MAJ	0083	Dragapult Dudunsparce	Dragapult Blaziken	16	8	7	1	52.1
+MAJ	0083	Dragapult Dudunsparce	Lucario Hariyama	16	6	5	5	47.9
+MAJ	0083	Dragapult Dudunsparce	Ethan's Typhlosion	12	5	4	3	50.0
+MAJ	0083	Dragapult Dudunsparce	Lopunny Dudunsparce	11	6	5	0	54.5
+MAJ	0083	Dragapult Dudunsparce	Festival Lead	10	6	3	1	63.3
+MAJ	0083	Dragapult Dudunsparce	Other	8	5	3	0	62.5
+MAJ	0083	Dragapult Dudunsparce	Talonflame Dusknoir	7	4	2	1	61.9
+MAJ	0083	Dragapult Dudunsparce	Raging Bolt Ogerpon	7	5	1	1	76.2
+MAJ	0083	Dragapult Dudunsparce	Sharpedo Toxtricity	6	2	1	3	50.0
+MAJ	0083	Dragapult Dudunsparce	Mega Venusaur	6	3	2	1	55.6
+MAJ	0083	Dragapult Dudunsparce	Mega Lucario	5	4	0	1	86.7
+MAJ	0083	Dragapult Dudunsparce	Greninja	5	2	1	2	53.3
+MAJ	0083	Dragapult Dudunsparce	Alakazam Dusknoir	5	4	1	0	80.0
+MAJ	0083	Dragapult Dudunsparce	Grimmsnarl Froslass	5	2	2	1	46.7
+MAJ	0083	Dragapult Dudunsparce	Seaking Festival Lead	5	3	2	0	60.0
+MAJ	0083	Dragapult Dudunsparce	Beedrill	4	1	2	1	33.3
+MAJ	0083	Dragapult Dudunsparce	Rocket's Honchkrow	4	3	0	1	83.3
+MAJ	0083	Dragapult Dudunsparce	Hop's Trevenant	3	2	0	1	77.8
+MAJ	0083	Dragapult Dudunsparce	Toucannon	3	3	0	0	100.0
+MAJ	0083	Dragapult Dudunsparce	Cinccino	3	2	1	0	66.7
+MAJ	0083	Dragapult Dudunsparce	Manectric Eelektrik	3	2	1	0	66.7
+MAJ	0083	Dragapult Dudunsparce	Cynthia's Garchomp	3	1	2	0	33.3
+MAJ	0083	Dragapult Dudunsparce	Rocket's Mewtwo	2	0	2	0	0.0
+MAJ	0083	Dragapult Dudunsparce	Mega Charizard X	2	2	0	0	100.0
+MAJ	0083	Dragapult Dudunsparce	Ceruledge	2	2	0	0	100.0
+MAJ	0083	Dragapult Dudunsparce	Mega Charizard Y	2	2	0	0	100.0
+MAJ	0083	Dragapult Dudunsparce	Mega Greninja	2	2	0	0	100.0
+MAJ	0083	Dragapult Dudunsparce	Okidogi Barbaracle	2	1	0	1	66.7
+MAJ	0083	Dragapult Dudunsparce	Starmie Froslass	2	2	0	0	100.0
+MAJ	0083	Dragapult Dudunsparce	Mega Starmie	2	1	1	0	50.0
+MAJ	0083	Dragapult Dudunsparce	Archaludon	1	0	1	0	0.0
+MAJ	0083	Dragapult Dudunsparce	Froslass Munkidori	1	1	0	0	100.0
+MAJ	0083	Dragapult Dudunsparce	Mew Box	1	0	0	1	33.3
+MAJ	0083	Dragapult Dudunsparce	Mega Golisopod	1	0	0	1	33.3
+MAJ	0083	Dragapult Dudunsparce	Froslass Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Dragapult Dudunsparce	Dragapult Froslass	1	1	0	0	100.0
+MAJ	0083	Dragapult Dudunsparce	Clefairy Ogerpon	1	0	1	0	0.0
+MAJ	0083	Dragapult Dudunsparce	Hop's Zacian	1	0	1	0	0.0
+MAJ	0083	Dragapult Dudunsparce	Lopunny Dusknoir	1	1	0	0	100.0
+MAJ	0083	Dragapult Dudunsparce	Ogerpon Meganium Arboliva	1	0	0	1	33.3
+CHECK	0083	Dragapult Dusknoir	180	181	57
+MAJ	0083	Dragapult Dusknoir	Dragapult	73	34	32	7	49.8
+MAJ	0083	Dragapult Dusknoir	Slowking	36	14	18	4	42.6
+MAJ	0083	Dragapult Dusknoir	Basic Box	31	10	16	5	37.6
+MAJ	0083	Dragapult Dusknoir	Ogerpon Meganium Hydrapple	27	15	7	5	61.7
+MAJ	0083	Dragapult Dusknoir	N's Zoroark	25	12	11	2	50.7
+MAJ	0083	Dragapult Dusknoir	Mega Excadrill	23	8	12	3	39.1
+MAJ	0083	Dragapult Dusknoir	Dragapult Dudunsparce	18	10	6	2	59.3
+MAJ	0083	Dragapult Dusknoir	Dhelmise	17	6	9	2	39.2
+MAJ	0083	Dragapult Dusknoir	Dragapult Blaziken	15	7	5	3	53.3
+MAJ	0083	Dragapult Dusknoir	Mega Rayquaza	14	7	4	3	57.1
+MAJ	0083	Dragapult Dusknoir	Alakazam Dudunsparce	14	4	7	3	35.7
+MAJ	0083	Dragapult Dusknoir	Crustle	14	4	7	3	35.7
+MAJ	0083	Dragapult Dusknoir	Lucario Hariyama	11	5	6	0	45.5
+MAJ	0083	Dragapult Dusknoir	Rocket's Honchkrow	8	3	3	2	45.8
+MAJ	0083	Dragapult Dusknoir	Festival Lead	7	3	4	0	42.9
+MAJ	0083	Dragapult Dusknoir	Mega Venusaur	6	2	1	3	50.0
+MAJ	0083	Dragapult Dusknoir	Talonflame Dusknoir	6	4	2	0	66.7
+MAJ	0083	Dragapult Dusknoir	Ethan's Typhlosion	6	3	1	2	61.1
+MAJ	0083	Dragapult Dusknoir	Seaking Festival Lead	5	3	2	0	60.0
+MAJ	0083	Dragapult Dusknoir	Sharpedo Toxtricity	5	0	5	0	0.0
+MAJ	0083	Dragapult Dusknoir	Mega Starmie	4	4	0	0	100.0
+MAJ	0083	Dragapult Dusknoir	Raging Bolt Ogerpon	4	3	1	0	75.0
+MAJ	0083	Dragapult Dusknoir	Cinccino	3	1	1	1	44.4
+MAJ	0083	Dragapult Dusknoir	Mega Lucario	3	2	1	0	66.7
+MAJ	0083	Dragapult Dusknoir	Cynthia's Garchomp	3	0	3	0	0.0
+MAJ	0083	Dragapult Dusknoir	Ogerpon Meganium Arboliva	3	2	1	0	66.7
+MAJ	0083	Dragapult Dusknoir	Rocket's Mewtwo	3	1	2	0	33.3
+MAJ	0083	Dragapult Dusknoir	Hop's Trevenant	2	0	2	0	0.0
+MAJ	0083	Dragapult Dusknoir	Greninja	2	1	1	0	50.0
+MAJ	0083	Dragapult Dusknoir	Ceruledge	2	1	0	1	66.7
+MAJ	0083	Dragapult Dusknoir	Other	2	1	0	1	66.7
+MAJ	0083	Dragapult Dusknoir	Mega Greninja	2	1	1	0	50.0
+MAJ	0083	Dragapult Dusknoir	Beedrill	2	0	2	0	0.0
+MAJ	0083	Dragapult Dusknoir	Mega Golisopod	2	1	1	0	50.0
+MAJ	0083	Dragapult Dusknoir	Toxtricity Box	1	1	0	0	100.0
+MAJ	0083	Dragapult Dusknoir	Toucannon	1	0	0	1	33.3
+MAJ	0083	Dragapult Dusknoir	Alakazam Dusknoir	1	1	0	0	100.0
+MAJ	0083	Dragapult Dusknoir	Diancie Dusknoir	1	0	1	0	0.0
+MAJ	0083	Dragapult Dusknoir	Manectric Eelektrik	1	1	0	0	100.0
+MAJ	0083	Dragapult Dusknoir	Iono's Bellibolt	1	1	0	0	100.0
+MAJ	0083	Dragapult Dusknoir	Miraidon	1	0	1	0	0.0
+MAJ	0083	Dragapult Dusknoir	Joltik Box	1	1	0	0	100.0
+MAJ	0083	Dragapult Dusknoir	Grimmsnarl Froslass	1	0	1	0	0.0
+MAJ	0083	Dragapult Dusknoir	Metagross	1	1	0	0	100.0
+MAJ	0083	Dragapult Dusknoir	Lopunny Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Dragapult Dusknoir	Lopunny Dusknoir	1	1	0	0	100.0
+CHECK	0083	Dragapult	1943	1785	721
+MAJ	0083	Dragapult	Basic Box	387	126	202	59	37.6
+MAJ	0083	Dragapult	N's Zoroark	283	104	128	51	42.8
+MAJ	0083	Dragapult	Slowking	277	82	149	46	35.1
+MAJ	0083	Dragapult	Ogerpon Meganium Hydrapple	275	155	70	50	62.4
+MAJ	0083	Dragapult	Mega Excadrill	248	99	115	34	44.5
+MAJ	0083	Dragapult	Alakazam Dudunsparce	183	95	53	35	58.3
+MAJ	0083	Dragapult	Crustle	176	46	89	41	33.9
+MAJ	0083	Dragapult	Mega Rayquaza	161	80	56	25	54.9
+MAJ	0083	Dragapult	Dragapult Blaziken	155	70	57	28	51.2
+MAJ	0083	Dragapult	Dhelmise	139	46	74	19	37.6
+MAJ	0083	Dragapult	Dragapult Dudunsparce	134	60	59	15	48.5
+MAJ	0083	Dragapult	Lucario Hariyama	110	52	43	15	51.8
+MAJ	0083	Dragapult	Dragapult Dusknoir	73	32	34	7	47.0
+MAJ	0083	Dragapult	Rocket's Honchkrow	72	39	18	15	61.1
+MAJ	0083	Dragapult	Ethan's Typhlosion	71	41	11	19	66.7
+MAJ	0083	Dragapult	Festival Lead	69	47	17	5	70.5
+MAJ	0083	Dragapult	Talonflame Dusknoir	66	47	10	9	75.8
+MAJ	0083	Dragapult	Sharpedo Toxtricity	65	28	26	11	48.7
+MAJ	0083	Dragapult	Cynthia's Garchomp	42	14	20	8	39.7
+MAJ	0083	Dragapult	Mega Venusaur	37	17	16	4	49.5
+MAJ	0083	Dragapult	Lopunny Dudunsparce	36	13	12	11	46.3
+MAJ	0083	Dragapult	Mega Lucario	31	20	8	3	67.7
+MAJ	0083	Dragapult	Rocket's Mewtwo	31	14	9	8	53.8
+MAJ	0083	Dragapult	Seaking Festival Lead	28	15	12	1	54.8
+MAJ	0083	Dragapult	Mega Greninja	27	10	9	8	46.9
+MAJ	0083	Dragapult	Alakazam Dusknoir	27	13	8	6	55.6
+MAJ	0083	Dragapult	Greninja	26	17	6	3	69.2
+MAJ	0083	Dragapult	Other	26	11	11	4	47.4
+MAJ	0083	Dragapult	Beedrill	23	15	5	3	69.6
+MAJ	0083	Dragapult	Raging Bolt Ogerpon	20	10	5	5	58.3
+MAJ	0083	Dragapult	Mew Box	19	6	10	3	36.8
+MAJ	0083	Dragapult	Starmie Froslass	15	14	1	0	93.3
+MAJ	0083	Dragapult	Mega Starmie	14	10	4	0	71.4
+MAJ	0083	Dragapult	Grimmsnarl Froslass	14	7	6	1	52.4
+MAJ	0083	Dragapult	Lopunny Dusknoir	14	3	7	4	31.0
+MAJ	0083	Dragapult	Ogerpon Meganium Arboliva	12	5	4	3	50.0
+MAJ	0083	Dragapult	Toucannon	12	9	1	2	80.6
+MAJ	0083	Dragapult	Mega Charizard Y	11	9	2	0	81.8
+MAJ	0083	Dragapult	Mega Charizard X	10	6	4	0	60.0
+MAJ	0083	Dragapult	Hop's Trevenant	9	6	1	2	74.1
+MAJ	0083	Dragapult	Manectric Eelektrik	9	6	2	1	70.4
+MAJ	0083	Dragapult	Ceruledge	8	6	2	0	75.0
+MAJ	0083	Dragapult	Cinccino	7	5	2	0	71.4
+MAJ	0083	Dragapult	Joltik Box	6	4	2	0	66.7
+MAJ	0083	Dragapult	Clefairy Ogerpon	6	1	3	2	27.8
+MAJ	0083	Dragapult	Mega Golisopod	5	5	0	0	100.0
+MAJ	0083	Dragapult	Toxtricity Box	4	4	0	0	100.0
+MAJ	0083	Dragapult	Rocket's Spidops	3	3	0	0	100.0
+MAJ	0083	Dragapult	Yanmega	3	2	0	1	77.8
+MAJ	0083	Dragapult	Mega Chandelure	3	1	2	0	33.3
+MAJ	0083	Dragapult	Mega Camerupt	3	2	1	0	66.7
+MAJ	0083	Dragapult	Absol Audino	3	2	1	0	66.7
+MAJ	0083	Dragapult	Tera Box	3	1	1	1	44.4
+MAJ	0083	Dragapult	Palafin	3	2	1	0	66.7
+MAJ	0083	Dragapult	Doublade	3	2	1	0	66.7
+MAJ	0083	Dragapult	Dragapult Froslass	3	3	0	0	100.0
+MAJ	0083	Dragapult	Ursaluna Lunatone	2	1	0	1	66.7
+MAJ	0083	Dragapult	Mega Froslass	2	2	0	0	100.0
+MAJ	0083	Dragapult	Steven's Metagross	2	0	1	1	16.7
+MAJ	0083	Dragapult	Bronzong	2	1	1	0	50.0
+MAJ	0083	Dragapult	Dragapult Toucannon	2	1	1	0	50.0
+MAJ	0083	Dragapult	Eelektrik	2	0	2	0	0.0
+MAJ	0083	Dragapult	Mega Absol Box	2	2	0	0	100.0
+MAJ	0083	Dragapult	Flareon Noctowl	2	2	0	0	100.0
+MAJ	0083	Dragapult	Froslass Munkidori	2	1	1	0	50.0
+MAJ	0083	Dragapult	Okidogi Barbaracle	1	0	1	0	0.0
+MAJ	0083	Dragapult	Mega Darkrai	1	1	0	0	100.0
+MAJ	0083	Dragapult	Marnie's Grimmsnarl	1	1	0	0	100.0
+MAJ	0083	Dragapult	Ethan's Magcargo	1	1	0	0	100.0
+MAJ	0083	Dragapult	Igglybuff	1	1	0	0	100.0
+MAJ	0083	Dragapult	Mega Feraligatr	1	1	0	0	100.0
+MAJ	0083	Dragapult	Hydrapple Ogerpon	1	1	0	0	100.0
+MAJ	0083	Dragapult	Metagross	1	1	0	0	100.0
+MAJ	0083	Dragapult	Ogerpon Meganium	1	1	0	0	100.0
+MAJ	0083	Dragapult	Sinistcha Ogerpon	1	1	0	0	100.0
+MAJ	0083	Dragapult	Mega Dragonite	1	0	0	1	33.3
+MAJ	0083	Dragapult	Starmie Dusknoir	1	1	0	0	100.0
+MAJ	0083	Dragapult	Miraidon	1	0	1	0	0.0
+MAJ	0083	Dragapult	Froslass Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Dragapult	Diancie Dusknoir	1	0	0	1	33.3
+MAJ	0083	Dragapult	Azumarill	1	1	0	0	100.0
+CHECK	0083	Dragapult Froslass	7	6	1
+MAJ	0083	Dragapult Froslass	Dragapult	3	0	3	0	0.0
+MAJ	0083	Dragapult Froslass	Ogerpon Meganium Hydrapple	2	2	0	0	100.0
+MAJ	0083	Dragapult Froslass	Cinccino	1	1	0	0	100.0
+MAJ	0083	Dragapult Froslass	Crustle	1	1	0	0	100.0
+MAJ	0083	Dragapult Froslass	Basic Box	1	1	0	0	100.0
+MAJ	0083	Dragapult Froslass	N's Zoroark	1	0	1	0	0.0
+MAJ	0083	Dragapult Froslass	Dragapult Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Dragapult Froslass	Mew Box	1	0	0	1	33.3
+MAJ	0083	Dragapult Froslass	Rocket's Honchkrow	1	1	0	0	100.0
+MAJ	0083	Dragapult Froslass	Lopunny Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Dragapult Froslass	Lucario Hariyama	1	1	0	0	100.0
+CHECK	0083	Dragapult Toucannon	1	4	1
+MAJ	0083	Dragapult Toucannon	Mega Rayquaza	3	0	3	0	0.0
+MAJ	0083	Dragapult Toucannon	Dragapult	2	1	1	0	50.0
+MAJ	0083	Dragapult Toucannon	Dhelmise	1	0	0	1	33.3
+CHECK	0083	Eelektrik	3	12	1
+MAJ	0083	Eelektrik	Dragapult Blaziken	3	0	3	0	0.0
+MAJ	0083	Eelektrik	Dragapult	2	2	0	0	100.0
+MAJ	0083	Eelektrik	Basic Box	2	1	0	1	66.7
+MAJ	0083	Eelektrik	Crustle	1	0	1	0	0.0
+MAJ	0083	Eelektrik	Alakazam Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Eelektrik	Dhelmise	1	0	1	0	0.0
+MAJ	0083	Eelektrik	Mega Excadrill	1	0	1	0	0.0
+MAJ	0083	Eelektrik	Other	1	0	1	0	0.0
+MAJ	0083	Eelektrik	Slowking	1	0	1	0	0.0
+MAJ	0083	Eelektrik	Sharpedo Toxtricity	1	0	1	0	0.0
+MAJ	0083	Eelektrik	Ethan's Typhlosion	1	0	1	0	0.0
+MAJ	0083	Eelektrik	Greninja	1	0	1	0	0.0
+CHECK	0083	Ethan's Magcargo	0	4	1
+MAJ	0083	Ethan's Magcargo	Slowking	1	0	0	1	33.3
+MAJ	0083	Ethan's Magcargo	Festival Lead	1	0	1	0	0.0
+MAJ	0083	Ethan's Magcargo	Dragapult	1	0	1	0	0.0
+MAJ	0083	Ethan's Magcargo	Mega Excadrill	1	0	1	0	0.0
+MAJ	0083	Ethan's Magcargo	Other	1	0	1	0	0.0
+CHECK	0083	Ethan's Typhlosion	132	139	52
+MAJ	0083	Ethan's Typhlosion	Dragapult	71	11	41	19	24.4
+MAJ	0083	Ethan's Typhlosion	Basic Box	23	13	7	3	60.9
+MAJ	0083	Ethan's Typhlosion	Ogerpon Meganium Hydrapple	22	18	3	1	83.3
+MAJ	0083	Ethan's Typhlosion	N's Zoroark	19	7	5	7	49.1
+MAJ	0083	Ethan's Typhlosion	Dragapult Blaziken	18	3	14	1	18.5
+MAJ	0083	Ethan's Typhlosion	Slowking	17	13	3	1	78.4
+MAJ	0083	Ethan's Typhlosion	Mega Excadrill	16	14	1	1	89.6
+MAJ	0083	Ethan's Typhlosion	Crustle	12	5	4	3	50.0
+MAJ	0083	Ethan's Typhlosion	Dragapult Dudunsparce	12	4	5	3	41.7
+MAJ	0083	Ethan's Typhlosion	Mega Rayquaza	11	9	1	1	84.8
+MAJ	0083	Ethan's Typhlosion	Dhelmise	10	3	6	1	33.3
+MAJ	0083	Ethan's Typhlosion	Festival Lead	9	1	8	0	11.1
+MAJ	0083	Ethan's Typhlosion	Alakazam Dudunsparce	8	0	6	2	8.3
+MAJ	0083	Ethan's Typhlosion	Sharpedo Toxtricity	7	2	3	2	38.1
+MAJ	0083	Ethan's Typhlosion	Dragapult Dusknoir	6	1	3	2	27.8
+MAJ	0083	Ethan's Typhlosion	Lucario Hariyama	5	1	4	0	20.0
+MAJ	0083	Ethan's Typhlosion	Cynthia's Garchomp	4	1	1	2	41.7
+MAJ	0083	Ethan's Typhlosion	Other	4	3	1	0	75.0
+MAJ	0083	Ethan's Typhlosion	Talonflame Dusknoir	4	1	3	0	25.0
+MAJ	0083	Ethan's Typhlosion	Lopunny Dudunsparce	4	1	3	0	25.0
+MAJ	0083	Ethan's Typhlosion	Rocket's Honchkrow	4	1	2	1	33.3
+MAJ	0083	Ethan's Typhlosion	Raging Bolt Ogerpon	3	2	1	0	66.7
+MAJ	0083	Ethan's Typhlosion	Beedrill	3	3	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Alakazam Dusknoir	2	0	2	0	0.0
+MAJ	0083	Ethan's Typhlosion	Mega Greninja	2	1	1	0	50.0
+MAJ	0083	Ethan's Typhlosion	Mega Venusaur	2	2	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Lopunny Dusknoir	2	0	2	0	0.0
+MAJ	0083	Ethan's Typhlosion	Greninja	2	1	0	1	66.7
+MAJ	0083	Ethan's Typhlosion	Rocket's Mewtwo	2	0	1	1	16.7
+MAJ	0083	Ethan's Typhlosion	Steven's Metagross	1	1	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Absol Audino	1	1	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Seaking Festival Lead	1	0	1	0	0.0
+MAJ	0083	Ethan's Typhlosion	Doublade	1	1	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Mega Starmie	1	0	1	0	0.0
+MAJ	0083	Ethan's Typhlosion	Mega Golisopod	1	1	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Mega Absol Box	1	0	1	0	0.0
+MAJ	0083	Ethan's Typhlosion	Mega Charizard Y	1	1	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Mew Box	1	0	1	0	0.0
+MAJ	0083	Ethan's Typhlosion	Raging Bolt Bellibolt	1	1	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Toxtricity Box	1	1	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Mega Lucario	1	1	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Eelektrik	1	1	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Tera Box	1	1	0	0	100.0
+MAJ	0083	Ethan's Typhlosion	Flareon Noctowl	1	0	1	0	0.0
+MAJ	0083	Ethan's Typhlosion	Grimmsnarl Froslass	1	0	1	0	0.0
+CHECK	0083	Festival Lead	179	167	47
+MAJ	0083	Festival Lead	Dragapult	69	17	47	5	27.1
+MAJ	0083	Festival Lead	Basic Box	35	12	22	1	35.2
+MAJ	0083	Festival Lead	Ogerpon Meganium Hydrapple	27	14	7	6	59.3
+MAJ	0083	Festival Lead	N's Zoroark	27	20	2	5	80.2
+MAJ	0083	Festival Lead	Slowking	23	14	6	3	65.2
+MAJ	0083	Festival Lead	Alakazam Dudunsparce	17	5	8	4	37.3
+MAJ	0083	Festival Lead	Mega Excadrill	16	7	5	4	52.1
+MAJ	0083	Festival Lead	Mega Rayquaza	16	9	7	0	56.2
+MAJ	0083	Festival Lead	Dhelmise	12	7	4	1	61.1
+MAJ	0083	Festival Lead	Crustle	11	4	5	2	42.4
+MAJ	0083	Festival Lead	Dragapult Dudunsparce	10	3	6	1	33.3
+MAJ	0083	Festival Lead	Dragapult Blaziken	9	3	3	3	44.4
+MAJ	0083	Festival Lead	Ethan's Typhlosion	9	8	1	0	88.9
+MAJ	0083	Festival Lead	Lucario Hariyama	8	6	2	0	75.0
+MAJ	0083	Festival Lead	Dragapult Dusknoir	7	4	3	0	57.1
+MAJ	0083	Festival Lead	Rocket's Honchkrow	7	5	1	1	76.2
+MAJ	0083	Festival Lead	Sharpedo Toxtricity	6	3	2	1	55.6
+MAJ	0083	Festival Lead	Mega Starmie	4	1	2	1	33.3
+MAJ	0083	Festival Lead	Mega Lucario	4	0	3	1	8.3
+MAJ	0083	Festival Lead	Other	4	3	1	0	75.0
+MAJ	0083	Festival Lead	Rocket's Mewtwo	4	2	2	0	50.0
+MAJ	0083	Festival Lead	Talonflame Dusknoir	4	1	3	0	25.0
+MAJ	0083	Festival Lead	Mega Venusaur	4	3	1	0	75.0
+MAJ	0083	Festival Lead	Beedrill	3	2	0	1	77.8
+MAJ	0083	Festival Lead	Lopunny Dudunsparce	3	3	0	0	100.0
+MAJ	0083	Festival Lead	Greninja	3	2	1	0	66.7
+MAJ	0083	Festival Lead	Mega Greninja	3	0	3	0	0.0
+MAJ	0083	Festival Lead	Raging Bolt Ogerpon	2	0	2	0	0.0
+MAJ	0083	Festival Lead	Seaking Festival Lead	2	0	2	0	0.0
+MAJ	0083	Festival Lead	Hop's Trevenant	2	1	0	1	66.7
+MAJ	0083	Festival Lead	Alakazam Dusknoir	2	0	2	0	0.0
+MAJ	0083	Festival Lead	Toxtricity Box	2	1	0	1	66.7
+MAJ	0083	Festival Lead	Mega Chandelure	2	2	0	0	100.0
+MAJ	0083	Festival Lead	Starmie Froslass	2	1	1	0	50.0
+MAJ	0083	Festival Lead	Manectric Eelektrik	2	1	1	0	50.0
+MAJ	0083	Festival Lead	Ogerpon Meganium Arboliva	2	0	1	1	16.7
+MAJ	0083	Festival Lead	Toucannon	2	1	1	0	50.0
+MAJ	0083	Festival Lead	Doublade	1	0	1	0	0.0
+MAJ	0083	Festival Lead	Cynthia's Garchomp	1	1	0	0	100.0
+MAJ	0083	Festival Lead	Froslass Munkidori	1	0	1	0	0.0
+MAJ	0083	Festival Lead	Mew Box	1	1	0	0	100.0
+MAJ	0083	Festival Lead	Ethan's Magcargo	1	1	0	0	100.0
+MAJ	0083	Festival Lead	Ceruledge	1	0	0	1	33.3
+MAJ	0083	Festival Lead	Mega Camerupt	1	1	0	0	100.0
+MAJ	0083	Festival Lead	Mega Golisopod	1	0	1	0	0.0
+MAJ	0083	Festival Lead	Mega Charizard X	1	1	0	0	100.0
+MAJ	0083	Festival Lead	Cinccino	1	0	0	1	33.3
+MAJ	0083	Festival Lead	Lopunny Dusknoir	1	1	0	0	100.0
+MAJ	0083	Festival Lead	Mega Darkrai	1	1	0	0	100.0
+MAJ	0083	Festival Lead	Ogerpon	1	1	0	0	100.0
+MAJ	0083	Festival Lead	Hop's Zacian	1	1	0	0	100.0
+MAJ	0083	Festival Lead	Grimmsnarl Froslass	1	0	0	1	33.3
+CHECK	0083	Flareon Noctowl	3	4	1
+MAJ	0083	Flareon Noctowl	Mega Excadrill	2	1	0	1	66.7
+MAJ	0083	Flareon Noctowl	Dragapult	2	0	2	0	0.0
+MAJ	0083	Flareon Noctowl	Dragapult Blaziken	1	0	1	0	0.0
+MAJ	0083	Flareon Noctowl	Basic Box	1	1	0	0	100.0
+MAJ	0083	Flareon Noctowl	Slowking	1	0	1	0	0.0
+MAJ	0083	Flareon Noctowl	Ethan's Typhlosion	1	1	0	0	100.0
+CHECK	0083	Froslass Munkidori	3	4	1
+MAJ	0083	Froslass Munkidori	Dragapult	2	1	1	0	50.0
+MAJ	0083	Froslass Munkidori	Manectric Eelektrik	1	1	0	0	100.0
+MAJ	0083	Froslass Munkidori	Festival Lead	1	1	0	0	100.0
+MAJ	0083	Froslass Munkidori	Dragapult Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Froslass Munkidori	N's Zoroark	1	0	0	1	33.3
+MAJ	0083	Froslass Munkidori	Mega Absol Box	1	0	1	0	0.0
+MAJ	0083	Froslass Munkidori	Slowking	1	0	1	0	0.0
+CHECK	0083	Gengar	1	3	0
+MAJ	0083	Gengar	Alakazam Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Gengar	Lucario Hariyama	1	0	1	0	0.0
+MAJ	0083	Gengar	Basic Box	1	0	1	0	0.0
+MAJ	0083	Gengar	Beedrill	1	1	0	0	100.0
+CHECK	0083	Greninja Blaziken	0	4	1
+MAJ	0083	Greninja Blaziken	Mega Rayquaza	2	0	1	1	16.7
+MAJ	0083	Greninja Blaziken	Basic Box	1	0	1	0	0.0
+MAJ	0083	Greninja Blaziken	Mega Lucario	1	0	1	0	0.0
+MAJ	0083	Greninja Blaziken	Dragapult Blaziken	1	0	1	0	0.0
+CHECK	0083	Greninja	60	76	14
+MAJ	0083	Greninja	Dragapult	26	6	17	3	26.9
+MAJ	0083	Greninja	Basic Box	14	10	4	0	71.4
+MAJ	0083	Greninja	Ogerpon Meganium Hydrapple	12	4	6	2	38.9
+MAJ	0083	Greninja	Mega Rayquaza	9	5	4	0	55.6
+MAJ	0083	Greninja	N's Zoroark	8	4	4	0	50.0
+MAJ	0083	Greninja	Dhelmise	7	0	6	1	4.8
+MAJ	0083	Greninja	Slowking	6	2	4	0	33.3
+MAJ	0083	Greninja	Dragapult Blaziken	6	2	4	0	33.3
+MAJ	0083	Greninja	Crustle	6	5	1	0	83.3
+MAJ	0083	Greninja	Sharpedo Toxtricity	6	2	4	0	33.3
+MAJ	0083	Greninja	Other	5	3	1	1	66.7
+MAJ	0083	Greninja	Mega Excadrill	5	1	3	1	26.7
+MAJ	0083	Greninja	Dragapult Dudunsparce	5	1	2	2	33.3
+MAJ	0083	Greninja	Lucario Hariyama	4	0	3	1	8.3
+MAJ	0083	Greninja	Alakazam Dudunsparce	3	2	1	0	66.7
+MAJ	0083	Greninja	Festival Lead	3	1	2	0	33.3
+MAJ	0083	Greninja	Rocket's Mewtwo	3	1	2	0	33.3
+MAJ	0083	Greninja	Dragapult Dusknoir	2	1	1	0	50.0
+MAJ	0083	Greninja	Manectric Eelektrik	2	1	0	1	66.7
+MAJ	0083	Greninja	Rocket's Honchkrow	2	1	1	0	50.0
+MAJ	0083	Greninja	Beedrill	2	1	1	0	50.0
+MAJ	0083	Greninja	Ethan's Typhlosion	2	0	1	1	16.7
+MAJ	0083	Greninja	Seaking Festival Lead	2	0	2	0	0.0
+MAJ	0083	Greninja	Talonflame Dusknoir	1	1	0	0	100.0
+MAJ	0083	Greninja	Lopunny Dusknoir	1	1	0	0	100.0
+MAJ	0083	Greninja	Mega Lucario	1	0	0	1	33.3
+MAJ	0083	Greninja	Mega Charizard Y	1	1	0	0	100.0
+MAJ	0083	Greninja	Mega Zygarde	1	1	0	0	100.0
+MAJ	0083	Greninja	Mega Charizard X	1	1	0	0	100.0
+MAJ	0083	Greninja	Lopunny Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Greninja	Eelektrik	1	1	0	0	100.0
+MAJ	0083	Greninja	Mega Venusaur	1	0	1	0	0.0
+MAJ	0083	Greninja	Ogerpon Meganium Arboliva	1	1	0	0	100.0
+CHECK	0083	Grimmsnarl Froslass	37	42	8
+MAJ	0083	Grimmsnarl Froslass	Dragapult	14	6	7	1	45.2
+MAJ	0083	Grimmsnarl Froslass	Basic Box	9	1	7	1	14.8
+MAJ	0083	Grimmsnarl Froslass	N's Zoroark	8	1	6	1	16.7
+MAJ	0083	Grimmsnarl Froslass	Alakazam Dudunsparce	7	4	2	1	61.9
+MAJ	0083	Grimmsnarl Froslass	Slowking	6	4	2	0	66.7
+MAJ	0083	Grimmsnarl Froslass	Mega Excadrill	5	2	2	1	46.7
+MAJ	0083	Grimmsnarl Froslass	Dragapult Dudunsparce	5	2	2	1	46.7
+MAJ	0083	Grimmsnarl Froslass	Ogerpon Meganium Hydrapple	4	2	2	0	50.0
+MAJ	0083	Grimmsnarl Froslass	Dragapult Blaziken	4	3	1	0	75.0
+MAJ	0083	Grimmsnarl Froslass	Kangaskhan Bouffalant	2	1	1	0	50.0
+MAJ	0083	Grimmsnarl Froslass	Lucario Hariyama	2	2	0	0	100.0
+MAJ	0083	Grimmsnarl Froslass	Dhelmise	2	2	0	0	100.0
+MAJ	0083	Grimmsnarl Froslass	Lopunny Dudunsparce	2	1	0	1	66.7
+MAJ	0083	Grimmsnarl Froslass	Crustle	2	1	1	0	50.0
+MAJ	0083	Grimmsnarl Froslass	Talonflame Dusknoir	2	0	2	0	0.0
+MAJ	0083	Grimmsnarl Froslass	Ceruledge	1	0	1	0	0.0
+MAJ	0083	Grimmsnarl Froslass	Lopunny Dusknoir	1	0	1	0	0.0
+MAJ	0083	Grimmsnarl Froslass	Cinccino	1	0	1	0	0.0
+MAJ	0083	Grimmsnarl Froslass	Mega Starmie	1	1	0	0	100.0
+MAJ	0083	Grimmsnarl Froslass	Other	1	0	1	0	0.0
+MAJ	0083	Grimmsnarl Froslass	Raging Bolt Ogerpon	1	0	1	0	0.0
+MAJ	0083	Grimmsnarl Froslass	Seaking Festival Lead	1	1	0	0	100.0
+MAJ	0083	Grimmsnarl Froslass	Dragapult Dusknoir	1	1	0	0	100.0
+MAJ	0083	Grimmsnarl Froslass	Rocket's Mewtwo	1	1	0	0	100.0
+MAJ	0083	Grimmsnarl Froslass	Alakazam Dusknoir	1	0	1	0	0.0
+MAJ	0083	Grimmsnarl Froslass	Ethan's Typhlosion	1	1	0	0	100.0
+MAJ	0083	Grimmsnarl Froslass	Festival Lead	1	0	0	1	33.3
+MAJ	0083	Grimmsnarl Froslass	Mega Rayquaza	1	0	1	0	0.0
+CHECK	0083	Hop's Zacian	4	4	0
+MAJ	0083	Hop's Zacian	N's Zoroark	2	0	2	0	0.0
+MAJ	0083	Hop's Zacian	Slowking	1	1	0	0	100.0
+MAJ	0083	Hop's Zacian	Ogerpon Meganium Hydrapple	1	0	1	0	0.0
+MAJ	0083	Hop's Zacian	Dhelmise	1	1	0	0	100.0
+MAJ	0083	Hop's Zacian	Mega Excadrill	1	1	0	0	100.0
+MAJ	0083	Hop's Zacian	Festival Lead	1	0	1	0	0.0
+MAJ	0083	Hop's Zacian	Dragapult Dudunsparce	1	1	0	0	100.0
+CHECK	0083	Hop's Trevenant	21	28	13
+MAJ	0083	Hop's Trevenant	Slowking	10	7	1	2	76.7
+MAJ	0083	Hop's Trevenant	Dragapult	9	1	6	2	18.5
+MAJ	0083	Hop's Trevenant	Mega Excadrill	6	2	2	2	44.4
+MAJ	0083	Hop's Trevenant	Basic Box	6	3	3	0	50.0
+MAJ	0083	Hop's Trevenant	Alakazam Dudunsparce	5	4	0	1	86.7
+MAJ	0083	Hop's Trevenant	N's Zoroark	5	1	4	0	20.0
+MAJ	0083	Hop's Trevenant	Dragapult Dudunsparce	3	0	2	1	11.1
+MAJ	0083	Hop's Trevenant	Mega Rayquaza	3	0	3	0	0.0
+MAJ	0083	Hop's Trevenant	Ogerpon Meganium Hydrapple	3	0	2	1	11.1
+MAJ	0083	Hop's Trevenant	Dragapult Dusknoir	2	2	0	0	100.0
+MAJ	0083	Hop's Trevenant	Festival Lead	2	0	1	1	16.7
+MAJ	0083	Hop's Trevenant	Dhelmise	2	0	1	1	16.7
+MAJ	0083	Hop's Trevenant	Mega Charizard Y	1	0	1	0	0.0
+MAJ	0083	Hop's Trevenant	Rocket's Mewtwo	1	0	0	1	33.3
+MAJ	0083	Hop's Trevenant	Talonflame Dusknoir	1	0	1	0	0.0
+MAJ	0083	Hop's Trevenant	Lucario Hariyama	1	1	0	0	100.0
+MAJ	0083	Hop's Trevenant	Rocket's Honchkrow	1	0	1	0	0.0
+CHECK	0083	Hydrapple Ogerpon	0	3	0
+MAJ	0083	Hydrapple Ogerpon	Lucario Hariyama	1	0	1	0	0.0
+MAJ	0083	Hydrapple Ogerpon	Ogerpon Meganium Hydrapple	1	0	1	0	0.0
+MAJ	0083	Hydrapple Ogerpon	Dragapult	1	0	1	0	0.0
+CHECK	0083	Igglybuff	2	5	1
+MAJ	0083	Igglybuff	Basic Box	3	1	2	0	33.3
+MAJ	0083	Igglybuff	Sharpedo Toxtricity	1	0	1	0	0.0
+MAJ	0083	Igglybuff	Dragapult	1	0	1	0	0.0
+MAJ	0083	Igglybuff	Mega Starmie	1	0	1	0	0.0
+MAJ	0083	Igglybuff	Mega Excadrill	1	1	0	0	100.0
+MAJ	0083	Igglybuff	Rocket's Honchkrow	1	0	0	1	33.3
+CHECK	0083	Iono's Bellibolt	1	2	0
+MAJ	0083	Iono's Bellibolt	Alakazam Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Iono's Bellibolt	Crustle	1	0	1	0	0.0
+MAJ	0083	Iono's Bellibolt	Dragapult Dusknoir	1	0	1	0	0.0
+CHECK	0083	Joltik Box	10	14	2
+MAJ	0083	Joltik Box	Dragapult	6	2	4	0	33.3
+MAJ	0083	Joltik Box	Slowking	3	0	3	0	0.0
+MAJ	0083	Joltik Box	Dhelmise	2	0	1	1	16.7
+MAJ	0083	Joltik Box	Other	2	1	0	1	66.7
+MAJ	0083	Joltik Box	Sharpedo Toxtricity	2	0	2	0	0.0
+MAJ	0083	Joltik Box	N's Zoroark	2	2	0	0	100.0
+MAJ	0083	Joltik Box	Lopunny Dusknoir	1	1	0	0	100.0
+MAJ	0083	Joltik Box	Mega Excadrill	1	1	0	0	100.0
+MAJ	0083	Joltik Box	Mega Lucario	1	1	0	0	100.0
+MAJ	0083	Joltik Box	Dragapult Dusknoir	1	0	1	0	0.0
+MAJ	0083	Joltik Box	Alakazam Dusknoir	1	0	1	0	0.0
+MAJ	0083	Joltik Box	Lucario Hariyama	1	1	0	0	100.0
+MAJ	0083	Joltik Box	Basic Box	1	1	0	0	100.0
+MAJ	0083	Joltik Box	Mega Venusaur	1	0	1	0	0.0
+MAJ	0083	Joltik Box	Ogerpon Meganium Hydrapple	1	0	1	0	0.0
+CHECK	0083	Kangaskhan Bouffalant	3	6	1
+MAJ	0083	Kangaskhan Bouffalant	Grimmsnarl Froslass	2	1	1	0	50.0
+MAJ	0083	Kangaskhan Bouffalant	N's Zoroark	2	1	1	0	50.0
+MAJ	0083	Kangaskhan Bouffalant	Dhelmise	1	1	0	0	100.0
+MAJ	0083	Kangaskhan Bouffalant	Mega Excadrill	1	0	1	0	0.0
+MAJ	0083	Kangaskhan Bouffalant	Lucario Hariyama	1	0	1	0	0.0
+MAJ	0083	Kangaskhan Bouffalant	Basic Box	1	0	1	0	0.0
+MAJ	0083	Kangaskhan Bouffalant	Mega Rayquaza	1	0	0	1	33.3
+MAJ	0083	Kangaskhan Bouffalant	Crustle	1	0	1	0	0.0
+CHECK	0083	Lopunny Dudunsparce	92	92	29
+MAJ	0083	Lopunny Dudunsparce	Dragapult	36	12	13	11	43.5
+MAJ	0083	Lopunny Dudunsparce	Basic Box	20	12	7	1	61.7
+MAJ	0083	Lopunny Dudunsparce	Slowking	17	11	5	1	66.7
+MAJ	0083	Lopunny Dudunsparce	Alakazam Dudunsparce	11	7	2	2	69.7
+MAJ	0083	Lopunny Dudunsparce	Dragapult Dudunsparce	11	5	6	0	45.5
+MAJ	0083	Lopunny Dudunsparce	N's Zoroark	10	5	4	1	53.3
+MAJ	0083	Lopunny Dudunsparce	Mega Rayquaza	10	7	3	0	70.0
+MAJ	0083	Lopunny Dudunsparce	Ogerpon Meganium Hydrapple	9	4	5	0	44.4
+MAJ	0083	Lopunny Dudunsparce	Dhelmise	9	5	3	1	59.3
+MAJ	0083	Lopunny Dudunsparce	Dragapult Blaziken	8	1	6	1	16.7
+MAJ	0083	Lopunny Dudunsparce	Mega Excadrill	8	1	6	1	16.7
+MAJ	0083	Lopunny Dudunsparce	Lucario Hariyama	7	0	5	2	9.5
+MAJ	0083	Lopunny Dudunsparce	Crustle	6	3	0	3	66.7
+MAJ	0083	Lopunny Dudunsparce	Cynthia's Garchomp	5	0	5	0	0.0
+MAJ	0083	Lopunny Dudunsparce	Other	4	1	2	1	33.3
+MAJ	0083	Lopunny Dudunsparce	Mega Venusaur	4	3	1	0	75.0
+MAJ	0083	Lopunny Dudunsparce	Ethan's Typhlosion	4	3	1	0	75.0
+MAJ	0083	Lopunny Dudunsparce	Festival Lead	3	0	3	0	0.0
+MAJ	0083	Lopunny Dudunsparce	Alakazam Dusknoir	3	2	1	0	66.7
+MAJ	0083	Lopunny Dudunsparce	Sharpedo Toxtricity	3	1	2	0	33.3
+MAJ	0083	Lopunny Dudunsparce	Raging Bolt Ogerpon	2	0	2	0	0.0
+MAJ	0083	Lopunny Dudunsparce	Grimmsnarl Froslass	2	0	1	1	16.7
+MAJ	0083	Lopunny Dudunsparce	Rocket's Mewtwo	2	0	1	1	16.7
+MAJ	0083	Lopunny Dudunsparce	Mega Froslass	1	0	0	1	33.3
+MAJ	0083	Lopunny Dudunsparce	Mega Chandelure	1	1	0	0	100.0
+MAJ	0083	Lopunny Dudunsparce	Starmie Froslass	1	0	1	0	0.0
+MAJ	0083	Lopunny Dudunsparce	Mega Charizard X	1	1	0	0	100.0
+MAJ	0083	Lopunny Dudunsparce	Lopunny Dusknoir	1	0	1	0	0.0
+MAJ	0083	Lopunny Dudunsparce	Okidogi Barbaracle	1	0	1	0	0.0
+MAJ	0083	Lopunny Dudunsparce	Rocket's Honchkrow	1	0	1	0	0.0
+MAJ	0083	Lopunny Dudunsparce	Mega Greninja	1	1	0	0	100.0
+MAJ	0083	Lopunny Dudunsparce	Greninja	1	1	0	0	100.0
+MAJ	0083	Lopunny Dudunsparce	Seaking Festival Lead	1	0	1	0	0.0
+MAJ	0083	Lopunny Dudunsparce	Talonflame Dusknoir	1	0	1	0	0.0
+MAJ	0083	Lopunny Dudunsparce	Ogerpon Meganium Arboliva	1	1	0	0	100.0
+MAJ	0083	Lopunny Dudunsparce	Sinistcha Ogerpon	1	1	0	0	100.0
+MAJ	0083	Lopunny Dudunsparce	Yanmega	1	0	1	0	0.0
+MAJ	0083	Lopunny Dudunsparce	Dragapult Dusknoir	1	1	0	0	100.0
+MAJ	0083	Lopunny Dudunsparce	Dragapult Froslass	1	1	0	0	100.0
+CHECK	0083	Lopunny Dusknoir	32	23	8
+MAJ	0083	Lopunny Dusknoir	Dragapult	14	7	3	4	59.5
+MAJ	0083	Lopunny Dusknoir	N's Zoroark	6	2	4	0	33.3
+MAJ	0083	Lopunny Dusknoir	Basic Box	6	2	3	1	38.9
+MAJ	0083	Lopunny Dusknoir	Crustle	5	5	0	0	100.0
+MAJ	0083	Lopunny Dusknoir	Slowking	4	3	1	0	75.0
+MAJ	0083	Lopunny Dusknoir	Mega Excadrill	3	1	2	0	33.3
+MAJ	0083	Lopunny Dusknoir	Dhelmise	3	1	1	1	44.4
+MAJ	0083	Lopunny Dusknoir	Alakazam Dudunsparce	3	2	1	0	66.7
+MAJ	0083	Lopunny Dusknoir	Ogerpon Meganium Hydrapple	3	1	2	0	33.3
+MAJ	0083	Lopunny Dusknoir	Talonflame Dusknoir	2	0	1	1	16.7
+MAJ	0083	Lopunny Dusknoir	Ethan's Typhlosion	2	2	0	0	100.0
+MAJ	0083	Lopunny Dusknoir	Mew Box	1	1	0	0	100.0
+MAJ	0083	Lopunny Dusknoir	Alakazam Dusknoir	1	1	0	0	100.0
+MAJ	0083	Lopunny Dusknoir	Joltik Box	1	0	1	0	0.0
+MAJ	0083	Lopunny Dusknoir	Greninja	1	0	1	0	0.0
+MAJ	0083	Lopunny Dusknoir	Grimmsnarl Froslass	1	1	0	0	100.0
+MAJ	0083	Lopunny Dusknoir	Lopunny Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Lopunny Dusknoir	Ursaluna Lunatone	1	1	0	0	100.0
+MAJ	0083	Lopunny Dusknoir	Festival Lead	1	0	1	0	0.0
+MAJ	0083	Lopunny Dusknoir	Other	1	0	0	1	33.3
+MAJ	0083	Lopunny Dusknoir	Mega Starmie	1	1	0	0	100.0
+MAJ	0083	Lopunny Dusknoir	Dragapult Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Lopunny Dusknoir	Dragapult Dusknoir	1	0	1	0	0.0
+CHECK	0083	Lucario Hariyama	235	256	69
+MAJ	0083	Lucario Hariyama	Dragapult	110	43	52	15	43.6
+MAJ	0083	Lucario Hariyama	Basic Box	63	20	39	4	33.9
+MAJ	0083	Lucario Hariyama	Slowking	48	18	28	2	38.9
+MAJ	0083	Lucario Hariyama	N's Zoroark	34	22	12	0	64.7
+MAJ	0083	Lucario Hariyama	Ogerpon Meganium Hydrapple	33	15	14	4	49.5
+MAJ	0083	Lucario Hariyama	Mega Excadrill	25	12	7	6	56.0
+MAJ	0083	Lucario Hariyama	Mega Rayquaza	25	15	9	1	61.3
+MAJ	0083	Lucario Hariyama	Dragapult Blaziken	22	5	10	7	33.3
+MAJ	0083	Lucario Hariyama	Crustle	21	15	4	2	74.6
+MAJ	0083	Lucario Hariyama	Dragapult Dudunsparce	16	5	6	5	41.7
+MAJ	0083	Lucario Hariyama	Dhelmise	14	0	12	2	4.8
+MAJ	0083	Lucario Hariyama	Alakazam Dudunsparce	14	4	7	3	35.7
+MAJ	0083	Lucario Hariyama	Rocket's Honchkrow	12	3	7	2	30.6
+MAJ	0083	Lucario Hariyama	Dragapult Dusknoir	11	6	5	0	54.5
+MAJ	0083	Lucario Hariyama	Festival Lead	8	2	6	0	25.0
+MAJ	0083	Lucario Hariyama	Talonflame Dusknoir	8	3	5	0	37.5
+MAJ	0083	Lucario Hariyama	Sharpedo Toxtricity	7	3	2	2	52.4
+MAJ	0083	Lucario Hariyama	Lopunny Dudunsparce	7	5	0	2	81.0
+MAJ	0083	Lucario Hariyama	Mega Venusaur	6	4	2	0	66.7
+MAJ	0083	Lucario Hariyama	Ethan's Typhlosion	5	4	1	0	80.0
+MAJ	0083	Lucario Hariyama	Rocket's Mewtwo	4	2	2	0	50.0
+MAJ	0083	Lucario Hariyama	Beedrill	4	1	2	1	33.3
+MAJ	0083	Lucario Hariyama	Greninja	4	3	0	1	83.3
+MAJ	0083	Lucario Hariyama	Mega Lucario	4	3	1	0	75.0
+MAJ	0083	Lucario Hariyama	Ogerpon Meganium Arboliva	4	2	2	0	50.0
+MAJ	0083	Lucario Hariyama	Mega Greninja	3	2	1	0	66.7
+MAJ	0083	Lucario Hariyama	Grimmsnarl Froslass	2	0	2	0	0.0
+MAJ	0083	Lucario Hariyama	Seaking Festival Lead	2	1	1	0	50.0
+MAJ	0083	Lucario Hariyama	Yanmega	2	2	0	0	100.0
+MAJ	0083	Lucario Hariyama	Ursaluna Lunatone	2	0	0	2	33.3
+MAJ	0083	Lucario Hariyama	Mew Box	2	1	1	0	50.0
+MAJ	0083	Lucario Hariyama	Tera Box	2	0	2	0	0.0
+MAJ	0083	Lucario Hariyama	Mega Starmie	2	0	2	0	0.0
+MAJ	0083	Lucario Hariyama	Other	2	1	1	0	50.0
+MAJ	0083	Lucario Hariyama	Archaludon	1	1	0	0	100.0
+MAJ	0083	Lucario Hariyama	Hydrapple Ogerpon	1	1	0	0	100.0
+MAJ	0083	Lucario Hariyama	Mega Charizard Y	1	1	0	0	100.0
+MAJ	0083	Lucario Hariyama	Toxtricity Box	1	0	0	1	33.3
+MAJ	0083	Lucario Hariyama	Kangaskhan Bouffalant	1	1	0	0	100.0
+MAJ	0083	Lucario Hariyama	Sinistcha Ogerpon	1	1	0	0	100.0
+MAJ	0083	Lucario Hariyama	Gengar	1	1	0	0	100.0
+MAJ	0083	Lucario Hariyama	Okidogi Barbaracle	1	0	0	1	33.3
+MAJ	0083	Lucario Hariyama	Cinccino	1	0	0	1	33.3
+MAJ	0083	Lucario Hariyama	Mega Golisopod	1	0	1	0	0.0
+MAJ	0083	Lucario Hariyama	Raging Bolt Ogerpon	1	0	1	0	0.0
+MAJ	0083	Lucario Hariyama	Mega Dragonite	1	1	0	0	100.0
+MAJ	0083	Lucario Hariyama	Steven's Metagross	1	1	0	0	100.0
+MAJ	0083	Lucario Hariyama	Mega Darkrai	1	0	1	0	0.0
+MAJ	0083	Lucario Hariyama	Joltik Box	1	0	1	0	0.0
+MAJ	0083	Lucario Hariyama	Hop's Trevenant	1	0	1	0	0.0
+MAJ	0083	Lucario Hariyama	Toucannon	1	0	1	0	0.0
+MAJ	0083	Lucario Hariyama	Starmie Froslass	1	0	0	1	33.3
+MAJ	0083	Lucario Hariyama	Mega Charizard X	1	1	0	0	100.0
+MAJ	0083	Lucario Hariyama	Clefairy Ogerpon	1	0	1	0	0.0
+MAJ	0083	Lucario Hariyama	Dragapult Froslass	1	0	1	0	0.0
+MAJ	0083	Lucario Hariyama	Cynthia's Garchomp	1	0	0	1	33.3
+CHECK	0083	Manectric Eelektrik	14	23	8
+MAJ	0083	Manectric Eelektrik	Dragapult	9	2	6	1	25.9
+MAJ	0083	Manectric Eelektrik	Alakazam Dudunsparce	3	0	3	0	0.0
+MAJ	0083	Manectric Eelektrik	Slowking	3	1	2	0	33.3
+MAJ	0083	Manectric Eelektrik	Dragapult Dudunsparce	3	1	2	0	33.3
+MAJ	0083	Manectric Eelektrik	Basic Box	2	1	0	1	66.7
+MAJ	0083	Manectric Eelektrik	Greninja	2	0	1	1	16.7
+MAJ	0083	Manectric Eelektrik	Mega Excadrill	2	0	0	2	33.3
+MAJ	0083	Manectric Eelektrik	Dhelmise	2	1	0	1	66.7
+MAJ	0083	Manectric Eelektrik	Ogerpon Meganium Hydrapple	2	1	1	0	50.0
+MAJ	0083	Manectric Eelektrik	Festival Lead	2	1	1	0	50.0
+MAJ	0083	Manectric Eelektrik	Froslass Munkidori	1	0	1	0	0.0
+MAJ	0083	Manectric Eelektrik	Talonflame Dusknoir	1	1	0	0	100.0
+MAJ	0083	Manectric Eelektrik	Beedrill	1	1	0	0	100.0
+MAJ	0083	Manectric Eelektrik	Dragapult Blaziken	1	0	1	0	0.0
+MAJ	0083	Manectric Eelektrik	Mega Rayquaza	1	0	0	1	33.3
+MAJ	0083	Manectric Eelektrik	Dragapult Dusknoir	1	0	1	0	0.0
+MAJ	0083	Manectric Eelektrik	Toxtricity Box	1	0	1	0	0.0
+MAJ	0083	Manectric Eelektrik	N's Zoroark	1	1	0	0	100.0
+MAJ	0083	Manectric Eelektrik	Mew Box	1	1	0	0	100.0
+MAJ	0083	Manectric Eelektrik	Crustle	1	0	1	0	0.0
+MAJ	0083	Manectric Eelektrik	Cynthia's Garchomp	1	1	0	0	100.0
+MAJ	0083	Manectric Eelektrik	Mega Charizard Y	1	0	1	0	0.0
+MAJ	0083	Manectric Eelektrik	Cinccino	1	0	0	1	33.3
+MAJ	0083	Manectric Eelektrik	Raging Bolt Ogerpon	1	1	0	0	100.0
+CHECK	0083	Marnie's Grimmsnarl	1	3	0
+MAJ	0083	Marnie's Grimmsnarl	N's Zoroark	1	0	1	0	0.0
+MAJ	0083	Marnie's Grimmsnarl	Mega Charizard X	1	1	0	0	100.0
+MAJ	0083	Marnie's Grimmsnarl	Dragapult	1	0	1	0	0.0
+MAJ	0083	Marnie's Grimmsnarl	Mega Venusaur	1	0	1	0	0.0
+CHECK	0083	Mega Absol Box	5	7	3
+MAJ	0083	Mega Absol Box	Mega Rayquaza	3	2	1	0	66.7
+MAJ	0083	Mega Absol Box	Basic Box	2	0	1	1	16.7
+MAJ	0083	Mega Absol Box	N's Zoroark	2	0	2	0	0.0
+MAJ	0083	Mega Absol Box	Dragapult	2	0	2	0	0.0
+MAJ	0083	Mega Absol Box	Mega Venusaur	1	0	1	0	0.0
+MAJ	0083	Mega Absol Box	Ethan's Typhlosion	1	1	0	0	100.0
+MAJ	0083	Mega Absol Box	Mew Box	1	1	0	0	100.0
+MAJ	0083	Mega Absol Box	Slowking	1	0	0	1	33.3
+MAJ	0083	Mega Absol Box	Talonflame Dusknoir	1	0	0	1	33.3
+MAJ	0083	Mega Absol Box	Froslass Munkidori	1	1	0	0	100.0
+CHECK	0083	Absol Audino	4	11	1
+MAJ	0083	Absol Audino	Dragapult	3	1	2	0	33.3
+MAJ	0083	Absol Audino	Slowking	2	0	2	0	0.0
+MAJ	0083	Absol Audino	N's Zoroark	2	0	2	0	0.0
+MAJ	0083	Absol Audino	Mega Lucario	2	1	1	0	50.0
+MAJ	0083	Absol Audino	Rocket's Honchkrow	1	0	1	0	0.0
+MAJ	0083	Absol Audino	Ethan's Typhlosion	1	0	1	0	0.0
+MAJ	0083	Absol Audino	Basic Box	1	0	1	0	0.0
+MAJ	0083	Absol Audino	Cynthia's Garchomp	1	0	0	1	33.3
+MAJ	0083	Absol Audino	Raging Bolt Ogerpon	1	1	0	0	100.0
+MAJ	0083	Absol Audino	Mega Rayquaza	1	0	1	0	0.0
+MAJ	0083	Absol Audino	Mega Excadrill	1	1	0	0	100.0
+CHECK	0083	Mega Camerupt	2	5	1
+MAJ	0083	Mega Camerupt	Dragapult	3	1	2	0	33.3
+MAJ	0083	Mega Camerupt	Toucannon	1	1	0	0	100.0
+MAJ	0083	Mega Camerupt	Ogerpon Meganium Hydrapple	1	0	1	0	0.0
+MAJ	0083	Mega Camerupt	Mega Rayquaza	1	0	0	1	33.3
+MAJ	0083	Mega Camerupt	Dragapult Blaziken	1	0	1	0	0.0
+MAJ	0083	Mega Camerupt	Festival Lead	1	0	1	0	0.0
+CHECK	0083	Mega Chandelure	4	7	1
+MAJ	0083	Mega Chandelure	Dragapult	3	2	1	0	66.7
+MAJ	0083	Mega Chandelure	Dhelmise	2	1	1	0	50.0
+MAJ	0083	Mega Chandelure	Festival Lead	2	0	2	0	0.0
+MAJ	0083	Mega Chandelure	Other	1	0	0	1	33.3
+MAJ	0083	Mega Chandelure	Basic Box	1	0	1	0	0.0
+MAJ	0083	Mega Chandelure	Lopunny Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Mega Chandelure	Cynthia's Garchomp	1	0	1	0	0.0
+MAJ	0083	Mega Chandelure	Ogerpon Meganium Hydrapple	1	1	0	0	100.0
+CHECK	0083	Mega Charizard X	9	22	2
+MAJ	0083	Mega Charizard X	Dragapult	10	4	6	0	40.0
+MAJ	0083	Mega Charizard X	Basic Box	4	1	1	2	41.7
+MAJ	0083	Mega Charizard X	Mega Rayquaza	3	2	1	0	66.7
+MAJ	0083	Mega Charizard X	Dragapult Dudunsparce	2	0	2	0	0.0
+MAJ	0083	Mega Charizard X	Ogerpon Meganium Hydrapple	2	0	2	0	0.0
+MAJ	0083	Mega Charizard X	Talonflame Dusknoir	1	0	1	0	0.0
+MAJ	0083	Mega Charizard X	Dragapult Blaziken	1	0	1	0	0.0
+MAJ	0083	Mega Charizard X	Marnie's Grimmsnarl	1	0	1	0	0.0
+MAJ	0083	Mega Charizard X	Rocket's Honchkrow	1	0	1	0	0.0
+MAJ	0083	Mega Charizard X	Dhelmise	1	1	0	0	100.0
+MAJ	0083	Mega Charizard X	Festival Lead	1	0	1	0	0.0
+MAJ	0083	Mega Charizard X	Lopunny Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Mega Charizard X	Other	1	0	1	0	0.0
+MAJ	0083	Mega Charizard X	Greninja	1	0	1	0	0.0
+MAJ	0083	Mega Charizard X	Slowking	1	0	1	0	0.0
+MAJ	0083	Mega Charizard X	Rocket's Mewtwo	1	1	0	0	100.0
+MAJ	0083	Mega Charizard X	Lucario Hariyama	1	0	1	0	0.0
+CHECK	0083	Mega Charizard Y	19	32	3
+MAJ	0083	Mega Charizard Y	Dragapult	11	2	9	0	18.2
+MAJ	0083	Mega Charizard Y	Mega Rayquaza	4	2	2	0	50.0
+MAJ	0083	Mega Charizard Y	Ogerpon Meganium Hydrapple	4	0	4	0	0.0
+MAJ	0083	Mega Charizard Y	Basic Box	4	2	2	0	50.0
+MAJ	0083	Mega Charizard Y	Rocket's Honchkrow	2	0	1	1	16.7
+MAJ	0083	Mega Charizard Y	Dhelmise	2	1	1	0	50.0
+MAJ	0083	Mega Charizard Y	Mega Excadrill	2	1	1	0	50.0
+MAJ	0083	Mega Charizard Y	Dragapult Dudunsparce	2	0	2	0	0.0
+MAJ	0083	Mega Charizard Y	Cynthia's Garchomp	2	0	2	0	0.0
+MAJ	0083	Mega Charizard Y	Dragapult Blaziken	2	1	0	1	66.7
+MAJ	0083	Mega Charizard Y	Slowking	2	1	1	0	50.0
+MAJ	0083	Mega Charizard Y	Other	1	1	0	0	100.0
+MAJ	0083	Mega Charizard Y	N's Zoroark	1	1	0	0	100.0
+MAJ	0083	Mega Charizard Y	Okidogi Barbaracle	1	0	1	0	0.0
+MAJ	0083	Mega Charizard Y	Lucario Hariyama	1	0	1	0	0.0
+MAJ	0083	Mega Charizard Y	Alakazam Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Mega Charizard Y	Hop's Trevenant	1	1	0	0	100.0
+MAJ	0083	Mega Charizard Y	Doublade	1	1	0	0	100.0
+MAJ	0083	Mega Charizard Y	Ethan's Typhlosion	1	0	1	0	0.0
+MAJ	0083	Mega Charizard Y	Mega Lucario	1	0	1	0	0.0
+MAJ	0083	Mega Charizard Y	Greninja	1	0	1	0	0.0
+MAJ	0083	Mega Charizard Y	Rocket's Spidops	1	0	0	1	33.3
+MAJ	0083	Mega Charizard Y	Manectric Eelektrik	1	1	0	0	100.0
+MAJ	0083	Mega Charizard Y	Rocket's Mewtwo	1	1	0	0	100.0
+MAJ	0083	Mega Charizard Y	Cinccino	1	1	0	0	100.0
+MAJ	0083	Mega Charizard Y	Sharpedo Toxtricity	1	0	1	0	0.0
+CHECK	0083	Mega Darkrai	3	4	1
+MAJ	0083	Mega Darkrai	Dragapult	1	0	1	0	0.0
+MAJ	0083	Mega Darkrai	N's Zoroark	1	0	1	0	0.0
+MAJ	0083	Mega Darkrai	Dhelmise	1	1	0	0	100.0
+MAJ	0083	Mega Darkrai	Lucario Hariyama	1	1	0	0	100.0
+MAJ	0083	Mega Darkrai	Festival Lead	1	0	1	0	0.0
+MAJ	0083	Mega Darkrai	Slowking	1	0	1	0	0.0
+MAJ	0083	Mega Darkrai	Seaking Festival Lead	1	0	0	1	33.3
+MAJ	0083	Mega Darkrai	Alakazam Dusknoir	1	1	0	0	100.0
+CHECK	0083	Mega Dragonite	0	5	2
+MAJ	0083	Mega Dragonite	Slowking	1	0	1	0	0.0
+MAJ	0083	Mega Dragonite	Alakazam Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Mega Dragonite	Mega Rayquaza	1	0	1	0	0.0
+MAJ	0083	Mega Dragonite	Mega Excadrill	1	0	0	1	33.3
+MAJ	0083	Mega Dragonite	Lucario Hariyama	1	0	1	0	0.0
+MAJ	0083	Mega Dragonite	Yanmega	1	0	1	0	0.0
+MAJ	0083	Mega Dragonite	Dragapult	1	0	0	1	33.3
+CHECK	0083	Mega Excadrill	516	481	147
+MAJ	0083	Mega Excadrill	Dragapult	248	115	99	34	50.9
+MAJ	0083	Mega Excadrill	Basic Box	119	63	47	9	55.5
+MAJ	0083	Mega Excadrill	Ogerpon Meganium Hydrapple	74	22	48	4	31.5
+MAJ	0083	Mega Excadrill	Slowking	67	28	27	12	47.8
+MAJ	0083	Mega Excadrill	N's Zoroark	60	30	25	5	52.8
+MAJ	0083	Mega Excadrill	Alakazam Dudunsparce	49	17	23	9	40.8
+MAJ	0083	Mega Excadrill	Dragapult Blaziken	40	9	24	7	28.3
+MAJ	0083	Mega Excadrill	Crustle	39	29	5	5	78.6
+MAJ	0083	Mega Excadrill	Mega Rayquaza	35	20	13	2	59.0
+MAJ	0083	Mega Excadrill	Dragapult Dudunsparce	34	20	9	5	63.7
+MAJ	0083	Mega Excadrill	Dhelmise	32	17	7	8	61.5
+MAJ	0083	Mega Excadrill	Lucario Hariyama	25	7	12	6	36.0
+MAJ	0083	Mega Excadrill	Dragapult Dusknoir	23	12	8	3	56.5
+MAJ	0083	Mega Excadrill	Rocket's Honchkrow	22	7	13	2	34.8
+MAJ	0083	Mega Excadrill	Talonflame Dusknoir	17	8	9	0	47.1
+MAJ	0083	Mega Excadrill	Festival Lead	16	5	7	4	39.6
+MAJ	0083	Mega Excadrill	Ethan's Typhlosion	16	1	14	1	8.3
+MAJ	0083	Mega Excadrill	Cynthia's Garchomp	13	4	9	0	30.8
+MAJ	0083	Mega Excadrill	Sharpedo Toxtricity	12	8	4	0	66.7
+MAJ	0083	Mega Excadrill	Mega Greninja	10	8	2	0	80.0
+MAJ	0083	Mega Excadrill	Alakazam Dusknoir	9	1	7	1	14.8
+MAJ	0083	Mega Excadrill	Lopunny Dudunsparce	8	6	1	1	79.2
+MAJ	0083	Mega Excadrill	Mega Lucario	8	0	5	3	12.5
+MAJ	0083	Mega Excadrill	Mega Venusaur	7	1	6	0	14.3
+MAJ	0083	Mega Excadrill	Rocket's Mewtwo	7	6	0	1	90.5
+MAJ	0083	Mega Excadrill	Ogerpon Meganium Arboliva	7	0	6	1	4.8
+MAJ	0083	Mega Excadrill	Mew Box	7	4	3	0	57.1
+MAJ	0083	Mega Excadrill	Other	6	4	1	1	72.2
+MAJ	0083	Mega Excadrill	Hop's Trevenant	6	2	2	2	44.4
+MAJ	0083	Mega Excadrill	Mega Starmie	5	4	1	0	80.0
+MAJ	0083	Mega Excadrill	Greninja	5	3	1	1	66.7
+MAJ	0083	Mega Excadrill	Grimmsnarl Froslass	5	2	2	1	46.7
+MAJ	0083	Mega Excadrill	Beedrill	5	3	2	0	60.0
+MAJ	0083	Mega Excadrill	Raging Bolt Ogerpon	4	2	1	1	58.3
+MAJ	0083	Mega Excadrill	Lopunny Dusknoir	3	2	1	0	66.7
+MAJ	0083	Mega Excadrill	Toucannon	3	1	1	1	44.4
+MAJ	0083	Mega Excadrill	Seaking Festival Lead	2	0	2	0	0.0
+MAJ	0083	Mega Excadrill	Manectric Eelektrik	2	0	0	2	33.3
+MAJ	0083	Mega Excadrill	Mega Charizard Y	2	1	1	0	50.0
+MAJ	0083	Mega Excadrill	Ceruledge	2	1	0	1	66.7
+MAJ	0083	Mega Excadrill	Flareon Noctowl	2	0	1	1	16.7
+MAJ	0083	Mega Excadrill	Starmie Froslass	2	2	0	0	100.0
+MAJ	0083	Mega Excadrill	Mega Froslass	2	2	0	0	100.0
+MAJ	0083	Mega Excadrill	Cinccino	2	1	0	1	66.7
+MAJ	0083	Mega Excadrill	Kangaskhan Bouffalant	1	1	0	0	100.0
+MAJ	0083	Mega Excadrill	Mega Zygarde	1	1	0	0	100.0
+MAJ	0083	Mega Excadrill	Steven's Metagross	1	1	0	0	100.0
+MAJ	0083	Mega Excadrill	Joltik Box	1	0	1	0	0.0
+MAJ	0083	Mega Excadrill	Mega Dragonite	1	0	0	1	33.3
+MAJ	0083	Mega Excadrill	Eelektrik	1	1	0	0	100.0
+MAJ	0083	Mega Excadrill	Raging Bolt Bellibolt	1	1	0	0	100.0
+MAJ	0083	Mega Excadrill	Misty's Gyarados	1	0	0	1	33.3
+MAJ	0083	Mega Excadrill	Ethan's Magcargo	1	1	0	0	100.0
+MAJ	0083	Mega Excadrill	Okidogi Barbaracle	1	0	1	0	0.0
+MAJ	0083	Mega Excadrill	Hop's Zacian	1	0	1	0	0.0
+MAJ	0083	Mega Excadrill	Igglybuff	1	0	1	0	0.0
+MAJ	0083	Mega Excadrill	Azumarill	1	0	1	0	0.0
+MAJ	0083	Mega Excadrill	Absol Audino	1	0	1	0	0.0
+MAJ	0083	Mega Excadrill	Doublade	1	1	0	0	100.0
+CHECK	0083	Mega Feraligatr	0	4	0
+MAJ	0083	Mega Feraligatr	Slowking	1	0	1	0	0.0
+MAJ	0083	Mega Feraligatr	N's Zoroark	1	0	1	0	0.0
+MAJ	0083	Mega Feraligatr	Dragapult	1	0	1	0	0.0
+MAJ	0083	Mega Feraligatr	Ogerpon Meganium Hydrapple	1	0	1	0	0.0
+CHECK	0083	Froslass Dudunsparce	1	5	1
+MAJ	0083	Froslass Dudunsparce	Dhelmise	1	0	1	0	0.0
+MAJ	0083	Froslass Dudunsparce	N's Zoroark	1	0	0	1	33.3
+MAJ	0083	Froslass Dudunsparce	Crustle	1	1	0	0	100.0
+MAJ	0083	Froslass Dudunsparce	Dragapult Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Froslass Dudunsparce	Slowking	1	0	1	0	0.0
+MAJ	0083	Froslass Dudunsparce	Dragapult	1	0	1	0	0.0
+MAJ	0083	Froslass Dudunsparce	Mega Froslass	1	0	1	0	0.0
+CHECK	0083	Mega Froslass	2	4	1
+MAJ	0083	Mega Froslass	Dragapult	2	0	2	0	0.0
+MAJ	0083	Mega Froslass	Mega Excadrill	2	0	2	0	0.0
+MAJ	0083	Mega Froslass	Lopunny Dudunsparce	1	0	0	1	33.3
+MAJ	0083	Mega Froslass	N's Zoroark	1	1	0	0	100.0
+MAJ	0083	Mega Froslass	Froslass Dudunsparce	1	1	0	0	100.0
+CHECK	0083	Mega Golisopod	11	16	4
+MAJ	0083	Mega Golisopod	Dragapult	5	0	5	0	0.0
+MAJ	0083	Mega Golisopod	N's Zoroark	4	4	0	0	100.0
+MAJ	0083	Mega Golisopod	Ogerpon Meganium Hydrapple	4	0	2	2	16.7
+MAJ	0083	Mega Golisopod	Slowking	2	0	2	0	0.0
+MAJ	0083	Mega Golisopod	Rocket's Mewtwo	2	1	1	0	50.0
+MAJ	0083	Mega Golisopod	Basic Box	2	0	1	1	16.7
+MAJ	0083	Mega Golisopod	Dhelmise	2	2	0	0	100.0
+MAJ	0083	Mega Golisopod	Dragapult Dusknoir	2	1	1	0	50.0
+MAJ	0083	Mega Golisopod	Sharpedo Toxtricity	1	1	0	0	100.0
+MAJ	0083	Mega Golisopod	Lucario Hariyama	1	1	0	0	100.0
+MAJ	0083	Mega Golisopod	Ethan's Typhlosion	1	0	1	0	0.0
+MAJ	0083	Mega Golisopod	Dragapult Dudunsparce	1	0	0	1	33.3
+MAJ	0083	Mega Golisopod	Festival Lead	1	1	0	0	100.0
+MAJ	0083	Mega Golisopod	Dragapult Blaziken	1	0	1	0	0.0
+MAJ	0083	Mega Golisopod	Talonflame Dusknoir	1	0	1	0	0.0
+CHECK	0083	Mega Greninja	46	67	22
+MAJ	0083	Mega Greninja	Dragapult	27	9	10	8	43.2
+MAJ	0083	Mega Greninja	Slowking	10	3	6	1	33.3
+MAJ	0083	Mega Greninja	Mega Excadrill	10	2	8	0	20.0
+MAJ	0083	Mega Greninja	Basic Box	9	4	4	1	48.1
+MAJ	0083	Mega Greninja	Dhelmise	8	4	2	2	58.3
+MAJ	0083	Mega Greninja	Dragapult Blaziken	8	1	3	4	29.2
+MAJ	0083	Mega Greninja	Alakazam Dudunsparce	7	4	3	0	57.1
+MAJ	0083	Mega Greninja	N's Zoroark	6	3	3	0	50.0
+MAJ	0083	Mega Greninja	Mega Rayquaza	5	3	2	0	60.0
+MAJ	0083	Mega Greninja	Rocket's Honchkrow	4	0	3	1	8.3
+MAJ	0083	Mega Greninja	Ogerpon Meganium Hydrapple	4	0	3	1	8.3
+MAJ	0083	Mega Greninja	Cynthia's Garchomp	4	1	1	2	41.7
+MAJ	0083	Mega Greninja	Lucario Hariyama	3	1	2	0	33.3
+MAJ	0083	Mega Greninja	Mega Venusaur	3	0	3	0	0.0
+MAJ	0083	Mega Greninja	Festival Lead	3	3	0	0	100.0
+MAJ	0083	Mega Greninja	Other	3	2	1	0	66.7
+MAJ	0083	Mega Greninja	Crustle	3	1	2	0	33.3
+MAJ	0083	Mega Greninja	Dragapult Dudunsparce	2	0	2	0	0.0
+MAJ	0083	Mega Greninja	Dragapult Dusknoir	2	1	1	0	50.0
+MAJ	0083	Mega Greninja	Yanmega	2	1	1	0	50.0
+MAJ	0083	Mega Greninja	Talonflame Dusknoir	2	0	2	0	0.0
+MAJ	0083	Mega Greninja	Ethan's Typhlosion	2	1	1	0	50.0
+MAJ	0083	Mega Greninja	Cinccino	1	0	0	1	33.3
+MAJ	0083	Mega Greninja	Azumarill	1	0	1	0	0.0
+MAJ	0083	Mega Greninja	Okidogi Barbaracle	1	1	0	0	100.0
+MAJ	0083	Mega Greninja	Lopunny Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Mega Greninja	Raging Bolt Ogerpon	1	0	1	0	0.0
+MAJ	0083	Mega Greninja	Metagross	1	0	0	1	33.3
+MAJ	0083	Mega Greninja	Mega Lucario	1	0	1	0	0.0
+MAJ	0083	Mega Greninja	Rocket's Mewtwo	1	1	0	0	100.0
+CHECK	0083	Mega Lucario	63	89	20
+MAJ	0083	Mega Lucario	Dragapult	31	8	20	3	29.0
+MAJ	0083	Mega Lucario	N's Zoroark	15	6	7	2	44.4
+MAJ	0083	Mega Lucario	Basic Box	13	2	10	1	17.9
+MAJ	0083	Mega Lucario	Slowking	11	1	10	0	9.1
+MAJ	0083	Mega Lucario	Alakazam Dudunsparce	11	3	7	1	30.3
+MAJ	0083	Mega Lucario	Mega Rayquaza	9	5	4	0	55.6
+MAJ	0083	Mega Lucario	Mega Excadrill	8	5	0	3	75.0
+MAJ	0083	Mega Lucario	Ogerpon Meganium Hydrapple	8	5	3	0	62.5
+MAJ	0083	Mega Lucario	Dragapult Dudunsparce	5	0	4	1	6.7
+MAJ	0083	Mega Lucario	Dhelmise	5	0	5	0	0.0
+MAJ	0083	Mega Lucario	Dragapult Blaziken	5	2	1	2	53.3
+MAJ	0083	Mega Lucario	Rocket's Honchkrow	5	2	1	2	53.3
+MAJ	0083	Mega Lucario	Festival Lead	4	3	0	1	83.3
+MAJ	0083	Mega Lucario	Lucario Hariyama	4	1	3	0	25.0
+MAJ	0083	Mega Lucario	Cynthia's Garchomp	3	3	0	0	100.0
+MAJ	0083	Mega Lucario	Dragapult Dusknoir	3	1	2	0	33.3
+MAJ	0083	Mega Lucario	Beedrill	3	2	1	0	66.7
+MAJ	0083	Mega Lucario	Seaking Festival Lead	3	1	2	0	33.3
+MAJ	0083	Mega Lucario	Crustle	3	2	1	0	66.7
+MAJ	0083	Mega Lucario	Other	2	1	1	0	50.0
+MAJ	0083	Mega Lucario	Rocket's Mewtwo	2	2	0	0	100.0
+MAJ	0083	Mega Lucario	Alakazam Dusknoir	2	1	1	0	50.0
+MAJ	0083	Mega Lucario	Mega Venusaur	2	1	0	1	66.7
+MAJ	0083	Mega Lucario	Absol Audino	2	1	1	0	50.0
+MAJ	0083	Mega Lucario	Toucannon	1	0	1	0	0.0
+MAJ	0083	Mega Lucario	Steven's Metagross	1	0	0	1	33.3
+MAJ	0083	Mega Lucario	Greninja	1	0	0	1	33.3
+MAJ	0083	Mega Lucario	Raging Bolt Ogerpon	1	1	0	0	100.0
+MAJ	0083	Mega Lucario	Talonflame Dusknoir	1	0	1	0	0.0
+MAJ	0083	Mega Lucario	Greninja Blaziken	1	1	0	0	100.0
+MAJ	0083	Mega Lucario	Joltik Box	1	0	1	0	0.0
+MAJ	0083	Mega Lucario	Mega Charizard Y	1	1	0	0	100.0
+MAJ	0083	Mega Lucario	Sharpedo Toxtricity	1	0	1	0	0.0
+MAJ	0083	Mega Lucario	Starmie Froslass	1	1	0	0	100.0
+MAJ	0083	Mega Lucario	Ethan's Typhlosion	1	0	1	0	0.0
+MAJ	0083	Mega Lucario	Mega Greninja	1	1	0	0	100.0
+MAJ	0083	Mega Lucario	Ursaluna Lunatone	1	0	0	1	33.3
+CHECK	0083	Mega Rayquaza	319	394	77
+MAJ	0083	Mega Rayquaza	Dragapult	161	56	80	25	40.0
+MAJ	0083	Mega Rayquaza	Basic Box	73	33	37	3	46.6
+MAJ	0083	Mega Rayquaza	Slowking	62	34	23	5	57.5
+MAJ	0083	Mega Rayquaza	Ogerpon Meganium Hydrapple	45	14	29	2	32.6
+MAJ	0083	Mega Rayquaza	N's Zoroark	37	4	32	1	11.7
+MAJ	0083	Mega Rayquaza	Mega Excadrill	35	13	20	2	39.0
+MAJ	0083	Mega Rayquaza	Dhelmise	29	13	10	6	51.7
+MAJ	0083	Mega Rayquaza	Alakazam Dudunsparce	29	10	11	8	43.7
+MAJ	0083	Mega Rayquaza	Lucario Hariyama	25	9	15	1	37.3
+MAJ	0083	Mega Rayquaza	Dragapult Dudunsparce	20	9	9	2	48.3
+MAJ	0083	Mega Rayquaza	Crustle	19	12	6	1	64.9
+MAJ	0083	Mega Rayquaza	Dragapult Blaziken	18	11	5	2	64.8
+MAJ	0083	Mega Rayquaza	Festival Lead	16	7	9	0	43.8
+MAJ	0083	Mega Rayquaza	Sharpedo Toxtricity	15	2	11	2	17.8
+MAJ	0083	Mega Rayquaza	Dragapult Dusknoir	14	4	7	3	35.7
+MAJ	0083	Mega Rayquaza	Talonflame Dusknoir	14	5	7	2	40.5
+MAJ	0083	Mega Rayquaza	Ethan's Typhlosion	11	1	9	1	12.1
+MAJ	0083	Mega Rayquaza	Lopunny Dudunsparce	10	3	7	0	30.0
+MAJ	0083	Mega Rayquaza	Rocket's Honchkrow	10	4	6	0	40.0
+MAJ	0083	Mega Rayquaza	Mega Lucario	9	4	5	0	44.4
+MAJ	0083	Mega Rayquaza	Greninja	9	4	5	0	44.4
+MAJ	0083	Mega Rayquaza	Mega Venusaur	8	3	4	1	41.7
+MAJ	0083	Mega Rayquaza	Cynthia's Garchomp	8	6	2	0	75.0
+MAJ	0083	Mega Rayquaza	Rocket's Mewtwo	8	3	2	3	50.0
+MAJ	0083	Mega Rayquaza	Other	7	3	4	0	42.9
+MAJ	0083	Mega Rayquaza	Mega Greninja	5	2	3	0	40.0
+MAJ	0083	Mega Rayquaza	Seaking Festival Lead	5	3	2	0	60.0
+MAJ	0083	Mega Rayquaza	Beedrill	4	3	1	0	75.0
+MAJ	0083	Mega Rayquaza	Mega Charizard Y	4	2	2	0	50.0
+MAJ	0083	Mega Rayquaza	Mega Absol Box	3	1	2	0	33.3
+MAJ	0083	Mega Rayquaza	Dragapult Toucannon	3	3	0	0	100.0
+MAJ	0083	Mega Rayquaza	Mega Charizard X	3	1	2	0	33.3
+MAJ	0083	Mega Rayquaza	Hop's Trevenant	3	3	0	0	100.0
+MAJ	0083	Mega Rayquaza	Raging Bolt Ogerpon	3	2	1	0	66.7
+MAJ	0083	Mega Rayquaza	Cinccino	3	0	1	2	22.2
+MAJ	0083	Mega Rayquaza	Mega Starmie	3	1	2	0	33.3
+MAJ	0083	Mega Rayquaza	Miraidon	2	1	1	0	50.0
+MAJ	0083	Mega Rayquaza	Greninja Blaziken	2	1	0	1	66.7
+MAJ	0083	Mega Rayquaza	Misty's Gyarados	1	1	0	0	100.0
+MAJ	0083	Mega Rayquaza	Okidogi Barbaracle	1	1	0	0	100.0
+MAJ	0083	Mega Rayquaza	Palafin	1	0	1	0	0.0
+MAJ	0083	Mega Rayquaza	Manectric Eelektrik	1	0	0	1	33.3
+MAJ	0083	Mega Rayquaza	Toucannon	1	1	0	0	100.0
+MAJ	0083	Mega Rayquaza	Mega Camerupt	1	0	0	1	33.3
+MAJ	0083	Mega Rayquaza	Starmie Froslass	1	1	0	0	100.0
+MAJ	0083	Mega Rayquaza	Mega Dragonite	1	1	0	0	100.0
+MAJ	0083	Mega Rayquaza	Metagross	1	0	1	0	0.0
+MAJ	0083	Mega Rayquaza	Ogerpon Meganium Arboliva	1	1	0	0	100.0
+MAJ	0083	Mega Rayquaza	Kangaskhan Bouffalant	1	0	0	1	33.3
+MAJ	0083	Mega Rayquaza	Ursaluna Lunatone	1	1	0	0	100.0
+MAJ	0083	Mega Rayquaza	Starmie Dusknoir	1	0	1	0	0.0
+MAJ	0083	Mega Rayquaza	Absol Audino	1	1	0	0	100.0
+MAJ	0083	Mega Rayquaza	Toxtricity Box	1	1	0	0	100.0
+MAJ	0083	Mega Rayquaza	Grimmsnarl Froslass	1	1	0	0	100.0
+MAJ	0083	Mega Rayquaza	Alakazam Dusknoir	1	1	0	0	100.0
+CHECK	0083	Mega Starmie	28	45	3
+MAJ	0083	Mega Starmie	Dragapult	14	4	10	0	28.6
+MAJ	0083	Mega Starmie	Slowking	6	2	4	0	33.3
+MAJ	0083	Mega Starmie	Mega Excadrill	5	1	4	0	20.0
+MAJ	0083	Mega Starmie	N's Zoroark	5	0	3	2	13.3
+MAJ	0083	Mega Starmie	Festival Lead	4	2	1	1	58.3
+MAJ	0083	Mega Starmie	Dhelmise	4	3	1	0	75.0
+MAJ	0083	Mega Starmie	Basic Box	4	2	2	0	50.0
+MAJ	0083	Mega Starmie	Dragapult Dusknoir	4	0	4	0	0.0
+MAJ	0083	Mega Starmie	Mega Rayquaza	3	2	1	0	66.7
+MAJ	0083	Mega Starmie	Dragapult Blaziken	3	1	2	0	33.3
+MAJ	0083	Mega Starmie	Ogerpon Meganium Hydrapple	2	0	2	0	0.0
+MAJ	0083	Mega Starmie	Alakazam Dudunsparce	2	1	1	0	50.0
+MAJ	0083	Mega Starmie	Lucario Hariyama	2	2	0	0	100.0
+MAJ	0083	Mega Starmie	Crustle	2	0	2	0	0.0
+MAJ	0083	Mega Starmie	Rocket's Honchkrow	2	1	1	0	50.0
+MAJ	0083	Mega Starmie	Dragapult Dudunsparce	2	1	1	0	50.0
+MAJ	0083	Mega Starmie	Talonflame Dusknoir	1	0	1	0	0.0
+MAJ	0083	Mega Starmie	Starmie Froslass	1	0	1	0	0.0
+MAJ	0083	Mega Starmie	Beedrill	1	1	0	0	100.0
+MAJ	0083	Mega Starmie	Ethan's Typhlosion	1	1	0	0	100.0
+MAJ	0083	Mega Starmie	Toxtricity	1	1	0	0	100.0
+MAJ	0083	Mega Starmie	Igglybuff	1	1	0	0	100.0
+MAJ	0083	Mega Starmie	Grimmsnarl Froslass	1	0	1	0	0.0
+MAJ	0083	Mega Starmie	Cinccino	1	1	0	0	100.0
+MAJ	0083	Mega Starmie	Doublade	1	0	1	0	0.0
+MAJ	0083	Mega Starmie	Rocket's Spidops	1	1	0	0	100.0
+MAJ	0083	Mega Starmie	Lopunny Dusknoir	1	0	1	0	0.0
+MAJ	0083	Mega Starmie	Mega Venusaur	1	0	1	0	0.0
+CHECK	0083	Mega Venusaur	88	78	29
+MAJ	0083	Mega Venusaur	Dragapult	37	16	17	4	46.8
+MAJ	0083	Mega Venusaur	Slowking	19	11	3	5	66.7
+MAJ	0083	Mega Venusaur	Ogerpon Meganium Hydrapple	13	8	3	2	66.7
+MAJ	0083	Mega Venusaur	Alakazam Dudunsparce	13	2	10	1	17.9
+MAJ	0083	Mega Venusaur	Basic Box	11	3	7	1	30.3
+MAJ	0083	Mega Venusaur	Mega Rayquaza	8	4	3	1	54.2
+MAJ	0083	Mega Venusaur	Mega Excadrill	7	6	1	0	85.7
+MAJ	0083	Mega Venusaur	Rocket's Honchkrow	7	2	2	3	42.9
+MAJ	0083	Mega Venusaur	Crustle	7	4	0	3	71.4
+MAJ	0083	Mega Venusaur	Lucario Hariyama	6	2	4	0	33.3
+MAJ	0083	Mega Venusaur	N's Zoroark	6	3	3	0	50.0
+MAJ	0083	Mega Venusaur	Dragapult Dusknoir	6	1	2	3	33.3
+MAJ	0083	Mega Venusaur	Dragapult Dudunsparce	6	2	3	1	38.9
+MAJ	0083	Mega Venusaur	Dragapult Blaziken	5	1	3	1	26.7
+MAJ	0083	Mega Venusaur	Dhelmise	5	4	0	1	86.7
+MAJ	0083	Mega Venusaur	Lopunny Dudunsparce	4	1	3	0	25.0
+MAJ	0083	Mega Venusaur	Festival Lead	4	1	3	0	25.0
+MAJ	0083	Mega Venusaur	Mega Greninja	3	3	0	0	100.0
+MAJ	0083	Mega Venusaur	Seaking Festival Lead	2	0	1	1	16.7
+MAJ	0083	Mega Venusaur	Mew Box	2	1	0	1	66.7
+MAJ	0083	Mega Venusaur	Mega Lucario	2	0	1	1	16.7
+MAJ	0083	Mega Venusaur	Raging Bolt Ogerpon	2	0	2	0	0.0
+MAJ	0083	Mega Venusaur	Ethan's Typhlosion	2	0	2	0	0.0
+MAJ	0083	Mega Venusaur	Cynthia's Garchomp	2	2	0	0	100.0
+MAJ	0083	Mega Venusaur	Mega Absol Box	1	1	0	0	100.0
+MAJ	0083	Mega Venusaur	Ceruledge	1	0	1	0	0.0
+MAJ	0083	Mega Venusaur	Talonflame Dusknoir	1	1	0	0	100.0
+MAJ	0083	Mega Venusaur	Sharpedo Toxtricity	1	1	0	0	100.0
+MAJ	0083	Mega Venusaur	Marnie's Grimmsnarl	1	1	0	0	100.0
+MAJ	0083	Mega Venusaur	Mega Zygarde	1	1	0	0	100.0
+MAJ	0083	Mega Venusaur	Rocket's Mewtwo	1	0	1	0	0.0
+MAJ	0083	Mega Venusaur	Alakazam Dusknoir	1	1	0	0	100.0
+MAJ	0083	Mega Venusaur	Joltik Box	1	1	0	0	100.0
+MAJ	0083	Mega Venusaur	Greninja	1	1	0	0	100.0
+MAJ	0083	Mega Venusaur	Mega Starmie	1	1	0	0	100.0
+CHECK	0083	Mega Zygarde	3	5	0
+MAJ	0083	Mega Zygarde	Slowking	2	1	1	0	50.0
+MAJ	0083	Mega Zygarde	Mega Excadrill	1	0	1	0	0.0
+MAJ	0083	Mega Zygarde	Basic Box	1	0	1	0	0.0
+MAJ	0083	Mega Zygarde	Mega Venusaur	1	0	1	0	0.0
+MAJ	0083	Mega Zygarde	Greninja	1	0	1	0	0.0
+MAJ	0083	Mega Zygarde	Talonflame Dusknoir	1	1	0	0	100.0
+MAJ	0083	Mega Zygarde	Dhelmise	1	1	0	0	100.0
+CHECK	0083	Metagross	4	3	1
+MAJ	0083	Metagross	N's Zoroark	2	2	0	0	100.0
+MAJ	0083	Metagross	Mega Rayquaza	1	1	0	0	100.0
+MAJ	0083	Metagross	Dragapult	1	0	1	0	0.0
+MAJ	0083	Metagross	Slowking	1	1	0	0	100.0
+MAJ	0083	Metagross	Mega Greninja	1	0	0	1	33.3
+MAJ	0083	Metagross	Dragapult Dusknoir	1	0	1	0	0.0
+MAJ	0083	Metagross	Cynthia's Garchomp	1	0	1	0	0.0
+CHECK	0083	Mew Box	27	51	11
+MAJ	0083	Mew Box	Dragapult	19	10	6	3	57.9
+MAJ	0083	Mew Box	Ogerpon Meganium Hydrapple	9	1	7	1	14.8
+MAJ	0083	Mew Box	Basic Box	8	0	7	1	4.2
+MAJ	0083	Mew Box	Slowking	7	2	5	0	28.6
+MAJ	0083	Mew Box	Mega Excadrill	7	3	4	0	42.9
+MAJ	0083	Mew Box	Dhelmise	4	3	1	0	75.0
+MAJ	0083	Mew Box	Alakazam Dudunsparce	4	1	1	2	41.7
+MAJ	0083	Mew Box	Sharpedo Toxtricity	3	0	3	0	0.0
+MAJ	0083	Mew Box	Dragapult Blaziken	3	1	2	0	33.3
+MAJ	0083	Mew Box	Raging Bolt Ogerpon	2	2	0	0	100.0
+MAJ	0083	Mew Box	Mega Venusaur	2	0	1	1	16.7
+MAJ	0083	Mew Box	Lucario Hariyama	2	1	1	0	50.0
+MAJ	0083	Mew Box	N's Zoroark	2	0	2	0	0.0
+MAJ	0083	Mew Box	Lopunny Dusknoir	1	0	1	0	0.0
+MAJ	0083	Mew Box	Festival Lead	1	0	1	0	0.0
+MAJ	0083	Mew Box	Ogerpon Meganium Arboliva	1	0	1	0	0.0
+MAJ	0083	Mew Box	Diancie Dusknoir	1	1	0	0	100.0
+MAJ	0083	Mew Box	Dragapult Dudunsparce	1	0	0	1	33.3
+MAJ	0083	Mew Box	Manectric Eelektrik	1	0	1	0	0.0
+MAJ	0083	Mew Box	Mega Absol Box	1	0	1	0	0.0
+MAJ	0083	Mew Box	Alakazam Dusknoir	1	1	0	0	100.0
+MAJ	0083	Mew Box	Clefairy Ogerpon	1	0	1	0	0.0
+MAJ	0083	Mew Box	Rocket's Honchkrow	1	0	1	0	0.0
+MAJ	0083	Mew Box	Ethan's Typhlosion	1	1	0	0	100.0
+MAJ	0083	Mew Box	Other	1	0	1	0	0.0
+MAJ	0083	Mew Box	Misty's Gyarados	1	0	0	1	33.3
+MAJ	0083	Mew Box	Crustle	1	0	1	0	0.0
+MAJ	0083	Mew Box	Dragapult Froslass	1	0	0	1	33.3
+MAJ	0083	Mew Box	Toucannon	1	0	1	0	0.0
+CHECK	0083	Miraidon	3	4	1
+MAJ	0083	Miraidon	Mega Rayquaza	2	1	1	0	50.0
+MAJ	0083	Miraidon	Seaking Festival Lead	1	0	1	0	0.0
+MAJ	0083	Miraidon	Dragapult Dusknoir	1	1	0	0	100.0
+MAJ	0083	Miraidon	Sharpedo Toxtricity	1	0	0	1	33.3
+MAJ	0083	Miraidon	Dragapult	1	1	0	0	100.0
+MAJ	0083	Miraidon	Alakazam Dusknoir	1	0	1	0	0.0
+MAJ	0083	Miraidon	Basic Box	1	0	1	0	0.0
+CHECK	0083	Misty's Gyarados	1	7	3
+MAJ	0083	Misty's Gyarados	Crustle	2	0	2	0	0.0
+MAJ	0083	Misty's Gyarados	N's Zoroark	2	0	2	0	0.0
+MAJ	0083	Misty's Gyarados	Mega Rayquaza	1	0	1	0	0.0
+MAJ	0083	Misty's Gyarados	Ogerpon Meganium Hydrapple	1	1	0	0	100.0
+MAJ	0083	Misty's Gyarados	Mega Excadrill	1	0	0	1	33.3
+MAJ	0083	Misty's Gyarados	Alakazam Dusknoir	1	0	1	0	0.0
+MAJ	0083	Misty's Gyarados	Mew Box	1	0	0	1	33.3
+MAJ	0083	Misty's Gyarados	Dhelmise	1	0	0	1	33.3
+MAJ	0083	Misty's Gyarados	Slowking	1	0	1	0	0.0
+CHECK	0083	N's Zoroark	627	558	182
+MAJ	0083	N's Zoroark	Dragapult	283	128	104	51	51.2
+MAJ	0083	N's Zoroark	Basic Box	121	74	43	4	62.3
+MAJ	0083	N's Zoroark	Slowking	106	42	44	20	45.9
+MAJ	0083	N's Zoroark	Ogerpon Meganium Hydrapple	70	23	37	10	37.6
+MAJ	0083	N's Zoroark	Alakazam Dudunsparce	68	26	27	15	45.6
+MAJ	0083	N's Zoroark	Mega Excadrill	60	25	30	5	44.4
+MAJ	0083	N's Zoroark	Crustle	57	11	40	6	22.8
+MAJ	0083	N's Zoroark	Dragapult Blaziken	45	26	11	8	63.7
+MAJ	0083	N's Zoroark	Dhelmise	44	33	8	3	77.3
+MAJ	0083	N's Zoroark	Dragapult Dudunsparce	41	18	11	12	53.7
+MAJ	0083	N's Zoroark	Mega Rayquaza	37	32	4	1	87.4
+MAJ	0083	N's Zoroark	Lucario Hariyama	34	12	22	0	35.3
+MAJ	0083	N's Zoroark	Festival Lead	27	2	20	5	13.6
+MAJ	0083	N's Zoroark	Dragapult Dusknoir	25	11	12	2	46.7
+MAJ	0083	N's Zoroark	Rocket's Honchkrow	21	3	14	4	20.6
+MAJ	0083	N's Zoroark	Ethan's Typhlosion	19	5	7	7	38.6
+MAJ	0083	N's Zoroark	Talonflame Dusknoir	17	12	3	2	74.5
+MAJ	0083	N's Zoroark	Mega Lucario	15	7	6	2	51.1
+MAJ	0083	N's Zoroark	Other	14	10	3	1	73.8
+MAJ	0083	N's Zoroark	Sharpedo Toxtricity	12	4	6	2	38.9
+MAJ	0083	N's Zoroark	Cynthia's Garchomp	11	5	6	0	45.5
+MAJ	0083	N's Zoroark	Lopunny Dudunsparce	10	4	5	1	43.3
+MAJ	0083	N's Zoroark	Toucannon	8	4	3	1	54.2
+MAJ	0083	N's Zoroark	Beedrill	8	1	5	2	20.8
+MAJ	0083	N's Zoroark	Greninja	8	4	4	0	50.0
+MAJ	0083	N's Zoroark	Grimmsnarl Froslass	8	6	1	1	79.2
+MAJ	0083	N's Zoroark	Rocket's Mewtwo	7	2	5	0	28.6
+MAJ	0083	N's Zoroark	Mega Venusaur	6	3	3	0	50.0
+MAJ	0083	N's Zoroark	Lopunny Dusknoir	6	4	2	0	66.7
+MAJ	0083	N's Zoroark	Mega Greninja	6	3	3	0	50.0
+MAJ	0083	N's Zoroark	Raging Bolt Ogerpon	6	3	2	1	55.6
+MAJ	0083	N's Zoroark	Seaking Festival Lead	5	1	3	1	26.7
+MAJ	0083	N's Zoroark	Mega Starmie	5	3	0	2	73.3
+MAJ	0083	N's Zoroark	Hop's Trevenant	5	4	1	0	80.0
+MAJ	0083	N's Zoroark	Mega Golisopod	4	0	4	0	0.0
+MAJ	0083	N's Zoroark	Ceruledge	4	2	1	1	58.3
+MAJ	0083	N's Zoroark	Clefairy Ogerpon	4	2	2	0	50.0
+MAJ	0083	N's Zoroark	Alakazam Dusknoir	4	2	1	1	58.3
+MAJ	0083	N's Zoroark	Starmie Froslass	4	3	1	0	75.0
+MAJ	0083	N's Zoroark	Ogerpon Meganium Arboliva	3	1	2	0	33.3
+MAJ	0083	N's Zoroark	Metagross	2	0	2	0	0.0
+MAJ	0083	N's Zoroark	Azumarill	2	2	0	0	100.0
+MAJ	0083	N's Zoroark	Bronzong	2	1	1	0	50.0
+MAJ	0083	N's Zoroark	Mega Absol Box	2	2	0	0	100.0
+MAJ	0083	N's Zoroark	Misty's Gyarados	2	2	0	0	100.0
+MAJ	0083	N's Zoroark	Ursaluna Lunatone	2	2	0	0	100.0
+MAJ	0083	N's Zoroark	Mew Box	2	2	0	0	100.0
+MAJ	0083	N's Zoroark	Joltik Box	2	0	2	0	0.0
+MAJ	0083	N's Zoroark	Absol Audino	2	2	0	0	100.0
+MAJ	0083	N's Zoroark	Hop's Zacian	2	2	0	0	100.0
+MAJ	0083	N's Zoroark	Diancie Dusknoir	2	2	0	0	100.0
+MAJ	0083	N's Zoroark	Kangaskhan Bouffalant	2	1	1	0	50.0
+MAJ	0083	N's Zoroark	Toxtricity	2	1	1	0	50.0
+MAJ	0083	N's Zoroark	Rocket's Spidops	2	0	2	0	0.0
+MAJ	0083	N's Zoroark	Marnie's Grimmsnarl	1	1	0	0	100.0
+MAJ	0083	N's Zoroark	Tera Box	1	0	0	1	33.3
+MAJ	0083	N's Zoroark	Mega Charizard Y	1	0	1	0	0.0
+MAJ	0083	N's Zoroark	Mega Darkrai	1	1	0	0	100.0
+MAJ	0083	N's Zoroark	Froslass Dudunsparce	1	0	0	1	33.3
+MAJ	0083	N's Zoroark	Mega Feraligatr	1	1	0	0	100.0
+MAJ	0083	N's Zoroark	Doublade	1	0	0	1	33.3
+MAJ	0083	N's Zoroark	Manectric Eelektrik	1	0	1	0	0.0
+MAJ	0083	N's Zoroark	Okidogi Barbaracle	1	0	1	0	0.0
+MAJ	0083	N's Zoroark	Ogerpon Meganium	1	0	1	0	0.0
+MAJ	0083	N's Zoroark	Froslass Munkidori	1	0	0	1	33.3
+MAJ	0083	N's Zoroark	Dragapult Froslass	1	1	0	0	100.0
+MAJ	0083	N's Zoroark	Mega Froslass	1	0	1	0	0.0
+MAJ	0083	N's Zoroark	Cinccino	1	1	0	0	100.0
+CHECK	0083	Ogerpon	2	4	0
+MAJ	0083	Ogerpon	Diancie Dusknoir	1	1	0	0	100.0
+MAJ	0083	Ogerpon	Ogerpon Meganium Hydrapple	1	0	1	0	0.0
+MAJ	0083	Ogerpon	Rocket's Honchkrow	1	0	1	0	0.0
+MAJ	0083	Ogerpon	Slowking	1	1	0	0	100.0
+MAJ	0083	Ogerpon	Sharpedo Toxtricity	1	0	1	0	0.0
+MAJ	0083	Ogerpon	Festival Lead	1	0	1	0	0.0
+CHECK	0083	Ogerpon Meganium	1	1	2
+MAJ	0083	Ogerpon Meganium	Dhelmise	1	0	0	1	33.3
+MAJ	0083	Ogerpon Meganium	Basic Box	1	0	0	1	33.3
+MAJ	0083	Ogerpon Meganium	N's Zoroark	1	1	0	0	100.0
+MAJ	0083	Ogerpon Meganium	Dragapult	1	0	1	0	0.0
+CHECK	0083	Ogerpon Meganium Arboliva	28	28	13
+MAJ	0083	Ogerpon Meganium Arboliva	Dragapult	12	4	5	3	41.7
+MAJ	0083	Ogerpon Meganium Arboliva	Ogerpon Meganium Hydrapple	10	3	7	0	30.0
+MAJ	0083	Ogerpon Meganium Arboliva	Mega Excadrill	7	6	0	1	90.5
+MAJ	0083	Ogerpon Meganium Arboliva	Basic Box	6	2	1	3	50.0
+MAJ	0083	Ogerpon Meganium Arboliva	Slowking	5	3	2	0	60.0
+MAJ	0083	Ogerpon Meganium Arboliva	Lucario Hariyama	4	2	2	0	50.0
+MAJ	0083	Ogerpon Meganium Arboliva	N's Zoroark	3	2	1	0	66.7
+MAJ	0083	Ogerpon Meganium Arboliva	Alakazam Dudunsparce	3	0	2	1	11.1
+MAJ	0083	Ogerpon Meganium Arboliva	Dragapult Dusknoir	3	1	2	0	33.3
+MAJ	0083	Ogerpon Meganium Arboliva	Dhelmise	2	0	1	1	16.7
+MAJ	0083	Ogerpon Meganium Arboliva	Festival Lead	2	1	0	1	66.7
+MAJ	0083	Ogerpon Meganium Arboliva	Crustle	1	0	1	0	0.0
+MAJ	0083	Ogerpon Meganium Arboliva	Mew Box	1	1	0	0	100.0
+MAJ	0083	Ogerpon Meganium Arboliva	Talonflame Dusknoir	1	1	0	0	100.0
+MAJ	0083	Ogerpon Meganium Arboliva	Mega Rayquaza	1	0	1	0	0.0
+MAJ	0083	Ogerpon Meganium Arboliva	Ceruledge	1	0	1	0	0.0
+MAJ	0083	Ogerpon Meganium Arboliva	Cynthia's Garchomp	1	1	0	0	100.0
+MAJ	0083	Ogerpon Meganium Arboliva	Beedrill	1	0	0	1	33.3
+MAJ	0083	Ogerpon Meganium Arboliva	Lopunny Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Ogerpon Meganium Arboliva	Dragapult Dudunsparce	1	0	0	1	33.3
+MAJ	0083	Ogerpon Meganium Arboliva	Dragapult Blaziken	1	1	0	0	100.0
+MAJ	0083	Ogerpon Meganium Arboliva	Greninja	1	0	1	0	0.0
+CHECK	0083	Ogerpon Meganium Hydrapple	607	609	197
+MAJ	0083	Ogerpon Meganium Hydrapple	Dragapult	275	70	155	50	31.5
+MAJ	0083	Ogerpon Meganium Hydrapple	Basic Box	126	71	42	13	59.8
+MAJ	0083	Ogerpon Meganium Hydrapple	Slowking	85	48	22	15	62.4
+MAJ	0083	Ogerpon Meganium Hydrapple	Alakazam Dudunsparce	75	22	44	9	33.3
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Excadrill	74	48	22	4	66.7
+MAJ	0083	Ogerpon Meganium Hydrapple	N's Zoroark	70	37	23	10	57.6
+MAJ	0083	Ogerpon Meganium Hydrapple	Dragapult Dudunsparce	55	20	30	5	39.4
+MAJ	0083	Ogerpon Meganium Hydrapple	Dragapult Blaziken	54	21	23	10	45.1
+MAJ	0083	Ogerpon Meganium Hydrapple	Dhelmise	48	30	13	5	66.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Crustle	46	10	20	16	33.3
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Rayquaza	45	29	14	2	65.9
+MAJ	0083	Ogerpon Meganium Hydrapple	Lucario Hariyama	33	14	15	4	46.5
+MAJ	0083	Ogerpon Meganium Hydrapple	Dragapult Dusknoir	27	7	15	5	32.1
+MAJ	0083	Ogerpon Meganium Hydrapple	Festival Lead	27	7	14	6	33.3
+MAJ	0083	Ogerpon Meganium Hydrapple	Talonflame Dusknoir	25	14	9	2	58.7
+MAJ	0083	Ogerpon Meganium Hydrapple	Rocket's Honchkrow	24	8	12	4	38.9
+MAJ	0083	Ogerpon Meganium Hydrapple	Ethan's Typhlosion	22	3	18	1	15.2
+MAJ	0083	Ogerpon Meganium Hydrapple	Sharpedo Toxtricity	18	14	1	3	83.3
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Venusaur	13	3	8	2	28.2
+MAJ	0083	Ogerpon Meganium Hydrapple	Beedrill	12	3	6	3	33.3
+MAJ	0083	Ogerpon Meganium Hydrapple	Greninja	12	6	4	2	55.6
+MAJ	0083	Ogerpon Meganium Hydrapple	Ogerpon Meganium Arboliva	10	7	3	0	70.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Seaking Festival Lead	10	1	8	1	13.3
+MAJ	0083	Ogerpon Meganium Hydrapple	Lopunny Dudunsparce	9	5	4	0	55.6
+MAJ	0083	Ogerpon Meganium Hydrapple	Raging Bolt Ogerpon	9	4	4	1	48.1
+MAJ	0083	Ogerpon Meganium Hydrapple	Mew Box	9	7	1	1	81.5
+MAJ	0083	Ogerpon Meganium Hydrapple	Rocket's Mewtwo	9	5	1	3	66.7
+MAJ	0083	Ogerpon Meganium Hydrapple	Alakazam Dusknoir	9	1	6	2	18.5
+MAJ	0083	Ogerpon Meganium Hydrapple	Other	8	6	1	1	79.2
+MAJ	0083	Ogerpon Meganium Hydrapple	Cynthia's Garchomp	8	7	0	1	91.7
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Lucario	8	3	5	0	37.5
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Greninja	4	3	0	1	83.3
+MAJ	0083	Ogerpon Meganium Hydrapple	Grimmsnarl Froslass	4	2	2	0	50.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Golisopod	4	2	0	2	66.7
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Charizard Y	4	4	0	0	100.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Ceruledge	4	1	3	0	25.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Toucannon	4	1	3	0	25.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Starmie Froslass	3	0	3	0	0.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Hop's Trevenant	3	2	0	1	77.8
+MAJ	0083	Ogerpon Meganium Hydrapple	Lopunny Dusknoir	3	2	1	0	66.7
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Starmie	2	2	0	0	100.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Dragapult Froslass	2	0	2	0	0.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Cinccino	2	1	1	0	50.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Okidogi Barbaracle	2	1	1	0	50.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Rocket's Spidops	2	2	0	0	100.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Ursaluna Lunatone	2	1	0	1	66.7
+MAJ	0083	Ogerpon Meganium Hydrapple	Manectric Eelektrik	2	1	1	0	50.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Charizard X	2	2	0	0	100.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Clefairy Ogerpon	2	1	1	0	50.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Camerupt	1	1	0	0	100.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Toxtricity Box	1	0	0	1	33.3
+MAJ	0083	Ogerpon Meganium Hydrapple	Ogerpon	1	1	0	0	100.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Hop's Zacian	1	1	0	0	100.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Misty's Gyarados	1	0	1	0	0.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Hydrapple Ogerpon	1	1	0	0	100.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Feraligatr	1	1	0	0	100.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Azumarill	1	0	1	0	0.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Mega Chandelure	1	0	1	0	0.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Joltik Box	1	1	0	0	100.0
+MAJ	0083	Ogerpon Meganium Hydrapple	Doublade	1	0	0	1	33.3
+CHECK	0083	Okidogi Barbaracle	12	13	4
+MAJ	0083	Okidogi Barbaracle	Basic Box	6	3	3	0	50.0
+MAJ	0083	Okidogi Barbaracle	Crustle	3	3	0	0	100.0
+MAJ	0083	Okidogi Barbaracle	Alakazam Dudunsparce	2	0	2	0	0.0
+MAJ	0083	Okidogi Barbaracle	Ogerpon Meganium Hydrapple	2	1	1	0	50.0
+MAJ	0083	Okidogi Barbaracle	Dragapult Dudunsparce	2	0	1	1	16.7
+MAJ	0083	Okidogi Barbaracle	Dragapult	1	1	0	0	100.0
+MAJ	0083	Okidogi Barbaracle	Mega Charizard Y	1	1	0	0	100.0
+MAJ	0083	Okidogi Barbaracle	Mega Rayquaza	1	0	1	0	0.0
+MAJ	0083	Okidogi Barbaracle	Lucario Hariyama	1	0	0	1	33.3
+MAJ	0083	Okidogi Barbaracle	Mega Greninja	1	0	1	0	0.0
+MAJ	0083	Okidogi Barbaracle	N's Zoroark	1	1	0	0	100.0
+MAJ	0083	Okidogi Barbaracle	Rocket's Mewtwo	1	0	0	1	33.3
+MAJ	0083	Okidogi Barbaracle	Lopunny Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Okidogi Barbaracle	Mega Excadrill	1	1	0	0	100.0
+MAJ	0083	Okidogi Barbaracle	Alakazam Dusknoir	1	0	0	1	33.3
+MAJ	0083	Okidogi Barbaracle	Talonflame Dusknoir	1	0	1	0	0.0
+MAJ	0083	Okidogi Barbaracle	Dragapult Blaziken	1	0	1	0	0.0
+MAJ	0083	Okidogi Barbaracle	Rocket's Honchkrow	1	0	1	0	0.0
+CHECK	0083	Other	54	101	20
+MAJ	0083	Other	Dragapult	26	11	11	4	47.4
+MAJ	0083	Other	Basic Box	18	6	9	3	38.9
+MAJ	0083	Other	N's Zoroark	14	3	10	1	23.8
+MAJ	0083	Other	Slowking	12	4	8	0	33.3
+MAJ	0083	Other	Ogerpon Meganium Hydrapple	8	1	6	1	16.7
+MAJ	0083	Other	Dragapult Dudunsparce	8	3	5	0	37.5
+MAJ	0083	Other	Mega Rayquaza	7	4	3	0	57.1
+MAJ	0083	Other	Dragapult Blaziken	6	1	5	0	16.7
+MAJ	0083	Other	Mega Excadrill	6	1	4	1	22.2
+MAJ	0083	Other	Dhelmise	6	1	4	1	22.2
+MAJ	0083	Other	Greninja	5	1	3	1	26.7
+MAJ	0083	Other	Crustle	5	2	3	0	40.0
+MAJ	0083	Other	Alakazam Dudunsparce	5	1	3	1	26.7
+MAJ	0083	Other	Beedrill	5	0	3	2	13.3
+MAJ	0083	Other	Lopunny Dudunsparce	4	2	1	1	58.3
+MAJ	0083	Other	Ethan's Typhlosion	4	1	3	0	25.0
+MAJ	0083	Other	Festival Lead	4	1	3	0	25.0
+MAJ	0083	Other	Mega Greninja	3	1	2	0	33.3
+MAJ	0083	Other	Mega Lucario	2	1	1	0	50.0
+MAJ	0083	Other	Dragapult Dusknoir	2	0	1	1	16.7
+MAJ	0083	Other	Joltik Box	2	0	1	1	16.7
+MAJ	0083	Other	Talonflame Dusknoir	2	0	2	0	0.0
+MAJ	0083	Other	Rocket's Honchkrow	2	0	2	0	0.0
+MAJ	0083	Other	Rocket's Mewtwo	2	1	1	0	50.0
+MAJ	0083	Other	Lucario Hariyama	2	1	1	0	50.0
+MAJ	0083	Other	Mega Chandelure	1	0	0	1	33.3
+MAJ	0083	Other	Mega Charizard Y	1	0	1	0	0.0
+MAJ	0083	Other	Sharpedo Toxtricity	1	1	0	0	100.0
+MAJ	0083	Other	Eelektrik	1	1	0	0	100.0
+MAJ	0083	Other	Seaking Festival Lead	1	0	1	0	0.0
+MAJ	0083	Other	Alakazam Dusknoir	1	0	1	0	0.0
+MAJ	0083	Other	Mega Charizard X	1	1	0	0	100.0
+MAJ	0083	Other	Grimmsnarl Froslass	1	1	0	0	100.0
+MAJ	0083	Other	Lopunny Dusknoir	1	0	0	1	33.3
+MAJ	0083	Other	Mew Box	1	1	0	0	100.0
+MAJ	0083	Other	Ethan's Magcargo	1	1	0	0	100.0
+MAJ	0083	Other	Cynthia's Garchomp	1	0	1	0	0.0
+CHECK	0083	Palafin	4	3	1
+MAJ	0083	Palafin	Dragapult	3	1	2	0	33.3
+MAJ	0083	Palafin	Mega Rayquaza	1	1	0	0	100.0
+MAJ	0083	Palafin	Alakazam Dudunsparce	1	0	0	1	33.3
+MAJ	0083	Palafin	Crustle	1	1	0	0	100.0
+MAJ	0083	Palafin	Slowking	1	0	1	0	0.0
+MAJ	0083	Palafin	Basic Box	1	1	0	0	100.0
+CHECK	0083	Raging Bolt Ogerpon	44	58	12
+MAJ	0083	Raging Bolt Ogerpon	Dragapult	20	5	10	5	33.3
+MAJ	0083	Raging Bolt Ogerpon	Ogerpon Meganium Hydrapple	9	4	4	1	48.1
+MAJ	0083	Raging Bolt Ogerpon	Basic Box	8	2	6	0	25.0
+MAJ	0083	Raging Bolt Ogerpon	Slowking	7	4	2	1	61.9
+MAJ	0083	Raging Bolt Ogerpon	Dragapult Dudunsparce	7	1	5	1	19.0
+MAJ	0083	Raging Bolt Ogerpon	Dragapult Blaziken	7	3	4	0	42.9
+MAJ	0083	Raging Bolt Ogerpon	N's Zoroark	6	2	3	1	38.9
+MAJ	0083	Raging Bolt Ogerpon	Crustle	5	2	2	1	46.7
+MAJ	0083	Raging Bolt Ogerpon	Mega Excadrill	4	1	2	1	33.3
+MAJ	0083	Raging Bolt Ogerpon	Dragapult Dusknoir	4	1	3	0	25.0
+MAJ	0083	Raging Bolt Ogerpon	Alakazam Dudunsparce	3	1	2	0	33.3
+MAJ	0083	Raging Bolt Ogerpon	Mega Rayquaza	3	1	2	0	33.3
+MAJ	0083	Raging Bolt Ogerpon	Dhelmise	3	0	2	1	11.1
+MAJ	0083	Raging Bolt Ogerpon	Ethan's Typhlosion	3	1	2	0	33.3
+MAJ	0083	Raging Bolt Ogerpon	Mew Box	2	0	2	0	0.0
+MAJ	0083	Raging Bolt Ogerpon	Lopunny Dudunsparce	2	2	0	0	100.0
+MAJ	0083	Raging Bolt Ogerpon	Festival Lead	2	2	0	0	100.0
+MAJ	0083	Raging Bolt Ogerpon	Cynthia's Garchomp	2	1	1	0	50.0
+MAJ	0083	Raging Bolt Ogerpon	Mega Venusaur	2	2	0	0	100.0
+MAJ	0083	Raging Bolt Ogerpon	Rocket's Honchkrow	2	2	0	0	100.0
+MAJ	0083	Raging Bolt Ogerpon	Starmie Froslass	1	0	1	0	0.0
+MAJ	0083	Raging Bolt Ogerpon	Tera Box	1	1	0	0	100.0
+MAJ	0083	Raging Bolt Ogerpon	Toucannon	1	1	0	0	100.0
+MAJ	0083	Raging Bolt Ogerpon	Lucario Hariyama	1	1	0	0	100.0
+MAJ	0083	Raging Bolt Ogerpon	Mega Lucario	1	0	1	0	0.0
+MAJ	0083	Raging Bolt Ogerpon	Absol Audino	1	0	1	0	0.0
+MAJ	0083	Raging Bolt Ogerpon	Grimmsnarl Froslass	1	1	0	0	100.0
+MAJ	0083	Raging Bolt Ogerpon	Mega Greninja	1	1	0	0	100.0
+MAJ	0083	Raging Bolt Ogerpon	Toxtricity Box	1	0	1	0	0.0
+MAJ	0083	Raging Bolt Ogerpon	Sharpedo Toxtricity	1	1	0	0	100.0
+MAJ	0083	Raging Bolt Ogerpon	Manectric Eelektrik	1	0	1	0	0.0
+CHECK	0083	Raging Bolt Bellibolt	2	6	1
+MAJ	0083	Raging Bolt Bellibolt	Basic Box	3	1	2	0	33.3
+MAJ	0083	Raging Bolt Bellibolt	Cynthia's Garchomp	1	0	1	0	0.0
+MAJ	0083	Raging Bolt Bellibolt	Starmie Dusknoir	1	0	1	0	0.0
+MAJ	0083	Raging Bolt Bellibolt	Sharpedo Toxtricity	1	1	0	0	100.0
+MAJ	0083	Raging Bolt Bellibolt	Mega Excadrill	1	0	1	0	0.0
+MAJ	0083	Raging Bolt Bellibolt	Slowking	1	0	0	1	33.3
+MAJ	0083	Raging Bolt Bellibolt	Ethan's Typhlosion	1	0	1	0	0.0
+CHECK	0083	Rocket's Mewtwo	44	64	34
+MAJ	0083	Rocket's Mewtwo	Dragapult	31	9	14	8	37.6
+MAJ	0083	Rocket's Mewtwo	Alakazam Dudunsparce	9	4	2	3	55.6
+MAJ	0083	Rocket's Mewtwo	Ogerpon Meganium Hydrapple	9	1	5	3	22.2
+MAJ	0083	Rocket's Mewtwo	Basic Box	9	2	4	3	33.3
+MAJ	0083	Rocket's Mewtwo	Slowking	8	3	4	1	41.7
+MAJ	0083	Rocket's Mewtwo	Mega Rayquaza	8	2	3	3	37.5
+MAJ	0083	Rocket's Mewtwo	Mega Excadrill	7	0	6	1	4.8
+MAJ	0083	Rocket's Mewtwo	N's Zoroark	7	5	2	0	71.4
+MAJ	0083	Rocket's Mewtwo	Dragapult Blaziken	6	1	1	4	38.9
+MAJ	0083	Rocket's Mewtwo	Crustle	4	0	3	1	8.3
+MAJ	0083	Rocket's Mewtwo	Lucario Hariyama	4	2	2	0	50.0
+MAJ	0083	Rocket's Mewtwo	Dhelmise	4	0	3	1	8.3
+MAJ	0083	Rocket's Mewtwo	Festival Lead	4	2	2	0	50.0
+MAJ	0083	Rocket's Mewtwo	Greninja	3	2	1	0	66.7
+MAJ	0083	Rocket's Mewtwo	Dragapult Dusknoir	3	2	1	0	66.7
+MAJ	0083	Rocket's Mewtwo	Dragapult Dudunsparce	2	2	0	0	100.0
+MAJ	0083	Rocket's Mewtwo	Cynthia's Garchomp	2	1	0	1	66.7
+MAJ	0083	Rocket's Mewtwo	Mega Lucario	2	0	2	0	0.0
+MAJ	0083	Rocket's Mewtwo	Mega Golisopod	2	1	1	0	50.0
+MAJ	0083	Rocket's Mewtwo	Lopunny Dudunsparce	2	1	0	1	66.7
+MAJ	0083	Rocket's Mewtwo	Other	2	1	1	0	50.0
+MAJ	0083	Rocket's Mewtwo	Ethan's Typhlosion	2	1	0	1	66.7
+MAJ	0083	Rocket's Mewtwo	Talonflame Dusknoir	1	0	0	1	33.3
+MAJ	0083	Rocket's Mewtwo	Hop's Trevenant	1	0	0	1	33.3
+MAJ	0083	Rocket's Mewtwo	Okidogi Barbaracle	1	0	0	1	33.3
+MAJ	0083	Rocket's Mewtwo	Mega Venusaur	1	1	0	0	100.0
+MAJ	0083	Rocket's Mewtwo	Mega Charizard Y	1	0	1	0	0.0
+MAJ	0083	Rocket's Mewtwo	Grimmsnarl Froslass	1	0	1	0	0.0
+MAJ	0083	Rocket's Mewtwo	Cinccino	1	0	1	0	0.0
+MAJ	0083	Rocket's Mewtwo	Mega Greninja	1	0	1	0	0.0
+MAJ	0083	Rocket's Mewtwo	Mega Charizard X	1	0	1	0	0.0
+CHECK	0083	Rocket's Spidops	2	8	1
+MAJ	0083	Rocket's Spidops	Dragapult	3	0	3	0	0.0
+MAJ	0083	Rocket's Spidops	Ogerpon Meganium Hydrapple	2	0	2	0	0.0
+MAJ	0083	Rocket's Spidops	N's Zoroark	2	2	0	0	100.0
+MAJ	0083	Rocket's Spidops	Talonflame Dusknoir	1	0	1	0	0.0
+MAJ	0083	Rocket's Spidops	Cynthia's Garchomp	1	0	1	0	0.0
+MAJ	0083	Rocket's Spidops	Mega Charizard Y	1	0	0	1	33.3
+MAJ	0083	Rocket's Spidops	Mega Starmie	1	0	1	0	0.0
+CHECK	0083	Rocket's Honchkrow	159	162	57
+MAJ	0083	Rocket's Honchkrow	Dragapult	72	18	39	15	31.9
+MAJ	0083	Rocket's Honchkrow	Basic Box	49	22	22	5	48.3
+MAJ	0083	Rocket's Honchkrow	Slowking	29	6	22	1	21.8
+MAJ	0083	Rocket's Honchkrow	Ogerpon Meganium Hydrapple	24	12	8	4	55.6
+MAJ	0083	Rocket's Honchkrow	Mega Excadrill	22	13	7	2	62.1
+MAJ	0083	Rocket's Honchkrow	N's Zoroark	21	14	3	4	73.0
+MAJ	0083	Rocket's Honchkrow	Dragapult Blaziken	18	7	9	2	42.6
+MAJ	0083	Rocket's Honchkrow	Dhelmise	14	4	7	3	35.7
+MAJ	0083	Rocket's Honchkrow	Lucario Hariyama	12	7	3	2	63.9
+MAJ	0083	Rocket's Honchkrow	Alakazam Dudunsparce	12	5	4	3	50.0
+MAJ	0083	Rocket's Honchkrow	Mega Rayquaza	10	6	4	0	60.0
+MAJ	0083	Rocket's Honchkrow	Dragapult Dusknoir	8	3	3	2	45.8
+MAJ	0083	Rocket's Honchkrow	Crustle	7	3	3	1	47.6
+MAJ	0083	Rocket's Honchkrow	Mega Venusaur	7	2	2	3	42.9
+MAJ	0083	Rocket's Honchkrow	Festival Lead	7	1	5	1	19.0
+MAJ	0083	Rocket's Honchkrow	Sharpedo Toxtricity	6	6	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Mega Lucario	5	1	2	2	33.3
+MAJ	0083	Rocket's Honchkrow	Talonflame Dusknoir	4	1	3	0	25.0
+MAJ	0083	Rocket's Honchkrow	Mega Greninja	4	3	0	1	83.3
+MAJ	0083	Rocket's Honchkrow	Alakazam Dusknoir	4	4	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Dragapult Dudunsparce	4	0	3	1	8.3
+MAJ	0083	Rocket's Honchkrow	Ethan's Typhlosion	4	2	1	1	58.3
+MAJ	0083	Rocket's Honchkrow	Starmie Froslass	2	2	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Toucannon	2	1	1	0	50.0
+MAJ	0083	Rocket's Honchkrow	Mega Charizard Y	2	1	0	1	66.7
+MAJ	0083	Rocket's Honchkrow	Cynthia's Garchomp	2	1	1	0	50.0
+MAJ	0083	Rocket's Honchkrow	Greninja	2	1	1	0	50.0
+MAJ	0083	Rocket's Honchkrow	Mega Starmie	2	1	1	0	50.0
+MAJ	0083	Rocket's Honchkrow	Raging Bolt Ogerpon	2	0	2	0	0.0
+MAJ	0083	Rocket's Honchkrow	Other	2	2	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Ceruledge	2	1	1	0	50.0
+MAJ	0083	Rocket's Honchkrow	Doublade	1	1	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Absol Audino	1	1	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Mega Charizard X	1	1	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Ogerpon	1	1	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Seaking Festival Lead	1	0	1	0	0.0
+MAJ	0083	Rocket's Honchkrow	Lopunny Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Mew Box	1	1	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Diancie Dusknoir	1	0	1	0	0.0
+MAJ	0083	Rocket's Honchkrow	Yanmega	1	0	1	0	0.0
+MAJ	0083	Rocket's Honchkrow	Hop's Trevenant	1	1	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Igglybuff	1	0	0	1	33.3
+MAJ	0083	Rocket's Honchkrow	Dragapult Froslass	1	0	1	0	0.0
+MAJ	0083	Rocket's Honchkrow	Okidogi Barbaracle	1	1	0	0	100.0
+MAJ	0083	Rocket's Honchkrow	Beedrill	1	1	0	0	100.0
+CHECK	0083	Seaking Festival Lead	61	47	15
+MAJ	0083	Seaking Festival Lead	Dragapult	28	12	15	1	44.0
+MAJ	0083	Seaking Festival Lead	Basic Box	12	5	4	3	50.0
+MAJ	0083	Seaking Festival Lead	Ogerpon Meganium Hydrapple	10	8	1	1	83.3
+MAJ	0083	Seaking Festival Lead	Slowking	9	4	1	4	59.3
+MAJ	0083	Seaking Festival Lead	N's Zoroark	5	3	1	1	66.7
+MAJ	0083	Seaking Festival Lead	Dragapult Dusknoir	5	2	3	0	40.0
+MAJ	0083	Seaking Festival Lead	Dragapult Dudunsparce	5	2	3	0	40.0
+MAJ	0083	Seaking Festival Lead	Mega Rayquaza	5	2	3	0	40.0
+MAJ	0083	Seaking Festival Lead	Crustle	4	0	4	0	0.0
+MAJ	0083	Seaking Festival Lead	Dhelmise	3	1	1	1	44.4
+MAJ	0083	Seaking Festival Lead	Sharpedo Toxtricity	3	3	0	0	100.0
+MAJ	0083	Seaking Festival Lead	Dragapult Blaziken	3	1	2	0	33.3
+MAJ	0083	Seaking Festival Lead	Mega Lucario	3	2	1	0	66.7
+MAJ	0083	Seaking Festival Lead	Lucario Hariyama	2	1	1	0	50.0
+MAJ	0083	Seaking Festival Lead	Mega Venusaur	2	1	0	1	66.7
+MAJ	0083	Seaking Festival Lead	Festival Lead	2	2	0	0	100.0
+MAJ	0083	Seaking Festival Lead	Mega Excadrill	2	2	0	0	100.0
+MAJ	0083	Seaking Festival Lead	Cynthia's Garchomp	2	1	0	1	66.7
+MAJ	0083	Seaking Festival Lead	Beedrill	2	0	2	0	0.0
+MAJ	0083	Seaking Festival Lead	Greninja	2	2	0	0	100.0
+MAJ	0083	Seaking Festival Lead	Clefairy Ogerpon	1	0	1	0	0.0
+MAJ	0083	Seaking Festival Lead	Bronzong	1	0	1	0	0.0
+MAJ	0083	Seaking Festival Lead	Tera Box	1	0	1	0	0.0
+MAJ	0083	Seaking Festival Lead	Ethan's Typhlosion	1	1	0	0	100.0
+MAJ	0083	Seaking Festival Lead	Miraidon	1	1	0	0	100.0
+MAJ	0083	Seaking Festival Lead	Alakazam Dusknoir	1	1	0	0	100.0
+MAJ	0083	Seaking Festival Lead	Alakazam Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Seaking Festival Lead	Rocket's Honchkrow	1	1	0	0	100.0
+MAJ	0083	Seaking Festival Lead	Other	1	1	0	0	100.0
+MAJ	0083	Seaking Festival Lead	Grimmsnarl Froslass	1	0	1	0	0.0
+MAJ	0083	Seaking Festival Lead	Lopunny Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Seaking Festival Lead	Talonflame Dusknoir	1	1	0	0	100.0
+MAJ	0083	Seaking Festival Lead	Mega Darkrai	1	0	0	1	33.3
+MAJ	0083	Seaking Festival Lead	Toucannon	1	0	0	1	33.3
+CHECK	0083	Sharpedo Toxtricity	126	129	36
+MAJ	0083	Sharpedo Toxtricity	Dragapult	65	26	28	11	45.6
+MAJ	0083	Sharpedo Toxtricity	Basic Box	31	19	11	1	62.4
+MAJ	0083	Sharpedo Toxtricity	Ogerpon Meganium Hydrapple	18	1	14	3	11.1
+MAJ	0083	Sharpedo Toxtricity	Slowking	17	5	11	1	31.4
+MAJ	0083	Sharpedo Toxtricity	Mega Rayquaza	15	11	2	2	77.8
+MAJ	0083	Sharpedo Toxtricity	N's Zoroark	12	6	4	2	55.6
+MAJ	0083	Sharpedo Toxtricity	Mega Excadrill	12	4	8	0	33.3
+MAJ	0083	Sharpedo Toxtricity	Alakazam Dudunsparce	10	3	3	4	43.3
+MAJ	0083	Sharpedo Toxtricity	Dragapult Blaziken	10	7	2	1	73.3
+MAJ	0083	Sharpedo Toxtricity	Crustle	10	1	8	1	13.3
+MAJ	0083	Sharpedo Toxtricity	Dhelmise	8	7	1	0	87.5
+MAJ	0083	Sharpedo Toxtricity	Ethan's Typhlosion	7	3	2	2	52.4
+MAJ	0083	Sharpedo Toxtricity	Lucario Hariyama	7	2	3	2	38.1
+MAJ	0083	Sharpedo Toxtricity	Festival Lead	6	2	3	1	38.9
+MAJ	0083	Sharpedo Toxtricity	Rocket's Honchkrow	6	0	6	0	0.0
+MAJ	0083	Sharpedo Toxtricity	Dragapult Dudunsparce	6	1	2	3	33.3
+MAJ	0083	Sharpedo Toxtricity	Greninja	6	4	2	0	66.7
+MAJ	0083	Sharpedo Toxtricity	Dragapult Dusknoir	5	5	0	0	100.0
+MAJ	0083	Sharpedo Toxtricity	Mew Box	3	3	0	0	100.0
+MAJ	0083	Sharpedo Toxtricity	Beedrill	3	2	1	0	66.7
+MAJ	0083	Sharpedo Toxtricity	Seaking Festival Lead	3	0	3	0	0.0
+MAJ	0083	Sharpedo Toxtricity	Talonflame Dusknoir	3	2	1	0	66.7
+MAJ	0083	Sharpedo Toxtricity	Lopunny Dudunsparce	3	2	1	0	66.7
+MAJ	0083	Sharpedo Toxtricity	Joltik Box	2	2	0	0	100.0
+MAJ	0083	Sharpedo Toxtricity	Cynthia's Garchomp	2	0	2	0	0.0
+MAJ	0083	Sharpedo Toxtricity	Mega Golisopod	1	0	1	0	0.0
+MAJ	0083	Sharpedo Toxtricity	Starmie Froslass	1	0	0	1	33.3
+MAJ	0083	Sharpedo Toxtricity	Mega Venusaur	1	0	1	0	0.0
+MAJ	0083	Sharpedo Toxtricity	Igglybuff	1	1	0	0	100.0
+MAJ	0083	Sharpedo Toxtricity	Raging Bolt Bellibolt	1	0	1	0	0.0
+MAJ	0083	Sharpedo Toxtricity	Starmie Dusknoir	1	0	1	0	0.0
+MAJ	0083	Sharpedo Toxtricity	Other	1	0	1	0	0.0
+MAJ	0083	Sharpedo Toxtricity	Toucannon	1	0	1	0	0.0
+MAJ	0083	Sharpedo Toxtricity	Miraidon	1	0	0	1	33.3
+MAJ	0083	Sharpedo Toxtricity	Ogerpon	1	1	0	0	100.0
+MAJ	0083	Sharpedo Toxtricity	Mega Lucario	1	1	0	0	100.0
+MAJ	0083	Sharpedo Toxtricity	Eelektrik	1	1	0	0	100.0
+MAJ	0083	Sharpedo Toxtricity	Raging Bolt Ogerpon	1	0	1	0	0.0
+MAJ	0083	Sharpedo Toxtricity	Mega Charizard Y	1	1	0	0	100.0
+MAJ	0083	Sharpedo Toxtricity	Doublade	1	0	1	0	0.0
+CHECK	0083	Sinistcha Ogerpon	1	4	1
+MAJ	0083	Sinistcha Ogerpon	Basic Box	2	0	1	1	16.7
+MAJ	0083	Sinistcha Ogerpon	Lucario Hariyama	1	0	1	0	0.0
+MAJ	0083	Sinistcha Ogerpon	Cinccino	1	1	0	0	100.0
+MAJ	0083	Sinistcha Ogerpon	Dragapult	1	0	1	0	0.0
+MAJ	0083	Sinistcha Ogerpon	Lopunny Dudunsparce	1	0	1	0	0.0
+CHECK	0083	Slowking	652	660	186
+MAJ	0083	Slowking	Dragapult	277	149	82	46	59.3
+MAJ	0083	Slowking	Basic Box	142	54	75	13	41.1
+MAJ	0083	Slowking	N's Zoroark	106	44	42	20	47.8
+MAJ	0083	Slowking	Ogerpon Meganium Hydrapple	85	22	48	15	31.8
+MAJ	0083	Slowking	Mega Excadrill	67	27	28	12	46.3
+MAJ	0083	Slowking	Mega Rayquaza	62	23	34	5	39.8
+MAJ	0083	Slowking	Alakazam Dudunsparce	60	8	43	9	18.3
+MAJ	0083	Slowking	Crustle	55	28	21	6	54.5
+MAJ	0083	Slowking	Dragapult Blaziken	50	23	20	7	50.7
+MAJ	0083	Slowking	Lucario Hariyama	48	28	18	2	59.7
+MAJ	0083	Slowking	Dhelmise	43	12	24	7	33.3
+MAJ	0083	Slowking	Dragapult Dusknoir	36	18	14	4	53.7
+MAJ	0083	Slowking	Dragapult Dudunsparce	36	12	21	3	36.1
+MAJ	0083	Slowking	Rocket's Honchkrow	29	22	6	1	77.0
+MAJ	0083	Slowking	Talonflame Dusknoir	25	10	12	3	44.0
+MAJ	0083	Slowking	Festival Lead	23	6	14	3	30.4
+MAJ	0083	Slowking	Cynthia's Garchomp	22	7	13	2	34.8
+MAJ	0083	Slowking	Mega Venusaur	19	3	11	5	24.6
+MAJ	0083	Slowking	Lopunny Dudunsparce	17	5	11	1	31.4
+MAJ	0083	Slowking	Ethan's Typhlosion	17	3	13	1	19.6
+MAJ	0083	Slowking	Sharpedo Toxtricity	17	11	5	1	66.7
+MAJ	0083	Slowking	Other	12	8	4	0	66.7
+MAJ	0083	Slowking	Mega Lucario	11	10	1	0	90.9
+MAJ	0083	Slowking	Mega Greninja	10	6	3	1	63.3
+MAJ	0083	Slowking	Hop's Trevenant	10	1	7	2	16.7
+MAJ	0083	Slowking	Seaking Festival Lead	9	1	4	4	25.9
+MAJ	0083	Slowking	Rocket's Mewtwo	8	4	3	1	54.2
+MAJ	0083	Slowking	Ceruledge	7	7	0	0	100.0
+MAJ	0083	Slowking	Mew Box	7	5	2	0	71.4
+MAJ	0083	Slowking	Raging Bolt Ogerpon	7	2	4	1	33.3
+MAJ	0083	Slowking	Alakazam Dusknoir	7	1	6	0	14.3
+MAJ	0083	Slowking	Beedrill	6	3	1	2	61.1
+MAJ	0083	Slowking	Greninja	6	4	2	0	66.7
+MAJ	0083	Slowking	Grimmsnarl Froslass	6	2	4	0	33.3
+MAJ	0083	Slowking	Mega Starmie	6	4	2	0	66.7
+MAJ	0083	Slowking	Toucannon	5	1	3	1	26.7
+MAJ	0083	Slowking	Ogerpon Meganium Arboliva	5	2	3	0	40.0
+MAJ	0083	Slowking	Lopunny Dusknoir	4	1	3	0	25.0
+MAJ	0083	Slowking	Joltik Box	3	3	0	0	100.0
+MAJ	0083	Slowking	Starmie Froslass	3	2	0	1	77.8
+MAJ	0083	Slowking	Manectric Eelektrik	3	2	1	0	66.7
+MAJ	0083	Slowking	Absol Audino	2	2	0	0	100.0
+MAJ	0083	Slowking	Mega Zygarde	2	1	1	0	50.0
+MAJ	0083	Slowking	Mega Golisopod	2	2	0	0	100.0
+MAJ	0083	Slowking	Cinccino	2	1	1	0	50.0
+MAJ	0083	Slowking	Toxtricity Box	2	1	1	0	50.0
+MAJ	0083	Slowking	Mega Charizard Y	2	1	1	0	50.0
+MAJ	0083	Slowking	Hop's Zacian	1	0	1	0	0.0
+MAJ	0083	Slowking	Mega Feraligatr	1	1	0	0	100.0
+MAJ	0083	Slowking	Steven's Metagross	1	1	0	0	100.0
+MAJ	0083	Slowking	Mega Dragonite	1	1	0	0	100.0
+MAJ	0083	Slowking	Wailord	1	1	0	0	100.0
+MAJ	0083	Slowking	Ethan's Magcargo	1	0	0	1	33.3
+MAJ	0083	Slowking	Ursaluna Lunatone	1	1	0	0	100.0
+MAJ	0083	Slowking	Clefairy Ogerpon	1	1	0	0	100.0
+MAJ	0083	Slowking	Mega Absol Box	1	0	0	1	33.3
+MAJ	0083	Slowking	Ogerpon	1	0	1	0	0.0
+MAJ	0083	Slowking	Metagross	1	0	1	0	0.0
+MAJ	0083	Slowking	Raging Bolt Bellibolt	1	0	0	1	33.3
+MAJ	0083	Slowking	Tera Box	1	1	0	0	100.0
+MAJ	0083	Slowking	Froslass Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Slowking	Yanmega	1	1	0	0	100.0
+MAJ	0083	Slowking	Toxtricity	1	0	1	0	0.0
+MAJ	0083	Slowking	Palafin	1	1	0	0	100.0
+MAJ	0083	Slowking	Bronzong	1	1	0	0	100.0
+MAJ	0083	Slowking	Eelektrik	1	1	0	0	100.0
+MAJ	0083	Slowking	Mega Darkrai	1	1	0	0	100.0
+MAJ	0083	Slowking	Mega Charizard X	1	1	0	0	100.0
+MAJ	0083	Slowking	Flareon Noctowl	1	1	0	0	100.0
+MAJ	0083	Slowking	Froslass Munkidori	1	1	0	0	100.0
+MAJ	0083	Slowking	Misty's Gyarados	1	1	0	0	100.0
+CHECK	0083	Starmie Dusknoir	3	3	0
+MAJ	0083	Starmie Dusknoir	Basic Box	2	0	2	0	0.0
+MAJ	0083	Starmie Dusknoir	Raging Bolt Bellibolt	1	1	0	0	100.0
+MAJ	0083	Starmie Dusknoir	Sharpedo Toxtricity	1	1	0	0	100.0
+MAJ	0083	Starmie Dusknoir	Mega Rayquaza	1	1	0	0	100.0
+MAJ	0083	Starmie Dusknoir	Dragapult	1	0	1	0	0.0
+CHECK	0083	Starmie Froslass	15	32	11
+MAJ	0083	Starmie Froslass	Dragapult	15	1	14	0	6.7
+MAJ	0083	Starmie Froslass	Basic Box	8	2	3	3	37.5
+MAJ	0083	Starmie Froslass	N's Zoroark	4	1	3	0	25.0
+MAJ	0083	Starmie Froslass	Slowking	3	0	2	1	11.1
+MAJ	0083	Starmie Froslass	Ogerpon Meganium Hydrapple	3	3	0	0	100.0
+MAJ	0083	Starmie Froslass	Beedrill	3	1	1	1	44.4
+MAJ	0083	Starmie Froslass	Rocket's Honchkrow	2	0	2	0	0.0
+MAJ	0083	Starmie Froslass	Alakazam Dudunsparce	2	1	0	1	66.7
+MAJ	0083	Starmie Froslass	Mega Excadrill	2	0	2	0	0.0
+MAJ	0083	Starmie Froslass	Dragapult Dudunsparce	2	0	2	0	0.0
+MAJ	0083	Starmie Froslass	Festival Lead	2	1	1	0	50.0
+MAJ	0083	Starmie Froslass	Raging Bolt Ogerpon	1	1	0	0	100.0
+MAJ	0083	Starmie Froslass	Mega Starmie	1	1	0	0	100.0
+MAJ	0083	Starmie Froslass	Sharpedo Toxtricity	1	0	0	1	33.3
+MAJ	0083	Starmie Froslass	Dragapult Blaziken	1	0	0	1	33.3
+MAJ	0083	Starmie Froslass	Mega Rayquaza	1	0	1	0	0.0
+MAJ	0083	Starmie Froslass	Crustle	1	1	0	0	100.0
+MAJ	0083	Starmie Froslass	Talonflame Dusknoir	1	0	0	1	33.3
+MAJ	0083	Starmie Froslass	Lopunny Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Starmie Froslass	Tera Box	1	1	0	0	100.0
+MAJ	0083	Starmie Froslass	Cynthia's Garchomp	1	0	0	1	33.3
+MAJ	0083	Starmie Froslass	Mega Lucario	1	0	1	0	0.0
+MAJ	0083	Starmie Froslass	Lucario Hariyama	1	0	0	1	33.3
+CHECK	0083	Steven's Metagross	2	6	2
+MAJ	0083	Steven's Metagross	Dragapult	2	1	0	1	66.7
+MAJ	0083	Steven's Metagross	Ethan's Typhlosion	1	0	1	0	0.0
+MAJ	0083	Steven's Metagross	Slowking	1	0	1	0	0.0
+MAJ	0083	Steven's Metagross	Mega Lucario	1	0	0	1	33.3
+MAJ	0083	Steven's Metagross	Mega Excadrill	1	0	1	0	0.0
+MAJ	0083	Steven's Metagross	Dragapult Blaziken	1	1	0	0	100.0
+MAJ	0083	Steven's Metagross	Lucario Hariyama	1	0	1	0	0.0
+MAJ	0083	Steven's Metagross	Ceruledge	1	0	1	0	0.0
+MAJ	0083	Steven's Metagross	Talonflame Dusknoir	1	0	1	0	0.0
+CHECK	0083	Talonflame Dusknoir	134	161	29
+MAJ	0083	Talonflame Dusknoir	Dragapult	66	10	47	9	19.7
+MAJ	0083	Talonflame Dusknoir	Basic Box	34	15	16	3	47.1
+MAJ	0083	Talonflame Dusknoir	Ogerpon Meganium Hydrapple	25	9	14	2	38.7
+MAJ	0083	Talonflame Dusknoir	Slowking	25	12	10	3	52.0
+MAJ	0083	Talonflame Dusknoir	Mega Excadrill	17	9	8	0	52.9
+MAJ	0083	Talonflame Dusknoir	N's Zoroark	17	3	12	2	21.6
+MAJ	0083	Talonflame Dusknoir	Alakazam Dudunsparce	16	10	6	0	62.5
+MAJ	0083	Talonflame Dusknoir	Crustle	15	10	2	3	73.3
+MAJ	0083	Talonflame Dusknoir	Mega Rayquaza	14	7	5	2	54.8
+MAJ	0083	Talonflame Dusknoir	Dhelmise	11	4	7	0	36.4
+MAJ	0083	Talonflame Dusknoir	Lucario Hariyama	8	5	3	0	62.5
+MAJ	0083	Talonflame Dusknoir	Dragapult Blaziken	8	2	6	0	25.0
+MAJ	0083	Talonflame Dusknoir	Dragapult Dudunsparce	7	2	4	1	33.3
+MAJ	0083	Talonflame Dusknoir	Dragapult Dusknoir	6	2	4	0	33.3
+MAJ	0083	Talonflame Dusknoir	Rocket's Honchkrow	4	3	1	0	75.0
+MAJ	0083	Talonflame Dusknoir	Cynthia's Garchomp	4	2	2	0	50.0
+MAJ	0083	Talonflame Dusknoir	Ethan's Typhlosion	4	3	1	0	75.0
+MAJ	0083	Talonflame Dusknoir	Festival Lead	4	3	1	0	75.0
+MAJ	0083	Talonflame Dusknoir	Sharpedo Toxtricity	3	1	2	0	33.3
+MAJ	0083	Talonflame Dusknoir	Lopunny Dusknoir	2	1	0	1	66.7
+MAJ	0083	Talonflame Dusknoir	Toucannon	2	1	1	0	50.0
+MAJ	0083	Talonflame Dusknoir	Other	2	2	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Mega Greninja	2	2	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Grimmsnarl Froslass	2	2	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Ceruledge	2	2	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Rocket's Spidops	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Mega Charizard X	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Greninja	1	0	1	0	0.0
+MAJ	0083	Talonflame Dusknoir	Mega Starmie	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Manectric Eelektrik	1	0	1	0	0.0
+MAJ	0083	Talonflame Dusknoir	Rocket's Mewtwo	1	0	0	1	33.3
+MAJ	0083	Talonflame Dusknoir	Mega Venusaur	1	0	1	0	0.0
+MAJ	0083	Talonflame Dusknoir	Ogerpon Meganium Arboliva	1	0	1	0	0.0
+MAJ	0083	Talonflame Dusknoir	Archaludon	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Starmie Froslass	1	0	0	1	33.3
+MAJ	0083	Talonflame Dusknoir	Hop's Trevenant	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Mega Lucario	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Doublade	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Mega Golisopod	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Mega Absol Box	1	0	0	1	33.3
+MAJ	0083	Talonflame Dusknoir	Okidogi Barbaracle	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Lopunny Dudunsparce	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Steven's Metagross	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Mega Zygarde	1	0	1	0	0.0
+MAJ	0083	Talonflame Dusknoir	Seaking Festival Lead	1	0	1	0	0.0
+MAJ	0083	Talonflame Dusknoir	Bronzong	1	1	0	0	100.0
+MAJ	0083	Talonflame Dusknoir	Beedrill	1	0	1	0	0.0
+CHECK	0083	Tera Box	4	7	2
+MAJ	0083	Tera Box	Dragapult	3	1	1	1	44.4
+MAJ	0083	Tera Box	Lucario Hariyama	2	2	0	0	100.0
+MAJ	0083	Tera Box	Raging Bolt Ogerpon	1	0	1	0	0.0
+MAJ	0083	Tera Box	N's Zoroark	1	0	0	1	33.3
+MAJ	0083	Tera Box	Seaking Festival Lead	1	1	0	0	100.0
+MAJ	0083	Tera Box	Starmie Froslass	1	0	1	0	0.0
+MAJ	0083	Tera Box	Slowking	1	0	1	0	0.0
+MAJ	0083	Tera Box	Toucannon	1	0	1	0	0.0
+MAJ	0083	Tera Box	Ethan's Typhlosion	1	0	1	0	0.0
+CHECK	0083	Toucannon	29	29	10
+MAJ	0083	Toucannon	Dragapult	12	1	9	2	13.9
+MAJ	0083	Toucannon	N's Zoroark	8	3	4	1	41.7
+MAJ	0083	Toucannon	Basic Box	7	6	1	0	85.7
+MAJ	0083	Toucannon	Slowking	5	3	1	1	66.7
+MAJ	0083	Toucannon	Ogerpon Meganium Hydrapple	4	3	1	0	75.0
+MAJ	0083	Toucannon	Crustle	3	0	2	1	11.1
+MAJ	0083	Toucannon	Dragapult Dudunsparce	3	0	3	0	0.0
+MAJ	0083	Toucannon	Mega Excadrill	3	1	1	1	44.4
+MAJ	0083	Toucannon	Alakazam Dudunsparce	3	3	0	0	100.0
+MAJ	0083	Toucannon	Rocket's Honchkrow	2	1	1	0	50.0
+MAJ	0083	Toucannon	Talonflame Dusknoir	2	1	1	0	50.0
+MAJ	0083	Toucannon	Dhelmise	2	0	0	2	33.3
+MAJ	0083	Toucannon	Festival Lead	2	1	1	0	50.0
+MAJ	0083	Toucannon	Mega Lucario	1	1	0	0	100.0
+MAJ	0083	Toucannon	Mega Camerupt	1	0	1	0	0.0
+MAJ	0083	Toucannon	Mega Rayquaza	1	0	1	0	0.0
+MAJ	0083	Toucannon	Dragapult Dusknoir	1	0	0	1	33.3
+MAJ	0083	Toucannon	Raging Bolt Ogerpon	1	0	1	0	0.0
+MAJ	0083	Toucannon	Sharpedo Toxtricity	1	1	0	0	100.0
+MAJ	0083	Toucannon	Tera Box	1	1	0	0	100.0
+MAJ	0083	Toucannon	Seaking Festival Lead	1	0	0	1	33.3
+MAJ	0083	Toucannon	Lucario Hariyama	1	1	0	0	100.0
+MAJ	0083	Toucannon	Toxtricity Box	1	0	1	0	0.0
+MAJ	0083	Toucannon	Mew Box	1	1	0	0	100.0
+CHECK	0083	Toxtricity Box	11	10	4
+MAJ	0083	Toxtricity Box	Basic Box	4	4	0	0	100.0
+MAJ	0083	Toxtricity Box	Dragapult	4	0	4	0	0.0
+MAJ	0083	Toxtricity Box	Dhelmise	2	1	1	0	50.0
+MAJ	0083	Toxtricity Box	Festival Lead	2	0	1	1	16.7
+MAJ	0083	Toxtricity Box	Slowking	2	1	1	0	50.0
+MAJ	0083	Toxtricity Box	Alakazam Dusknoir	1	1	0	0	100.0
+MAJ	0083	Toxtricity Box	Dragapult Dusknoir	1	0	1	0	0.0
+MAJ	0083	Toxtricity Box	Ogerpon Meganium Hydrapple	1	0	0	1	33.3
+MAJ	0083	Toxtricity Box	Lucario Hariyama	1	0	0	1	33.3
+MAJ	0083	Toxtricity Box	Manectric Eelektrik	1	1	0	0	100.0
+MAJ	0083	Toxtricity Box	Alakazam Dudunsparce	1	0	0	1	33.3
+MAJ	0083	Toxtricity Box	Raging Bolt Ogerpon	1	1	0	0	100.0
+MAJ	0083	Toxtricity Box	Ethan's Typhlosion	1	0	1	0	0.0
+MAJ	0083	Toxtricity Box	Toucannon	1	1	0	0	100.0
+MAJ	0083	Toxtricity Box	Mega Rayquaza	1	0	1	0	0.0
+MAJ	0083	Toxtricity Box	Crustle	1	1	0	0	100.0
+CHECK	0083	Toxtricity	3	3	0
+MAJ	0083	Toxtricity	N's Zoroark	2	1	1	0	50.0
+MAJ	0083	Toxtricity	Cynthia's Garchomp	1	1	0	0	100.0
+MAJ	0083	Toxtricity	Doublade	1	0	1	0	0.0
+MAJ	0083	Toxtricity	Mega Starmie	1	0	1	0	0.0
+MAJ	0083	Toxtricity	Slowking	1	1	0	0	100.0
+CHECK	0083	Ursaluna Lunatone	2	10	5
+MAJ	0083	Ursaluna Lunatone	Dragapult Blaziken	2	1	1	0	50.0
+MAJ	0083	Ursaluna Lunatone	Dragapult	2	0	1	1	16.7
+MAJ	0083	Ursaluna Lunatone	Lucario Hariyama	2	0	0	2	33.3
+MAJ	0083	Ursaluna Lunatone	N's Zoroark	2	0	2	0	0.0
+MAJ	0083	Ursaluna Lunatone	Basic Box	2	0	2	0	0.0
+MAJ	0083	Ursaluna Lunatone	Ogerpon Meganium Hydrapple	2	0	1	1	16.7
+MAJ	0083	Ursaluna Lunatone	Slowking	1	0	1	0	0.0
+MAJ	0083	Ursaluna Lunatone	Beedrill	1	1	0	0	100.0
+MAJ	0083	Ursaluna Lunatone	Mega Rayquaza	1	0	1	0	0.0
+MAJ	0083	Ursaluna Lunatone	Lopunny Dusknoir	1	0	1	0	0.0
+MAJ	0083	Ursaluna Lunatone	Mega Lucario	1	0	0	1	33.3
+CHECK	0083	Wailord	0	1	0
+MAJ	0083	Wailord	Slowking	1	0	1	0	0.0
+CHECK	0083	Yanmega	5	7	1
+MAJ	0083	Yanmega	Dragapult	3	0	2	1	11.1
+MAJ	0083	Yanmega	Lucario Hariyama	2	0	2	0	0.0
+MAJ	0083	Yanmega	Mega Greninja	2	1	1	0	50.0
+MAJ	0083	Yanmega	Alakazam Dudunsparce	1	0	1	0	0.0
+MAJ	0083	Yanmega	Mega Dragonite	1	1	0	0	100.0
+MAJ	0083	Yanmega	Basic Box	1	1	0	0	100.0
+MAJ	0083	Yanmega	Slowking	1	0	1	0	0.0
+MAJ	0083	Yanmega	Rocket's Honchkrow	1	1	0	0	100.0
+MAJ	0083	Yanmega	Lopunny Dudunsparce	1	1	0	0	100.0

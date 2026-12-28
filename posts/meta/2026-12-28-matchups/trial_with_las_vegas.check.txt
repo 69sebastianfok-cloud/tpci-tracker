@@ -1,0 +1,600 @@
+118 of 119 events read (last 21 days, 32+ players)
+majors: 0083 Regional Championship Las Vegas December 4–6, 2026 (2876 players)
+row deck | column deck | win% | games | z | online win% (games) | majors win% (matches) | flag
+Dragapult | Basic Box | 39.9 | 651 | -5.13 | 43.3 (264) | 37.6 (387) | 
+Dragapult | Mega Excadrill | 45.8 | 523 | -1.91 | 47.0 (275) | 44.5 (248) | 
+Dragapult | N's Zoroark | 43.6 | 515 | -2.92 | 44.5 (232) | 42.8 (283) | 
+Dragapult | Mega Rayquaza | 57.0 | 358 | +2.64 | 58.7 (197) | 54.9 (161) | 
+Dragapult | Slowking | 38.8 | 495 | -4.99 | 43.4 (218) | 35.1 (277) | 
+Dragapult | Ogerpon Meganium Hydrapple | 58.6 | 464 | +3.71 | 53.1 (189) | 62.4 (275) | 
+Dragapult | Alakazam Dudunsparce | 57.2 | 388 | +2.84 | 56.3 (205) | 58.3 (183) | 
+Dragapult | Lucario Hariyama | 52.4 | 308 | +0.84 | 52.7 (198) | 51.8 (110) | 
+Dragapult | Mega Venusaur | 50.8 | 222 | +0.22 | 51.0 (185) | 49.5 (37) | 
+Dragapult | Rocket's Honchkrow | 61.4 | 201 | +3.22 | 61.5 (129) | 61.1 (72) | 
+Dragapult | Dragapult Blaziken | 51.7 | 289 | +0.57 | 52.2 (134) | 51.2 (155) | 
+Dragapult | Dhelmise | 41.5 | 256 | -2.71 | 46.2 (117) | 37.6 (139) | 
+Dragapult | Mega Greninja | 55.6 | 129 | +1.26 | 57.8 (102) | 46.9 (27) | 
+Dragapult | Talonflame Dusknoir | 58.3 | 171 | +2.17 | 47.3 (105) | 75.8 (66) | DISAGREE
+Dragapult | Mega Lucario | 61.9 | 133 | +2.75 | 60.1 (102) | 67.7 (31) | 
+Dragapult | Ethan's Typhlosion | 63.4 | 175 | +3.55 | 61.2 (104) | 66.7 (71) | 
+Dragapult | Festival Lead | 61.4 | 165 | +2.93 | 54.9 (96) | 70.5 (69) | DISAGREE
+Dragapult | Crustle | 31.5 | 268 | -6.07 | 26.8 (92) | 33.9 (176) | 
+Dragapult | Dragapult Dudunsparce | 52.0 | 223 | +0.60 | 57.3 (89) | 48.5 (134) | 
+Dragapult | Greninja | 61.1 | 119 | +2.41 | 58.8 (93) | 69.2 (26) | 
+Dragapult | Cynthia's Garchomp | 43.3 | 117 | -1.45 | 45.3 (75) | 39.7 (42) | 
+Dragapult | Dragapult Dusknoir | 48.8 | 147 | -0.30 | 50.5 (74) | 47.0 (73) | 
+Dragapult | Toucannon | 57.5 | 76 | +1.30 | 53.1 (64) | 80.6 (12) | 
+Dragapult | Lopunny Dudunsparce | 51.5 | 79 | +0.26 | 55.8 (43) | 46.3 (36) | 
+Dragapult | OVERALL | 51.165417037319436 | 7869 |
+Basic Box | Dragapult | 56.8 | 651 | +3.49 | 56.2 (264) | 57.3 (387) | 
+Basic Box | Mega Excadrill | 48.4 | 320 | -0.56 | 52.2 (201) | 42.0 (119) | 
+Basic Box | N's Zoroark | 41.9 | 314 | -2.86 | 45.3 (193) | 36.6 (121) | 
+Basic Box | Mega Rayquaza | 51.0 | 255 | +0.31 | 50.5 (182) | 52.1 (73) | 
+Basic Box | Slowking | 53.4 | 324 | +1.22 | 51.5 (182) | 55.9 (142) | 
+Basic Box | Ogerpon Meganium Hydrapple | 38.9 | 287 | -3.76 | 40.6 (161) | 36.8 (126) | 
+Basic Box | Alakazam Dudunsparce | 44.9 | 225 | -1.53 | 45.7 (145) | 43.3 (80) | 
+Basic Box | Lucario Hariyama | 57.7 | 211 | +2.23 | 55.0 (148) | 64.0 (63) | 
+Basic Box | Mega Venusaur | 49.9 | 161 | -0.03 | 48.7 (150) | 66.7 (11) | 
+Basic Box | Rocket's Honchkrow | 45.5 | 167 | -1.16 | 44.4 (118) | 48.3 (49) | 
+Basic Box | Dragapult Blaziken | 55.3 | 158 | +1.33 | 56.6 (96) | 53.2 (62) | 
+Basic Box | Dhelmise | 61.0 | 129 | +2.49 | 66.2 (65) | 55.7 (64) | 
+Basic Box | Mega Greninja | 53.9 | 81 | +0.70 | 54.6 (72) | 48.1 (9) | 
+Basic Box | Talonflame Dusknoir | 54.2 | 118 | +0.92 | 56.0 (84) | 50.0 (34) | 
+Basic Box | Mega Lucario | 56.9 | 89 | +1.31 | 53.1 (76) | 79.5 (13) | 
+Basic Box | Ethan's Typhlosion | 47.6 | 105 | -0.49 | 51.2 (82) | 34.8 (23) | 
+Basic Box | Festival Lead | 46.7 | 100 | -0.67 | 37.4 (65) | 63.8 (35) | DISAGREE
+Basic Box | Crustle | 43.1 | 140 | -1.63 | 39.4 (71) | 46.9 (69) | 
+Basic Box | Dragapult Dudunsparce | 47.6 | 138 | -0.57 | 40.4 (75) | 56.1 (63) | DISAGREE
+Basic Box | Greninja | 41.2 | 85 | -1.63 | 43.7 (71) | 28.6 (14) | 
+Basic Box | Cynthia's Garchomp | 54.1 | 77 | +0.72 | 55.0 (60) | 51.0 (17) | 
+Basic Box | Dragapult Dusknoir | 68.3 | 83 | +3.33 | 75.0 (52) | 57.0 (31) | DISAGREE
+Basic Box | Toucannon | 44.9 | 46 | -0.69 | 50.4 (39) | 14.3 (7) | 
+Basic Box | Lopunny Dudunsparce | 46.8 | 57 | -0.49 | 52.3 (37) | 36.7 (20) | 
+Basic Box | OVERALL | 51.01424305952607 | 5247 |
+Mega Excadrill | Dragapult | 51.9 | 523 | +0.89 | 52.8 (275) | 50.9 (248) | 
+Mega Excadrill | Basic Box | 50.3 | 320 | +0.11 | 47.3 (201) | 55.5 (119) | 
+Mega Excadrill | N's Zoroark | 54.5 | 265 | +1.45 | 55.0 (205) | 52.8 (60) | 
+Mega Excadrill | Mega Rayquaza | 53.9 | 185 | +1.05 | 52.7 (150) | 59.0 (35) | 
+Mega Excadrill | Slowking | 48.7 | 236 | -0.39 | 49.1 (169) | 47.8 (67) | 
+Mega Excadrill | Ogerpon Meganium Hydrapple | 40.2 | 199 | -2.76 | 45.3 (125) | 31.5 (74) | 
+Mega Excadrill | Alakazam Dudunsparce | 39.3 | 168 | -2.78 | 38.7 (119) | 40.8 (49) | 
+Mega Excadrill | Lucario Hariyama | 34.6 | 154 | -3.81 | 34.4 (129) | 36.0 (25) | 
+Mega Excadrill | Mega Venusaur | 36.2 | 129 | -3.14 | 37.4 (122) | 14.3 (7) | 
+Mega Excadrill | Rocket's Honchkrow | 44.9 | 138 | -1.19 | 46.8 (116) | 34.8 (22) | 
+Mega Excadrill | Dragapult Blaziken | 34.9 | 125 | -3.37 | 38.0 (85) | 28.3 (40) | 
+Mega Excadrill | Dhelmise | 56.3 | 126 | +1.43 | 54.6 (94) | 61.5 (32) | 
+Mega Excadrill | Mega Greninja | 60.7 | 78 | +1.89 | 57.8 (68) | 80.0 (10) | 
+Mega Excadrill | Talonflame Dusknoir | 48.3 | 100 | -0.33 | 48.6 (83) | 47.1 (17) | 
+Mega Excadrill | Mega Lucario | 36.3 | 91 | -2.62 | 38.6 (83) | 12.5 (8) | 
+Mega Excadrill | Ethan's Typhlosion | 19.1 | 110 | -6.48 | 20.9 (94) | 8.3 (16) | 
+Mega Excadrill | Festival Lead | 49.7 | 106 | -0.06 | 51.5 (90) | 39.6 (16) | 
+Mega Excadrill | Crustle | 80.6 | 120 | +6.69 | 81.5 (81) | 78.6 (39) | 
+Mega Excadrill | Dragapult Dudunsparce | 52.8 | 89 | +0.53 | 46.1 (55) | 63.7 (34) | DISAGREE
+Mega Excadrill | Greninja | 47.0 | 56 | -0.45 | 45.1 (51) | 66.7 (5) | 
+Mega Excadrill | Cynthia's Garchomp | 41.4 | 87 | -1.61 | 43.2 (74) | 30.8 (13) | 
+Mega Excadrill | Dragapult Dusknoir | 55.4 | 65 | +0.87 | 54.8 (42) | 56.5 (23) | 
+Mega Excadrill | Toucannon | 36.3 | 45 | -1.84 | 35.7 (42) | 44.4 (3) | 
+Mega Excadrill | Lopunny Dudunsparce | 72.7 | 50 | +3.21 | 71.4 (42) | 79.2 (8) | 
+Mega Excadrill | OVERALL | 48.83991984271022 | 4408 |
+N's Zoroark | Dragapult | 52.9 | 515 | +1.31 | 54.9 (232) | 51.2 (283) | 
+N's Zoroark | Basic Box | 57.5 | 314 | +2.67 | 54.6 (193) | 62.3 (121) | 
+N's Zoroark | Mega Excadrill | 44.7 | 265 | -1.74 | 44.7 (205) | 44.4 (60) | 
+N's Zoroark | Mega Rayquaza | 70.1 | 163 | +5.14 | 65.1 (126) | 87.4 (37) | DISAGREE
+N's Zoroark | Slowking | 46.4 | 266 | -1.19 | 46.7 (160) | 45.9 (106) | 
+N's Zoroark | Ogerpon Meganium Hydrapple | 36.1 | 226 | -4.17 | 35.5 (156) | 37.6 (70) | 
+N's Zoroark | Alakazam Dudunsparce | 48.1 | 194 | -0.53 | 49.5 (126) | 45.6 (68) | 
+N's Zoroark | Lucario Hariyama | 33.8 | 154 | -4.03 | 33.3 (120) | 35.3 (34) | 
+N's Zoroark | Mega Venusaur | 35.0 | 120 | -3.29 | 34.2 (114) | 50.0 (6) | 
+N's Zoroark | Rocket's Honchkrow | 50.3 | 118 | +0.06 | 56.7 (97) | 20.6 (21) | 
+N's Zoroark | Dragapult Blaziken | 52.7 | 117 | +0.59 | 45.8 (72) | 63.7 (45) | DISAGREE
+N's Zoroark | Dhelmise | 69.7 | 121 | +4.33 | 65.4 (77) | 77.3 (44) | 
+N's Zoroark | Mega Greninja | 52.6 | 83 | +0.48 | 52.8 (77) | 50.0 (6) | 
+N's Zoroark | Talonflame Dusknoir | 52.3 | 86 | +0.43 | 46.9 (69) | 74.5 (17) | 
+N's Zoroark | Mega Lucario | 36.7 | 89 | -2.51 | 33.8 (74) | 51.1 (15) | 
+N's Zoroark | Ethan's Typhlosion | 39.2 | 85 | -1.99 | 39.4 (66) | 38.6 (19) | 
+N's Zoroark | Festival Lead | 26.5 | 88 | -4.41 | 32.2 (61) | 13.6 (27) | 
+N's Zoroark | Crustle | 28.5 | 123 | -4.78 | 33.3 (66) | 22.8 (57) | 
+N's Zoroark | Dragapult Dudunsparce | 56.6 | 103 | +1.35 | 58.6 (62) | 53.7 (41) | 
+N's Zoroark | Greninja | 40.8 | 71 | -1.54 | 39.7 (63) | 50.0 (8) | 
+N's Zoroark | Cynthia's Garchomp | 33.9 | 62 | -2.54 | 31.4 (51) | 45.5 (11) | 
+N's Zoroark | Dragapult Dusknoir | 50.3 | 59 | +0.04 | 52.9 (34) | 46.7 (25) | 
+N's Zoroark | Toucannon | 32.5 | 40 | -2.21 | 27.1 (32) | 54.2 (8) | 
+N's Zoroark | Lopunny Dudunsparce | 59.8 | 29 | +1.05 | 68.4 (19) | 43.3 (10) | 
+N's Zoroark | OVERALL | 49.031822830619156 | 4237 |
+Mega Rayquaza | Dragapult | 40.5 | 358 | -3.59 | 40.9 (197) | 40.0 (161) | 
+Mega Rayquaza | Basic Box | 48.2 | 255 | -0.56 | 48.9 (182) | 46.6 (73) | 
+Mega Rayquaza | Mega Excadrill | 45.8 | 185 | -1.15 | 47.3 (150) | 39.0 (35) | 
+Mega Rayquaza | N's Zoroark | 29.7 | 163 | -5.20 | 34.9 (126) | 11.7 (37) | DISAGREE
+Mega Rayquaza | Slowking | 50.1 | 197 | +0.02 | 46.7 (135) | 57.5 (62) | 
+Mega Rayquaza | Ogerpon Meganium Hydrapple | 30.2 | 162 | -5.03 | 29.3 (117) | 32.6 (45) | 
+Mega Rayquaza | Alakazam Dudunsparce | 43.2 | 138 | -1.59 | 43.1 (109) | 43.7 (29) | 
+Mega Rayquaza | Lucario Hariyama | 41.7 | 131 | -1.89 | 42.8 (106) | 37.3 (25) | 
+Mega Rayquaza | Mega Venusaur | 49.7 | 112 | -0.06 | 50.3 (104) | 41.7 (8) | 
+Mega Rayquaza | Rocket's Honchkrow | 35.4 | 82 | -2.65 | 34.7 (72) | 40.0 (10) | 
+Mega Rayquaza | Dragapult Blaziken | 41.0 | 87 | -1.68 | 34.8 (69) | 64.8 (18) | 
+Mega Rayquaza | Dhelmise | 64.4 | 87 | +2.68 | 70.7 (58) | 51.7 (29) | 
+Mega Rayquaza | Mega Greninja | 55.4 | 65 | +0.87 | 56.7 (60) | 40.0 (5) | 
+Mega Rayquaza | Talonflame Dusknoir | 44.9 | 75 | -0.89 | 45.9 (61) | 40.5 (14) | 
+Mega Rayquaza | Mega Lucario | 40.0 | 80 | -1.79 | 39.4 (71) | 44.4 (9) | 
+Mega Rayquaza | Ethan's Typhlosion | 30.0 | 71 | -3.36 | 33.3 (60) | 12.1 (11) | 
+Mega Rayquaza | Festival Lead | 46.2 | 78 | -0.68 | 46.8 (62) | 43.8 (16) | 
+Mega Rayquaza | Crustle | 61.8 | 62 | +1.86 | 60.5 (43) | 64.9 (19) | 
+Mega Rayquaza | Dragapult Dudunsparce | 37.9 | 73 | -2.07 | 34.0 (53) | 48.3 (20) | 
+Mega Rayquaza | Greninja | 43.4 | 53 | -0.96 | 43.2 (44) | 44.4 (9) | 
+Mega Rayquaza | Cynthia's Garchomp | 62.7 | 51 | +1.82 | 60.5 (43) | 75.0 (8) | 
+Mega Rayquaza | Dragapult Dusknoir | 50.9 | 53 | +0.14 | 56.4 (39) | 35.7 (14) | 
+Mega Rayquaza | Toucannon | 44.4 | 36 | -0.67 | 42.9 (35) | 100.0 (1) | 
+Mega Rayquaza | Lopunny Dudunsparce | 38.0 | 43 | -1.58 | 40.4 (33) | 30.0 (10) | 
+Mega Rayquaza | OVERALL | 44.80331287148008 | 3421 |
+Slowking | Dragapult | 57.8 | 495 | +3.46 | 55.8 (218) | 59.3 (277) | 
+Slowking | Basic Box | 45.1 | 324 | -1.78 | 48.2 (182) | 41.1 (142) | 
+Slowking | Mega Excadrill | 49.6 | 236 | -0.13 | 50.9 (169) | 46.3 (67) | 
+Slowking | N's Zoroark | 50.9 | 266 | +0.29 | 52.9 (160) | 47.8 (106) | 
+Slowking | Mega Rayquaza | 49.1 | 197 | -0.26 | 53.3 (135) | 39.8 (62) | 
+Slowking | Ogerpon Meganium Hydrapple | 35.2 | 214 | -4.33 | 37.5 (129) | 31.8 (85) | 
+Slowking | Alakazam Dudunsparce | 31.8 | 174 | -4.80 | 38.9 (114) | 18.3 (60) | DISAGREE
+Slowking | Lucario Hariyama | 59.6 | 151 | +2.36 | 59.5 (103) | 59.7 (48) | 
+Slowking | Mega Venusaur | 32.1 | 112 | -3.78 | 33.7 (93) | 24.6 (19) | 
+Slowking | Rocket's Honchkrow | 63.0 | 126 | +2.91 | 58.8 (97) | 77.0 (29) | 
+Slowking | Dragapult Blaziken | 50.1 | 131 | +0.03 | 49.8 (81) | 50.7 (50) | 
+Slowking | Dhelmise | 38.6 | 126 | -2.55 | 41.4 (83) | 33.3 (43) | 
+Slowking | Mega Greninja | 63.6 | 54 | +2.00 | 63.6 (44) | 63.3 (10) | 
+Slowking | Talonflame Dusknoir | 45.6 | 90 | -0.84 | 46.2 (65) | 44.0 (25) | 
+Slowking | Mega Lucario | 68.3 | 62 | +2.88 | 63.4 (51) | 90.9 (11) | 
+Slowking | Ethan's Typhlosion | 30.6 | 73 | -3.32 | 33.9 (56) | 19.6 (17) | 
+Slowking | Festival Lead | 45.1 | 79 | -0.86 | 51.2 (56) | 30.4 (23) | 
+Slowking | Crustle | 52.5 | 101 | +0.50 | 50.0 (46) | 54.5 (55) | 
+Slowking | Dragapult Dudunsparce | 39.3 | 90 | -2.04 | 41.4 (54) | 36.1 (36) | 
+Slowking | Greninja | 48.8 | 43 | -0.15 | 45.9 (37) | 66.7 (6) | 
+Slowking | Cynthia's Garchomp | 40.4 | 75 | -1.66 | 42.8 (53) | 34.8 (22) | 
+Slowking | Dragapult Dusknoir | 50.2 | 83 | +0.04 | 47.5 (47) | 53.7 (36) | 
+Slowking | Toucannon | 28.7 | 36 | -2.56 | 29.0 (31) | 26.7 (5) | 
+Slowking | Lopunny Dudunsparce | 39.6 | 53 | -1.51 | 43.5 (36) | 31.4 (17) | 
+Slowking | OVERALL | 48.39422232862501 | 4177 |
+Ogerpon Meganium Hydrapple | Dragapult | 37.7 | 464 | -5.29 | 46.7 (189) | 31.5 (275) | DISAGREE
+Ogerpon Meganium Hydrapple | Basic Box | 59.5 | 287 | +3.21 | 59.2 (161) | 59.8 (126) | 
+Ogerpon Meganium Hydrapple | Mega Excadrill | 58.8 | 199 | +2.48 | 54.1 (125) | 66.7 (74) | 
+Ogerpon Meganium Hydrapple | N's Zoroark | 62.2 | 226 | +3.68 | 64.3 (156) | 57.6 (70) | 
+Ogerpon Meganium Hydrapple | Mega Rayquaza | 69.1 | 162 | +4.87 | 70.4 (117) | 65.9 (45) | 
+Ogerpon Meganium Hydrapple | Slowking | 62.3 | 214 | +3.60 | 62.3 (129) | 62.4 (85) | 
+Ogerpon Meganium Hydrapple | Alakazam Dudunsparce | 37.0 | 184 | -3.54 | 39.4 (109) | 33.3 (75) | 
+Ogerpon Meganium Hydrapple | Lucario Hariyama | 42.5 | 123 | -1.65 | 41.1 (90) | 46.5 (33) | 
+Ogerpon Meganium Hydrapple | Mega Venusaur | 48.8 | 108 | -0.26 | 51.6 (95) | 28.2 (13) | 
+Ogerpon Meganium Hydrapple | Rocket's Honchkrow | 45.6 | 84 | -0.80 | 48.3 (60) | 38.9 (24) | 
+Ogerpon Meganium Hydrapple | Dragapult Blaziken | 43.6 | 120 | -1.40 | 42.4 (66) | 45.1 (54) | 
+Ogerpon Meganium Hydrapple | Dhelmise | 61.1 | 119 | +2.41 | 57.7 (71) | 66.0 (48) | 
+Ogerpon Meganium Hydrapple | Mega Greninja | 68.3 | 62 | +2.88 | 67.2 (58) | 83.3 (4) | 
+Ogerpon Meganium Hydrapple | Talonflame Dusknoir | 50.2 | 87 | +0.04 | 46.8 (62) | 58.7 (25) | 
+Ogerpon Meganium Hydrapple | Mega Lucario | 54.3 | 54 | +0.64 | 57.2 (46) | 37.5 (8) | 
+Ogerpon Meganium Hydrapple | Ethan's Typhlosion | 11.6 | 63 | -6.09 | 9.8 (41) | 15.2 (22) | 
+Ogerpon Meganium Hydrapple | Festival Lead | 39.6 | 75 | -1.81 | 43.1 (48) | 33.3 (27) | 
+Ogerpon Meganium Hydrapple | Crustle | 35.1 | 96 | -2.93 | 36.7 (50) | 33.3 (46) | 
+Ogerpon Meganium Hydrapple | Dragapult Dudunsparce | 36.0 | 113 | -2.98 | 32.8 (58) | 39.4 (55) | 
+Ogerpon Meganium Hydrapple | Greninja | 60.8 | 62 | +1.69 | 62.0 (50) | 55.6 (12) | 
+Ogerpon Meganium Hydrapple | Cynthia's Garchomp | 80.8 | 52 | +4.44 | 78.8 (44) | 91.7 (8) | 
+Ogerpon Meganium Hydrapple | Dragapult Dusknoir | 42.8 | 67 | -1.18 | 50.0 (40) | 32.1 (27) | 
+Ogerpon Meganium Hydrapple | Toucannon | 25.2 | 41 | -3.18 | 25.2 (37) | 25.0 (4) | 
+Ogerpon Meganium Hydrapple | Lopunny Dudunsparce | 57.5 | 40 | +0.95 | 58.1 (31) | 55.6 (9) | 
+Ogerpon Meganium Hydrapple | OVERALL | 51.07438949131624 | 3781 |
+Alakazam Dudunsparce | Dragapult | 39.2 | 388 | -4.26 | 42.6 (205) | 35.3 (183) | 
+Alakazam Dudunsparce | Basic Box | 53.8 | 225 | +1.13 | 54.0 (145) | 53.3 (80) | 
+Alakazam Dudunsparce | Mega Excadrill | 58.9 | 168 | +2.31 | 61.3 (119) | 53.1 (49) | 
+Alakazam Dudunsparce | N's Zoroark | 49.1 | 194 | -0.24 | 50.3 (126) | 47.1 (68) | 
+Alakazam Dudunsparce | Mega Rayquaza | 54.8 | 138 | +1.14 | 56.9 (109) | 47.1 (29) | 
+Alakazam Dudunsparce | Slowking | 66.3 | 174 | +4.30 | 60.8 (114) | 76.7 (60) | DISAGREE
+Alakazam Dudunsparce | Ogerpon Meganium Hydrapple | 61.4 | 184 | +3.10 | 60.6 (109) | 62.7 (75) | 
+Alakazam Dudunsparce | Lucario Hariyama | 52.5 | 106 | +0.52 | 51.8 (92) | 57.1 (14) | 
+Alakazam Dudunsparce | Mega Venusaur | 63.2 | 105 | +2.70 | 60.9 (92) | 79.5 (13) | 
+Alakazam Dudunsparce | Rocket's Honchkrow | 30.7 | 90 | -3.65 | 29.1 (78) | 41.7 (12) | 
+Alakazam Dudunsparce | Dragapult Blaziken | 41.3 | 109 | -1.82 | 35.9 (66) | 49.6 (43) | 
+Alakazam Dudunsparce | Dhelmise | 49.4 | 81 | -0.11 | 53.1 (49) | 43.8 (32) | 
+Alakazam Dudunsparce | Mega Greninja | 51.8 | 56 | +0.27 | 53.1 (49) | 42.9 (7) | 
+Alakazam Dudunsparce | Talonflame Dusknoir | 43.8 | 73 | -1.05 | 45.6 (57) | 37.5 (16) | 
+Alakazam Dudunsparce | Mega Lucario | 60.8 | 68 | +1.78 | 59.6 (57) | 66.7 (11) | 
+Alakazam Dudunsparce | Ethan's Typhlosion | 71.0 | 77 | +3.68 | 69.6 (69) | 83.3 (8) | 
+Alakazam Dudunsparce | Festival Lead | 43.4 | 63 | -1.05 | 39.1 (46) | 54.9 (17) | 
+Alakazam Dudunsparce | Crustle | 18.4 | 76 | -5.51 | 25.0 (48) | 7.1 (28) | 
+Alakazam Dudunsparce | Dragapult Dudunsparce | 48.3 | 60 | -0.26 | 51.8 (38) | 42.4 (22) | 
+Alakazam Dudunsparce | Greninja | 43.0 | 38 | -0.87 | 43.8 (35) | 33.3 (3) | 
+Alakazam Dudunsparce | Cynthia's Garchomp | 37.4 | 57 | -1.90 | 39.7 (47) | 26.7 (10) | 
+Alakazam Dudunsparce | Dragapult Dusknoir | 56.9 | 48 | +0.96 | 56.9 (34) | 57.1 (14) | 
+Alakazam Dudunsparce | Toucannon | 41.7 | 36 | -1.00 | 45.5 (33) | 0.0 (3) | 
+Alakazam Dudunsparce | Lopunny Dudunsparce | 27.6 | 35 | -2.65 | 29.2 (24) | 24.2 (11) | 
+Alakazam Dudunsparce | OVERALL | 50.55808469188967 | 3251 |
+Lucario Hariyama | Dragapult | 45.6 | 308 | -1.56 | 46.6 (198) | 43.6 (110) | 
+Lucario Hariyama | Basic Box | 41.5 | 211 | -2.46 | 44.8 (148) | 33.9 (63) | 
+Lucario Hariyama | Mega Excadrill | 63.9 | 154 | +3.44 | 65.4 (129) | 56.0 (25) | 
+Lucario Hariyama | N's Zoroark | 65.6 | 154 | +3.87 | 65.8 (120) | 64.7 (34) | 
+Lucario Hariyama | Mega Rayquaza | 57.8 | 131 | +1.78 | 56.9 (106) | 61.3 (25) | 
+Lucario Hariyama | Slowking | 39.7 | 151 | -2.52 | 40.1 (103) | 38.9 (48) | 
+Lucario Hariyama | Ogerpon Meganium Hydrapple | 55.6 | 123 | +1.23 | 57.8 (90) | 49.5 (33) | 
+Lucario Hariyama | Alakazam Dudunsparce | 45.9 | 106 | -0.84 | 47.5 (92) | 35.7 (14) | 
+Lucario Hariyama | Mega Venusaur | 62.9 | 80 | +2.31 | 62.6 (74) | 66.7 (6) | 
+Lucario Hariyama | Rocket's Honchkrow | 45.5 | 77 | -0.80 | 48.2 (65) | 30.6 (12) | 
+Lucario Hariyama | Dragapult Blaziken | 38.4 | 93 | -2.25 | 39.9 (71) | 33.3 (22) | 
+Lucario Hariyama | Dhelmise | 11.0 | 82 | -7.07 | 12.3 (68) | 4.8 (14) | 
+Lucario Hariyama | Mega Greninja | 61.6 | 59 | +1.78 | 61.3 (56) | 66.7 (3) | 
+Lucario Hariyama | Talonflame Dusknoir | 57.4 | 54 | +1.09 | 60.9 (46) | 37.5 (8) | 
+Lucario Hariyama | Mega Lucario | 56.6 | 53 | +0.96 | 55.1 (49) | 75.0 (4) | 
+Lucario Hariyama | Ethan's Typhlosion | 72.3 | 53 | +3.25 | 71.5 (48) | 80.0 (5) | 
+Lucario Hariyama | Festival Lead | 30.5 | 81 | -3.52 | 31.1 (73) | 25.0 (8) | 
+Lucario Hariyama | Crustle | 74.4 | 60 | +3.79 | 74.4 (39) | 74.6 (21) | 
+Lucario Hariyama | Dragapult Dudunsparce | 47.3 | 62 | -0.42 | 49.3 (46) | 41.7 (16) | 
+Lucario Hariyama | Greninja | 52.3 | 58 | +0.35 | 50.0 (54) | 83.3 (4) | 
+Lucario Hariyama | Cynthia's Garchomp | 41.0 | 35 | -1.07 | 41.2 (34) | 33.3 (1) | 
+Lucario Hariyama | Dragapult Dusknoir | 55.2 | 35 | +0.62 | 55.6 (24) | 54.5 (11) | 
+Lucario Hariyama | Toucannon | 59.5 | 37 | +1.15 | 61.1 (36) | 0.0 (1) | 
+Lucario Hariyama | Lopunny Dudunsparce | 65.8 | 39 | +1.97 | 62.5 (32) | 81.0 (7) | 
+Lucario Hariyama | OVERALL | 51.81344537815127 | 2856 |
+Mega Venusaur | Dragapult | 48.0 | 222 | -0.58 | 48.3 (185) | 46.8 (37) | 
+Mega Venusaur | Basic Box | 49.9 | 161 | -0.03 | 51.3 (150) | 30.3 (11) | 
+Mega Venusaur | Mega Excadrill | 63.3 | 129 | +3.02 | 62.0 (122) | 85.7 (7) | 
+Mega Venusaur | N's Zoroark | 64.2 | 120 | +3.10 | 64.9 (114) | 50.0 (6) | 
+Mega Venusaur | Mega Rayquaza | 49.7 | 112 | -0.06 | 49.4 (104) | 54.2 (8) | 
+Mega Venusaur | Slowking | 66.1 | 112 | +3.40 | 65.9 (93) | 66.7 (19) | 
+Mega Venusaur | Ogerpon Meganium Hydrapple | 50.6 | 108 | +0.13 | 48.4 (95) | 66.7 (13) | 
+Mega Venusaur | Alakazam Dudunsparce | 36.5 | 105 | -2.77 | 39.1 (92) | 17.9 (13) | 
+Mega Venusaur | Lucario Hariyama | 36.7 | 80 | -2.39 | 36.9 (74) | 33.3 (6) | 
+Mega Venusaur | Rocket's Honchkrow | 44.8 | 70 | -0.88 | 45.0 (63) | 42.9 (7) | 
+Mega Venusaur | Dragapult Blaziken | 36.2 | 70 | -2.31 | 36.9 (65) | 26.7 (5) | 
+Mega Venusaur | Dhelmise | 58.3 | 52 | +1.20 | 55.3 (47) | 86.7 (5) | 
+Mega Venusaur | Mega Greninja | 61.0 | 59 | +1.69 | 58.9 (56) | 100.0 (3) | 
+Mega Venusaur | Talonflame Dusknoir | 55.8 | 43 | +0.76 | 54.8 (42) | 100.0 (1) | 
+Mega Venusaur | Mega Lucario | 52.0 | 50 | +0.28 | 53.5 (48) | 16.7 (2) | 
+Mega Venusaur | Ethan's Typhlosion | 22.4 | 49 | -3.86 | 23.4 (47) | 0.0 (2) | 
+Mega Venusaur | Festival Lead | 42.4 | 55 | -1.12 | 43.8 (51) | 25.0 (4) | 
+Mega Venusaur | Crustle | 49.0 | 51 | -0.14 | 45.5 (44) | 71.4 (7) | 
+Mega Venusaur | Dragapult Dudunsparce | 46.7 | 45 | -0.45 | 47.9 (39) | 38.9 (6) | 
+Mega Venusaur | Greninja | 45.4 | 47 | -0.63 | 44.2 (46) | 100.0 (1) | 
+Mega Venusaur | Cynthia's Garchomp | 94.3 | 35 | +5.24 | 93.9 (33) | 100.0 (2) | 
+Mega Venusaur | Dragapult Dusknoir | 50.8 | 42 | +0.10 | 53.7 (36) | 33.3 (6) | 
+Mega Venusaur | Toucannon | 57.3 | 25 | +0.73 | 57.3 (25) | - | 
+Mega Venusaur | Lopunny Dudunsparce | 34.5 | 29 | -1.67 | 36.0 (25) | 25.0 (4) | 
+Mega Venusaur | OVERALL | 52.23340464983598 | 2337 |
+Rocket's Honchkrow | Dragapult | 36.0 | 201 | -3.97 | 38.2 (129) | 31.9 (72) | 
+Rocket's Honchkrow | Basic Box | 53.3 | 167 | +0.85 | 55.4 (118) | 48.3 (49) | 
+Rocket's Honchkrow | Mega Excadrill | 54.3 | 138 | +1.02 | 52.9 (116) | 62.1 (22) | 
+Rocket's Honchkrow | N's Zoroark | 48.6 | 118 | -0.31 | 43.3 (97) | 73.0 (21) | 
+Rocket's Honchkrow | Mega Rayquaza | 64.6 | 82 | +2.65 | 65.3 (72) | 60.0 (10) | 
+Rocket's Honchkrow | Slowking | 36.8 | 126 | -2.97 | 41.2 (97) | 21.8 (29) | 
+Rocket's Honchkrow | Ogerpon Meganium Hydrapple | 52.8 | 84 | +0.51 | 51.7 (60) | 55.6 (24) | 
+Rocket's Honchkrow | Alakazam Dudunsparce | 66.3 | 90 | +3.09 | 68.8 (78) | 50.0 (12) | 
+Rocket's Honchkrow | Lucario Hariyama | 53.2 | 77 | +0.57 | 51.3 (65) | 63.9 (12) | 
+Rocket's Honchkrow | Mega Venusaur | 53.3 | 70 | +0.56 | 54.5 (63) | 42.9 (7) | 
+Rocket's Honchkrow | Dragapult Blaziken | 51.4 | 81 | +0.26 | 54.0 (63) | 42.6 (18) | 
+Rocket's Honchkrow | Dhelmise | 38.3 | 60 | -1.81 | 39.1 (46) | 35.7 (14) | 
+Rocket's Honchkrow | Mega Greninja | 42.2 | 49 | -1.10 | 38.5 (45) | 83.3 (4) | 
+Rocket's Honchkrow | Talonflame Dusknoir | 45.3 | 39 | -0.59 | 47.6 (35) | 25.0 (4) | 
+Rocket's Honchkrow | Mega Lucario | 58.6 | 37 | +1.04 | 62.5 (32) | 33.3 (5) | 
+Rocket's Honchkrow | Ethan's Typhlosion | 52.3 | 44 | +0.30 | 51.7 (40) | 58.3 (4) | 
+Rocket's Honchkrow | Festival Lead | 22.0 | 47 | -3.84 | 22.5 (40) | 19.0 (7) | 
+Rocket's Honchkrow | Crustle | 67.3 | 56 | +2.58 | 70.1 (49) | 47.6 (7) | 
+Rocket's Honchkrow | Dragapult Dudunsparce | 47.3 | 55 | -0.40 | 50.3 (51) | 8.3 (4) | 
+Rocket's Honchkrow | Greninja | 52.8 | 36 | +0.33 | 52.9 (34) | 50.0 (2) | 
+Rocket's Honchkrow | Cynthia's Garchomp | 35.9 | 39 | -1.76 | 35.1 (37) | 50.0 (2) | 
+Rocket's Honchkrow | Dragapult Dusknoir | 38.6 | 38 | -1.41 | 36.7 (30) | 45.8 (8) | 
+Rocket's Honchkrow | Toucannon | 19.7 | 22 | -2.84 | 16.7 (20) | 50.0 (2) | 
+Rocket's Honchkrow | Lopunny Dudunsparce | 75.0 | 24 | +2.45 | 73.9 (23) | 100.0 (1) | 
+Rocket's Honchkrow | OVERALL | 51.5307634164777 | 2205 |
+Dragapult Blaziken | Dragapult | 45.1 | 289 | -1.67 | 47.8 (134) | 42.8 (155) | 
+Dragapult Blaziken | Basic Box | 42.0 | 158 | -2.02 | 43.1 (96) | 40.3 (62) | 
+Dragapult Blaziken | Mega Excadrill | 62.9 | 125 | +2.89 | 61.6 (85) | 65.8 (40) | 
+Dragapult Blaziken | N's Zoroark | 44.2 | 117 | -1.26 | 52.8 (72) | 30.4 (45) | DISAGREE
+Dragapult Blaziken | Mega Rayquaza | 58.2 | 87 | +1.54 | 65.2 (69) | 31.5 (18) | 
+Dragapult Blaziken | Slowking | 47.8 | 131 | -0.50 | 49.8 (81) | 44.7 (50) | 
+Dragapult Blaziken | Ogerpon Meganium Hydrapple | 53.6 | 120 | +0.79 | 57.6 (66) | 48.8 (54) | 
+Dragapult Blaziken | Alakazam Dudunsparce | 54.1 | 109 | +0.86 | 63.1 (66) | 40.3 (43) | DISAGREE
+Dragapult Blaziken | Lucario Hariyama | 58.8 | 93 | +1.69 | 59.6 (71) | 56.1 (22) | 
+Dragapult Blaziken | Mega Venusaur | 63.3 | 70 | +2.23 | 63.1 (65) | 66.7 (5) | 
+Dragapult Blaziken | Rocket's Honchkrow | 47.7 | 81 | -0.41 | 46.0 (63) | 53.7 (18) | 
+Dragapult Blaziken | Dhelmise | 46.1 | 60 | -0.60 | 42.1 (38) | 53.0 (22) | 
+Dragapult Blaziken | Mega Greninja | 48.9 | 45 | -0.15 | 47.7 (37) | 54.2 (8) | 
+Dragapult Blaziken | Talonflame Dusknoir | 54.3 | 43 | +0.56 | 49.5 (35) | 75.0 (8) | 
+Dragapult Blaziken | Mega Lucario | 56.6 | 33 | +0.75 | 60.7 (28) | 33.3 (5) | 
+Dragapult Blaziken | Ethan's Typhlosion | 71.0 | 46 | +2.85 | 65.5 (28) | 79.6 (18) | 
+Dragapult Blaziken | Festival Lead | 47.0 | 39 | -0.37 | 47.8 (30) | 44.4 (9) | 
+Dragapult Blaziken | Crustle | 39.9 | 51 | -1.45 | 47.3 (31) | 28.3 (20) | 
+Dragapult Blaziken | Dragapult Dudunsparce | 50.3 | 61 | +0.04 | 51.9 (45) | 45.8 (16) | 
+Dragapult Blaziken | Greninja | 54.8 | 31 | +0.54 | 52.0 (25) | 66.7 (6) | 
+Dragapult Blaziken | Cynthia's Garchomp | 21.4 | 28 | -3.02 | 25.0 (24) | 0.0 (4) | 
+Dragapult Blaziken | Dragapult Dusknoir | 50.0 | 32 | +0.00 | 58.8 (17) | 40.0 (15) | 
+Dragapult Blaziken | Toucannon | 60.0 | 20 | +0.89 | 60.0 (20) | - | 
+Dragapult Blaziken | Lopunny Dudunsparce | 58.0 | 23 | +0.76 | 46.7 (15) | 79.2 (8) | 
+Dragapult Blaziken | OVERALL | 51.726869399147944 | 2269 |
+Dhelmise | Dragapult | 56.0 | 256 | +1.92 | 53.8 (117) | 57.8 (139) | 
+Dhelmise | Basic Box | 35.4 | 129 | -3.32 | 32.3 (65) | 38.5 (64) | 
+Dhelmise | Mega Excadrill | 41.3 | 126 | -1.96 | 45.0 (94) | 30.2 (32) | 
+Dhelmise | N's Zoroark | 29.2 | 121 | -4.58 | 34.2 (77) | 20.5 (44) | 
+Dhelmise | Mega Rayquaza | 33.3 | 87 | -3.11 | 29.3 (58) | 41.4 (29) | 
+Dhelmise | Slowking | 59.3 | 126 | +2.08 | 58.2 (83) | 61.2 (43) | 
+Dhelmise | Ogerpon Meganium Hydrapple | 37.5 | 119 | -2.72 | 42.3 (71) | 30.6 (48) | 
+Dhelmise | Alakazam Dudunsparce | 46.9 | 81 | -0.56 | 46.9 (49) | 46.9 (32) | 
+Dhelmise | Lucario Hariyama | 87.8 | 82 | +6.85 | 87.3 (68) | 90.5 (14) | 
+Dhelmise | Mega Venusaur | 41.0 | 52 | -1.29 | 44.7 (47) | 6.7 (5) | 
+Dhelmise | Rocket's Honchkrow | 60.0 | 60 | +1.55 | 60.9 (46) | 57.1 (14) | 
+Dhelmise | Dragapult Blaziken | 51.1 | 60 | +0.17 | 57.9 (38) | 39.4 (22) | 
+Dhelmise | Mega Greninja | 36.0 | 38 | -1.73 | 36.7 (30) | 33.3 (8) | 
+Dhelmise | Talonflame Dusknoir | 39.1 | 46 | -1.47 | 31.4 (35) | 63.6 (11) | 
+Dhelmise | Mega Lucario | 83.3 | 42 | +4.32 | 81.1 (37) | 100.0 (5) | 
+Dhelmise | Ethan's Typhlosion | 68.6 | 34 | +2.17 | 70.8 (24) | 63.3 (10) | 
+Dhelmise | Festival Lead | 31.5 | 37 | -2.25 | 29.3 (25) | 36.1 (12) | 
+Dhelmise | Crustle | 40.2 | 44 | -1.31 | 38.9 (18) | 41.0 (26) | 
+Dhelmise | Dragapult Dudunsparce | 56.7 | 50 | +0.94 | 51.6 (31) | 64.9 (19) | 
+Dhelmise | Greninja | 60.4 | 32 | +1.18 | 52.0 (25) | 90.5 (7) | 
+Dhelmise | Cynthia's Garchomp | 41.0 | 26 | -0.92 | 40.0 (20) | 44.4 (6) | 
+Dhelmise | Dragapult Dusknoir | 55.3 | 41 | +0.68 | 54.2 (24) | 56.9 (17) | 
+Dhelmise | Toucannon | 42.0 | 23 | -0.76 | 42.9 (21) | 33.3 (2) | 
+Dhelmise | Lopunny Dudunsparce | 46.7 | 25 | -0.33 | 52.1 (16) | 37.0 (9) | 
+Dhelmise | OVERALL | 48.13478330146591 | 2092 |
+Mega Greninja | Dragapult | 42.4 | 129 | -1.73 | 42.2 (102) | 43.2 (27) | 
+Mega Greninja | Basic Box | 45.3 | 81 | -0.85 | 44.9 (72) | 48.1 (9) | 
+Mega Greninja | Mega Excadrill | 38.9 | 78 | -1.96 | 41.7 (68) | 20.0 (10) | 
+Mega Greninja | N's Zoroark | 46.6 | 83 | -0.62 | 46.3 (77) | 50.0 (6) | 
+Mega Greninja | Mega Rayquaza | 44.6 | 65 | -0.87 | 43.3 (60) | 60.0 (5) | 
+Mega Greninja | Slowking | 35.8 | 54 | -2.09 | 36.4 (44) | 33.3 (10) | 
+Mega Greninja | Ogerpon Meganium Hydrapple | 31.2 | 62 | -2.96 | 32.8 (58) | 8.3 (4) | 
+Mega Greninja | Alakazam Dudunsparce | 48.2 | 56 | -0.27 | 46.9 (49) | 57.1 (7) | 
+Mega Greninja | Lucario Hariyama | 37.9 | 59 | -1.87 | 38.1 (56) | 33.3 (3) | 
+Mega Greninja | Mega Venusaur | 39.0 | 59 | -1.69 | 41.1 (56) | 0.0 (3) | 
+Mega Greninja | Rocket's Honchkrow | 56.5 | 49 | +0.90 | 60.7 (45) | 8.3 (4) | 
+Mega Greninja | Dragapult Blaziken | 46.7 | 45 | -0.45 | 50.5 (37) | 29.2 (8) | 
+Mega Greninja | Dhelmise | 62.3 | 38 | +1.51 | 63.3 (30) | 58.3 (8) | 
+Mega Greninja | Talonflame Dusknoir | 39.4 | 33 | -1.22 | 41.9 (31) | 0.0 (2) | 
+Mega Greninja | Mega Lucario | 54.2 | 24 | +0.41 | 56.5 (23) | 0.0 (1) | 
+Mega Greninja | Ethan's Typhlosion | 67.7 | 31 | +1.98 | 69.0 (29) | 50.0 (2) | 
+Mega Greninja | Festival Lead | 51.0 | 34 | +0.11 | 46.2 (31) | 100.0 (3) | 
+Mega Greninja | Crustle | 34.4 | 32 | -1.77 | 34.5 (29) | 33.3 (3) | 
+Mega Greninja | Dragapult Dudunsparce | 23.3 | 30 | -2.92 | 25.0 (28) | 0.0 (2) | 
+Mega Greninja | Greninja | 30.0 | 30 | -2.19 | 30.0 (30) | - | 
+Mega Greninja | Cynthia's Garchomp | 48.6 | 24 | -0.14 | 50.0 (20) | 41.7 (4) | 
+Mega Greninja | Dragapult Dusknoir | 45.8 | 24 | -0.41 | 45.5 (22) | 50.0 (2) | 
+Mega Greninja | Lopunny Dudunsparce | 47.8 | 23 | -0.21 | 50.0 (22) | 0.0 (1) | 
+Mega Greninja | OVERALL | 45.74460093896714 | 1420 |
+Talonflame Dusknoir | Dragapult | 39.6 | 171 | -2.73 | 52.1 (105) | 19.7 (66) | DISAGREE
+Talonflame Dusknoir | Basic Box | 44.9 | 118 | -1.10 | 44.0 (84) | 47.1 (34) | 
+Talonflame Dusknoir | Mega Excadrill | 51.3 | 100 | +0.27 | 51.0 (83) | 52.9 (17) | 
+Talonflame Dusknoir | N's Zoroark | 46.5 | 86 | -0.65 | 52.7 (69) | 21.6 (17) | 
+Talonflame Dusknoir | Mega Rayquaza | 54.2 | 75 | +0.73 | 54.1 (61) | 54.8 (14) | 
+Talonflame Dusknoir | Slowking | 53.3 | 90 | +0.63 | 53.8 (65) | 52.0 (25) | 
+Talonflame Dusknoir | Ogerpon Meganium Hydrapple | 49.0 | 87 | -0.18 | 53.2 (62) | 38.7 (25) | 
+Talonflame Dusknoir | Alakazam Dudunsparce | 56.2 | 73 | +1.05 | 54.4 (57) | 62.5 (16) | 
+Talonflame Dusknoir | Lucario Hariyama | 42.6 | 54 | -1.09 | 39.1 (46) | 62.5 (8) | 
+Talonflame Dusknoir | Mega Venusaur | 44.2 | 43 | -0.76 | 45.2 (42) | 0.0 (1) | 
+Talonflame Dusknoir | Rocket's Honchkrow | 53.0 | 39 | +0.37 | 50.5 (35) | 75.0 (4) | 
+Talonflame Dusknoir | Dragapult Blaziken | 45.0 | 43 | -0.66 | 49.5 (35) | 25.0 (8) | 
+Talonflame Dusknoir | Dhelmise | 60.9 | 46 | +1.47 | 68.6 (35) | 36.4 (11) | 
+Talonflame Dusknoir | Mega Greninja | 60.6 | 33 | +1.22 | 58.1 (31) | 100.0 (2) | 
+Talonflame Dusknoir | Mega Lucario | 40.0 | 30 | -1.10 | 37.9 (29) | 100.0 (1) | 
+Talonflame Dusknoir | Ethan's Typhlosion | 55.3 | 38 | +0.65 | 52.9 (34) | 75.0 (4) | 
+Talonflame Dusknoir | Festival Lead | 71.1 | 38 | +2.60 | 70.6 (34) | 75.0 (4) | 
+Talonflame Dusknoir | Crustle | 57.6 | 33 | +0.87 | 44.4 (18) | 73.3 (15) | 
+Talonflame Dusknoir | Dragapult Dudunsparce | 48.0 | 34 | -0.23 | 51.9 (27) | 33.3 (7) | 
+Talonflame Dusknoir | Greninja | 38.9 | 18 | -0.94 | 41.2 (17) | 0.0 (1) | 
+Talonflame Dusknoir | Cynthia's Garchomp | 48.0 | 25 | -0.20 | 47.6 (21) | 50.0 (4) | 
+Talonflame Dusknoir | Dragapult Dusknoir | 36.0 | 25 | -1.40 | 36.8 (19) | 33.3 (6) | 
+Talonflame Dusknoir | Toucannon | 50.0 | 26 | +0.00 | 50.0 (24) | 50.0 (2) | 
+Talonflame Dusknoir | Lopunny Dudunsparce | 25.0 | 16 | -2.00 | 20.0 (15) | 100.0 (1) | 
+Talonflame Dusknoir | OVERALL | 50.48726907630522 | 1660 |
+Mega Lucario | Dragapult | 36.3 | 133 | -3.15 | 38.6 (102) | 29.0 (31) | 
+Mega Lucario | Basic Box | 41.2 | 89 | -1.66 | 45.2 (76) | 17.9 (13) | 
+Mega Lucario | Mega Excadrill | 62.6 | 91 | +2.41 | 61.4 (83) | 75.0 (8) | 
+Mega Lucario | N's Zoroark | 62.5 | 89 | +2.37 | 66.2 (74) | 44.4 (15) | 
+Mega Lucario | Mega Rayquaza | 60.0 | 80 | +1.79 | 60.6 (71) | 55.6 (9) | 
+Mega Lucario | Slowking | 31.2 | 62 | -2.96 | 35.9 (51) | 9.1 (11) | 
+Mega Lucario | Ogerpon Meganium Hydrapple | 45.1 | 54 | -0.73 | 42.0 (46) | 62.5 (8) | 
+Mega Lucario | Alakazam Dudunsparce | 38.7 | 68 | -1.86 | 40.4 (57) | 30.3 (11) | 
+Mega Lucario | Lucario Hariyama | 43.4 | 53 | -0.96 | 44.9 (49) | 25.0 (4) | 
+Mega Lucario | Mega Venusaur | 46.0 | 50 | -0.57 | 45.1 (48) | 66.7 (2) | 
+Mega Lucario | Rocket's Honchkrow | 39.6 | 37 | -1.26 | 37.5 (32) | 53.3 (5) | 
+Mega Lucario | Dragapult Blaziken | 41.4 | 33 | -0.99 | 39.3 (28) | 53.3 (5) | 
+Mega Lucario | Dhelmise | 16.7 | 42 | -4.32 | 18.9 (37) | 0.0 (5) | 
+Mega Lucario | Mega Greninja | 45.8 | 24 | -0.41 | 43.5 (23) | 100.0 (1) | 
+Mega Lucario | Talonflame Dusknoir | 60.0 | 30 | +1.10 | 62.1 (29) | 0.0 (1) | 
+Mega Lucario | Ethan's Typhlosion | 56.5 | 36 | +0.78 | 58.1 (35) | 0.0 (1) | 
+Mega Lucario | Festival Lead | 37.6 | 31 | -1.38 | 30.9 (27) | 83.3 (4) | 
+Mega Lucario | Crustle | 55.6 | 27 | +0.58 | 54.2 (24) | 66.7 (3) | 
+Mega Lucario | Dragapult Dudunsparce | 50.5 | 33 | +0.06 | 58.3 (28) | 6.7 (5) | 
+Mega Lucario | Greninja | 43.0 | 31 | -0.78 | 43.3 (30) | 33.3 (1) | 
+Mega Lucario | Cynthia's Garchomp | 71.4 | 21 | +1.96 | 66.7 (18) | 100.0 (3) | 
+Mega Lucario | Dragapult Dusknoir | 34.8 | 23 | -1.46 | 35.0 (20) | 33.3 (3) | 
+Mega Lucario | Lopunny Dudunsparce | 50.0 | 18 | +0.00 | 50.0 (18) | - | 
+Mega Lucario | OVERALL | 48.5187744759272 | 1447 |
+Ethan's Typhlosion | Dragapult | 32.6 | 175 | -4.61 | 38.1 (104) | 24.4 (71) | 
+Ethan's Typhlosion | Basic Box | 51.4 | 105 | +0.29 | 48.8 (82) | 60.9 (23) | 
+Ethan's Typhlosion | Mega Excadrill | 80.0 | 110 | +6.29 | 78.4 (94) | 89.6 (16) | 
+Ethan's Typhlosion | N's Zoroark | 58.0 | 85 | +1.48 | 60.6 (66) | 49.1 (19) | 
+Ethan's Typhlosion | Mega Rayquaza | 69.5 | 71 | +3.28 | 66.7 (60) | 84.8 (11) | 
+Ethan's Typhlosion | Slowking | 68.9 | 73 | +3.24 | 66.1 (56) | 78.4 (17) | 
+Ethan's Typhlosion | Ogerpon Meganium Hydrapple | 87.8 | 63 | +6.01 | 90.2 (41) | 83.3 (22) | 
+Ethan's Typhlosion | Alakazam Dudunsparce | 28.1 | 77 | -3.84 | 30.4 (69) | 8.3 (8) | 
+Ethan's Typhlosion | Lucario Hariyama | 27.0 | 53 | -3.34 | 27.8 (48) | 20.0 (5) | 
+Ethan's Typhlosion | Mega Venusaur | 77.6 | 49 | +3.86 | 76.6 (47) | 100.0 (2) | 
+Ethan's Typhlosion | Rocket's Honchkrow | 45.5 | 44 | -0.60 | 46.7 (40) | 33.3 (4) | 
+Ethan's Typhlosion | Dragapult Blaziken | 27.5 | 46 | -3.05 | 33.3 (28) | 18.5 (18) | 
+Ethan's Typhlosion | Dhelmise | 30.4 | 34 | -2.29 | 29.2 (24) | 33.3 (10) | 
+Ethan's Typhlosion | Mega Greninja | 32.3 | 31 | -1.98 | 31.0 (29) | 50.0 (2) | 
+Ethan's Typhlosion | Talonflame Dusknoir | 44.7 | 38 | -0.65 | 47.1 (34) | 25.0 (4) | 
+Ethan's Typhlosion | Mega Lucario | 42.6 | 36 | -0.89 | 41.0 (35) | 100.0 (1) | 
+Ethan's Typhlosion | Festival Lead | 27.3 | 33 | -2.61 | 33.3 (24) | 11.1 (9) | 
+Ethan's Typhlosion | Crustle | 67.6 | 34 | +2.06 | 77.3 (22) | 50.0 (12) | 
+Ethan's Typhlosion | Dragapult Dudunsparce | 37.5 | 40 | -1.58 | 35.7 (28) | 41.7 (12) | 
+Ethan's Typhlosion | Greninja | 35.9 | 26 | -1.44 | 33.3 (24) | 66.7 (2) | 
+Ethan's Typhlosion | Cynthia's Garchomp | 37.2 | 26 | -1.31 | 36.4 (22) | 41.7 (4) | 
+Ethan's Typhlosion | Dragapult Dusknoir | 21.4 | 28 | -3.02 | 19.7 (22) | 27.8 (6) | 
+Ethan's Typhlosion | Lopunny Dudunsparce | 29.4 | 17 | -1.70 | 30.8 (13) | 25.0 (4) | 
+Ethan's Typhlosion | OVERALL | 50.97059787059788 | 1628 |
+Festival Lead | Dragapult | 37.2 | 165 | -3.30 | 44.4 (96) | 27.1 (69) | DISAGREE
+Festival Lead | Basic Box | 52.7 | 100 | +0.53 | 62.1 (65) | 35.2 (35) | DISAGREE
+Festival Lead | Mega Excadrill | 48.7 | 106 | -0.26 | 48.1 (90) | 52.1 (16) | 
+Festival Lead | N's Zoroark | 70.8 | 88 | +3.91 | 66.7 (61) | 80.2 (27) | 
+Festival Lead | Mega Rayquaza | 53.8 | 78 | +0.68 | 53.2 (62) | 56.2 (16) | 
+Festival Lead | Slowking | 52.7 | 79 | +0.49 | 47.6 (56) | 65.2 (23) | 
+Festival Lead | Ogerpon Meganium Hydrapple | 56.9 | 75 | +1.19 | 55.6 (48) | 59.3 (27) | 
+Festival Lead | Alakazam Dudunsparce | 52.9 | 63 | +0.46 | 58.7 (46) | 37.3 (17) | 
+Festival Lead | Lucario Hariyama | 68.7 | 81 | +3.37 | 68.0 (73) | 75.0 (8) | 
+Festival Lead | Mega Venusaur | 57.0 | 55 | +1.03 | 55.6 (51) | 75.0 (4) | 
+Festival Lead | Rocket's Honchkrow | 77.3 | 47 | +3.74 | 77.5 (40) | 76.2 (7) | 
+Festival Lead | Dragapult Blaziken | 49.6 | 39 | -0.05 | 51.1 (30) | 44.4 (9) | 
+Festival Lead | Dhelmise | 66.7 | 37 | +2.03 | 69.3 (25) | 61.1 (12) | 
+Festival Lead | Mega Greninja | 48.0 | 34 | -0.23 | 52.7 (31) | 0.0 (3) | 
+Festival Lead | Talonflame Dusknoir | 28.9 | 38 | -2.60 | 29.4 (34) | 25.0 (4) | 
+Festival Lead | Mega Lucario | 60.2 | 31 | +1.14 | 67.9 (27) | 8.3 (4) | 
+Festival Lead | Ethan's Typhlosion | 72.7 | 33 | +2.61 | 66.7 (24) | 88.9 (9) | 
+Festival Lead | Crustle | 67.8 | 29 | +1.92 | 83.3 (18) | 42.4 (11) | 
+Festival Lead | Dragapult Dudunsparce | 30.3 | 44 | -2.61 | 29.4 (34) | 33.3 (10) | 
+Festival Lead | Greninja | 36.7 | 20 | -1.19 | 31.4 (17) | 66.7 (3) | 
+Festival Lead | Cynthia's Garchomp | 87.5 | 24 | +3.67 | 87.0 (23) | 100.0 (1) | 
+Festival Lead | Dragapult Dusknoir | 45.0 | 20 | -0.45 | 38.5 (13) | 57.1 (7) | 
+Festival Lead | Lopunny Dudunsparce | 60.0 | 20 | +0.89 | 52.9 (17) | 100.0 (3) | 
+Festival Lead | OVERALL | 54.412909794339235 | 1637 |
+Crustle | Dragapult | 62.8 | 268 | +4.19 | 71.4 (92) | 58.3 (176) | 
+Crustle | Basic Box | 55.2 | 140 | +1.24 | 60.6 (71) | 49.8 (69) | 
+Crustle | Mega Excadrill | 18.1 | 120 | -7.00 | 18.5 (81) | 17.1 (39) | 
+Crustle | N's Zoroark | 69.9 | 123 | +4.42 | 66.7 (66) | 73.7 (57) | 
+Crustle | Mega Rayquaza | 37.6 | 62 | -1.95 | 39.5 (43) | 33.3 (19) | 
+Crustle | Slowking | 45.5 | 101 | -0.90 | 50.0 (46) | 41.8 (55) | 
+Crustle | Ogerpon Meganium Hydrapple | 59.0 | 96 | +1.77 | 62.7 (50) | 55.1 (46) | 
+Crustle | Alakazam Dudunsparce | 80.3 | 76 | +5.28 | 75.0 (48) | 89.3 (28) | 
+Crustle | Lucario Hariyama | 24.4 | 60 | -3.96 | 25.6 (39) | 22.2 (21) | 
+Crustle | Mega Venusaur | 49.0 | 51 | -0.14 | 54.5 (44) | 14.3 (7) | 
+Crustle | Rocket's Honchkrow | 31.5 | 56 | -2.76 | 29.3 (49) | 47.6 (7) | 
+Crustle | Dragapult Blaziken | 55.6 | 51 | +0.79 | 50.5 (31) | 63.3 (20) | 
+Crustle | Dhelmise | 58.3 | 44 | +1.11 | 61.1 (18) | 56.4 (26) | 
+Crustle | Mega Greninja | 65.6 | 32 | +1.77 | 65.5 (29) | 66.7 (3) | 
+Crustle | Talonflame Dusknoir | 39.4 | 33 | -1.22 | 55.6 (18) | 20.0 (15) | 
+Crustle | Mega Lucario | 44.4 | 27 | -0.58 | 45.8 (24) | 33.3 (3) | 
+Crustle | Ethan's Typhlosion | 29.4 | 34 | -2.40 | 22.7 (22) | 41.7 (12) | 
+Crustle | Festival Lead | 29.9 | 29 | -2.17 | 16.7 (18) | 51.5 (11) | 
+Crustle | Dragapult Dudunsparce | 40.0 | 45 | -1.34 | 46.2 (26) | 31.6 (19) | 
+Crustle | Greninja | 48.1 | 27 | -0.19 | 57.1 (21) | 16.7 (6) | 
+Crustle | Cynthia's Garchomp | 74.2 | 22 | +2.27 | 73.3 (15) | 76.2 (7) | 
+Crustle | Dragapult Dusknoir | 58.3 | 28 | +0.88 | 59.5 (14) | 57.1 (14) | 
+Crustle | Toucannon | 52.1 | 16 | +0.17 | 46.2 (13) | 77.8 (3) | 
+Crustle | OVERALL | 51.17555676262901 | 1841 |
+Dragapult Dudunsparce | Dragapult | 45.3 | 223 | -1.41 | 41.6 (89) | 47.8 (134) | 
+Dragapult Dudunsparce | Basic Box | 50.5 | 138 | +0.11 | 59.1 (75) | 40.2 (63) | DISAGREE
+Dragapult Dudunsparce | Mega Excadrill | 44.9 | 89 | -0.95 | 53.3 (55) | 31.4 (34) | DISAGREE
+Dragapult Dudunsparce | N's Zoroark | 39.2 | 103 | -2.20 | 40.9 (62) | 36.6 (41) | 
+Dragapult Dudunsparce | Mega Rayquaza | 61.2 | 73 | +1.91 | 66.0 (53) | 48.3 (20) | 
+Dragapult Dudunsparce | Slowking | 59.3 | 90 | +1.76 | 58.0 (54) | 61.1 (36) | 
+Dragapult Dudunsparce | Ogerpon Meganium Hydrapple | 62.5 | 113 | +2.67 | 67.2 (58) | 57.6 (55) | 
+Dragapult Dudunsparce | Alakazam Dudunsparce | 48.3 | 60 | -0.26 | 46.5 (38) | 51.5 (22) | 
+Dragapult Dudunsparce | Lucario Hariyama | 48.9 | 62 | -0.17 | 49.3 (46) | 47.9 (16) | 
+Dragapult Dudunsparce | Mega Venusaur | 51.1 | 45 | +0.15 | 50.4 (39) | 55.6 (6) | 
+Dragapult Dudunsparce | Rocket's Honchkrow | 50.9 | 55 | +0.13 | 48.4 (51) | 83.3 (4) | 
+Dragapult Dudunsparce | Dragapult Blaziken | 48.6 | 61 | -0.21 | 47.4 (45) | 52.1 (16) | 
+Dragapult Dudunsparce | Dhelmise | 42.7 | 50 | -1.04 | 48.4 (31) | 33.3 (19) | 
+Dragapult Dudunsparce | Mega Greninja | 76.7 | 30 | +2.92 | 75.0 (28) | 100.0 (2) | 
+Dragapult Dudunsparce | Talonflame Dusknoir | 51.0 | 34 | +0.11 | 48.1 (27) | 61.9 (7) | 
+Dragapult Dudunsparce | Mega Lucario | 47.5 | 33 | -0.29 | 40.5 (28) | 86.7 (5) | 
+Dragapult Dudunsparce | Ethan's Typhlosion | 60.0 | 40 | +1.26 | 64.3 (28) | 50.0 (12) | 
+Dragapult Dudunsparce | Festival Lead | 68.9 | 44 | +2.51 | 70.6 (34) | 63.3 (10) | 
+Dragapult Dudunsparce | Crustle | 57.8 | 45 | +1.04 | 53.8 (26) | 63.2 (19) | 
+Dragapult Dudunsparce | Greninja | 57.6 | 22 | +0.71 | 58.8 (17) | 53.3 (5) | 
+Dragapult Dudunsparce | Cynthia's Garchomp | 46.7 | 20 | -0.30 | 49.0 (17) | 33.3 (3) | 
+Dragapult Dudunsparce | Dragapult Dusknoir | 57.8 | 34 | +0.91 | 81.2 (16) | 37.0 (18) | 
+Dragapult Dudunsparce | Toucannon | 80.7 | 19 | +2.68 | 77.1 (16) | 100.0 (3) | 
+Dragapult Dudunsparce | OVERALL | 54.18534069981583 | 1810 |
+Greninja | Dragapult | 37.5 | 119 | -2.72 | 40.5 (93) | 26.9 (26) | 
+Greninja | Basic Box | 58.8 | 85 | +1.63 | 56.3 (71) | 71.4 (14) | 
+Greninja | Mega Excadrill | 52.4 | 56 | +0.36 | 54.9 (51) | 26.7 (5) | 
+Greninja | N's Zoroark | 59.2 | 71 | +1.54 | 60.3 (63) | 50.0 (8) | 
+Greninja | Mega Rayquaza | 56.6 | 53 | +0.96 | 56.8 (44) | 55.6 (9) | 
+Greninja | Slowking | 51.2 | 43 | +0.15 | 54.1 (37) | 33.3 (6) | 
+Greninja | Ogerpon Meganium Hydrapple | 38.2 | 62 | -1.86 | 38.0 (50) | 38.9 (12) | 
+Greninja | Alakazam Dudunsparce | 56.1 | 38 | +0.76 | 55.2 (35) | 66.7 (3) | 
+Greninja | Lucario Hariyama | 47.1 | 58 | -0.44 | 50.0 (54) | 8.3 (4) | 
+Greninja | Mega Venusaur | 53.9 | 47 | +0.53 | 55.1 (46) | 0.0 (1) | 
+Greninja | Rocket's Honchkrow | 47.2 | 36 | -0.33 | 47.1 (34) | 50.0 (2) | 
+Greninja | Dragapult Blaziken | 45.2 | 31 | -0.54 | 48.0 (25) | 33.3 (6) | 
+Greninja | Dhelmise | 38.5 | 32 | -1.30 | 48.0 (25) | 4.8 (7) | 
+Greninja | Mega Greninja | 70.0 | 30 | +2.19 | 70.0 (30) | - | 
+Greninja | Talonflame Dusknoir | 61.1 | 18 | +0.94 | 58.8 (17) | 100.0 (1) | 
+Greninja | Mega Lucario | 55.9 | 31 | +0.66 | 56.7 (30) | 33.3 (1) | 
+Greninja | Ethan's Typhlosion | 62.8 | 26 | +1.31 | 66.7 (24) | 16.7 (2) | 
+Greninja | Festival Lead | 61.7 | 20 | +1.04 | 66.7 (17) | 33.3 (3) | 
+Greninja | Crustle | 51.9 | 27 | +0.19 | 42.9 (21) | 83.3 (6) | 
+Greninja | Dragapult Dudunsparce | 39.4 | 22 | -0.99 | 41.2 (17) | 33.3 (5) | 
+Greninja | Cynthia's Garchomp | 43.8 | 16 | -0.50 | 43.8 (16) | - | 
+Greninja | Lopunny Dudunsparce | 63.6 | 22 | +1.28 | 66.7 (21) | 0.0 (1) | 
+Greninja | OVERALL | 51.34183114035087 | 1216 |
+Cynthia's Garchomp | Dragapult | 54.4 | 117 | +0.96 | 54.7 (75) | 54.0 (42) | 
+Cynthia's Garchomp | Basic Box | 45.0 | 77 | -0.87 | 45.0 (60) | 45.1 (17) | 
+Cynthia's Garchomp | Mega Excadrill | 58.6 | 87 | +1.61 | 56.8 (74) | 69.2 (13) | 
+Cynthia's Garchomp | N's Zoroark | 66.1 | 62 | +2.54 | 68.6 (51) | 54.5 (11) | 
+Cynthia's Garchomp | Mega Rayquaza | 37.3 | 51 | -1.82 | 39.5 (43) | 25.0 (8) | 
+Cynthia's Garchomp | Slowking | 57.8 | 75 | +1.35 | 56.0 (53) | 62.1 (22) | 
+Cynthia's Garchomp | Ogerpon Meganium Hydrapple | 17.3 | 52 | -4.71 | 19.7 (44) | 4.2 (8) | 
+Cynthia's Garchomp | Alakazam Dudunsparce | 60.2 | 57 | +1.55 | 58.9 (47) | 66.7 (10) | 
+Cynthia's Garchomp | Lucario Hariyama | 58.1 | 35 | +0.96 | 58.8 (34) | 33.3 (1) | 
+Cynthia's Garchomp | Mega Venusaur | 5.7 | 35 | -5.24 | 6.1 (33) | 0.0 (2) | 
+Cynthia's Garchomp | Rocket's Honchkrow | 64.1 | 39 | +1.76 | 64.9 (37) | 50.0 (2) | 
+Cynthia's Garchomp | Dragapult Blaziken | 78.6 | 28 | +3.02 | 75.0 (24) | 100.0 (4) | 
+Cynthia's Garchomp | Dhelmise | 56.4 | 26 | +0.65 | 60.0 (20) | 44.4 (6) | 
+Cynthia's Garchomp | Mega Greninja | 48.6 | 24 | -0.14 | 50.0 (20) | 41.7 (4) | 
+Cynthia's Garchomp | Talonflame Dusknoir | 52.0 | 25 | +0.20 | 52.4 (21) | 50.0 (4) | 
+Cynthia's Garchomp | Mega Lucario | 28.6 | 21 | -1.96 | 33.3 (18) | 0.0 (3) | 
+Cynthia's Garchomp | Ethan's Typhlosion | 60.3 | 26 | +1.05 | 63.6 (22) | 41.7 (4) | 
+Cynthia's Garchomp | Festival Lead | 12.5 | 24 | -3.67 | 13.0 (23) | 0.0 (1) | 
+Cynthia's Garchomp | Crustle | 24.2 | 22 | -2.42 | 26.7 (15) | 19.0 (7) | 
+Cynthia's Garchomp | Dragapult Dudunsparce | 51.7 | 20 | +0.15 | 49.0 (17) | 66.7 (3) | 
+Cynthia's Garchomp | Greninja | 56.2 | 16 | +0.50 | 56.2 (16) | - | 
+Cynthia's Garchomp | OVERALL | 49.12397067117881 | 1182 |
+Dragapult Dusknoir | Dragapult | 49.4 | 147 | -0.14 | 49.1 (74) | 49.8 (73) | 
+Dragapult Dusknoir | Basic Box | 29.7 | 83 | -3.70 | 25.0 (52) | 37.6 (31) | 
+Dragapult Dusknoir | Mega Excadrill | 43.1 | 65 | -1.12 | 45.2 (42) | 39.1 (23) | 
+Dragapult Dusknoir | N's Zoroark | 48.6 | 59 | -0.22 | 47.1 (34) | 50.7 (25) | 
+Dragapult Dusknoir | Mega Rayquaza | 47.2 | 53 | -0.41 | 43.6 (39) | 57.1 (14) | 
+Dragapult Dusknoir | Slowking | 47.8 | 83 | -0.40 | 51.8 (47) | 42.6 (36) | 
+Dragapult Dusknoir | Ogerpon Meganium Hydrapple | 54.7 | 67 | +0.77 | 50.0 (40) | 61.7 (27) | 
+Dragapult Dusknoir | Alakazam Dudunsparce | 40.3 | 48 | -1.35 | 42.2 (34) | 35.7 (14) | 
+Dragapult Dusknoir | Lucario Hariyama | 43.8 | 35 | -0.73 | 43.1 (24) | 45.5 (11) | 
+Dragapult Dusknoir | Mega Venusaur | 46.0 | 42 | -0.51 | 45.4 (36) | 50.0 (6) | 
+Dragapult Dusknoir | Rocket's Honchkrow | 59.6 | 38 | +1.19 | 63.3 (30) | 45.8 (8) | 
+Dragapult Dusknoir | Dragapult Blaziken | 46.9 | 32 | -0.35 | 41.2 (17) | 53.3 (15) | 
+Dragapult Dusknoir | Dhelmise | 43.1 | 41 | -0.88 | 45.8 (24) | 39.2 (17) | 
+Dragapult Dusknoir | Mega Greninja | 54.2 | 24 | +0.41 | 54.5 (22) | 50.0 (2) | 
+Dragapult Dusknoir | Talonflame Dusknoir | 64.0 | 25 | +1.40 | 63.2 (19) | 66.7 (6) | 
+Dragapult Dusknoir | Mega Lucario | 65.2 | 23 | +1.46 | 65.0 (20) | 66.7 (3) | 
+Dragapult Dusknoir | Ethan's Typhlosion | 75.0 | 28 | +2.65 | 78.8 (22) | 61.1 (6) | 
+Dragapult Dusknoir | Festival Lead | 55.0 | 20 | +0.45 | 61.5 (13) | 42.9 (7) | 
+Dragapult Dusknoir | Crustle | 36.9 | 28 | -1.39 | 38.1 (14) | 35.7 (14) | 
+Dragapult Dusknoir | Dragapult Dudunsparce | 40.2 | 34 | -1.14 | 18.8 (16) | 59.3 (18) | 
+Dragapult Dusknoir | OVERALL | 47.98904409750753 | 1217 |
+Toucannon | Dragapult | 41.7 | 76 | -1.45 | 46.9 (64) | 13.9 (12) | 
+Toucannon | Basic Box | 53.6 | 46 | +0.49 | 47.9 (39) | 85.7 (7) | 
+Toucannon | Mega Excadrill | 63.0 | 45 | +1.74 | 64.3 (42) | 44.4 (3) | 
+Toucannon | N's Zoroark | 65.0 | 40 | +1.90 | 70.8 (32) | 41.7 (8) | 
+Toucannon | Mega Rayquaza | 55.6 | 36 | +0.67 | 57.1 (35) | 0.0 (1) | 
+Toucannon | Slowking | 70.4 | 36 | +2.44 | 71.0 (31) | 66.7 (5) | 
+Toucannon | Ogerpon Meganium Hydrapple | 74.0 | 41 | +3.07 | 73.9 (37) | 75.0 (4) | 
+Toucannon | Alakazam Dudunsparce | 58.3 | 36 | +1.00 | 54.5 (33) | 100.0 (3) | 
+Toucannon | Lucario Hariyama | 40.5 | 37 | -1.15 | 38.9 (36) | 100.0 (1) | 
+Toucannon | Mega Venusaur | 41.3 | 25 | -0.87 | 41.3 (25) | - | 
+Toucannon | Rocket's Honchkrow | 78.8 | 22 | +2.70 | 81.7 (20) | 50.0 (2) | 
+Toucannon | Dragapult Blaziken | 40.0 | 20 | -0.89 | 40.0 (20) | - | 
+Toucannon | Dhelmise | 55.1 | 23 | +0.49 | 57.1 (21) | 33.3 (2) | 
+Toucannon | Talonflame Dusknoir | 50.0 | 26 | +0.00 | 50.0 (24) | 50.0 (2) | 
+Toucannon | Crustle | 45.8 | 16 | -0.33 | 53.8 (13) | 11.1 (3) | 
+Toucannon | Dragapult Dudunsparce | 17.5 | 19 | -2.83 | 20.8 (16) | 0.0 (3) | 
+Toucannon | OVERALL | 53.93223070398643 | 786 |
+Lopunny Dudunsparce | Dragapult | 43.9 | 79 | -1.09 | 44.2 (43) | 43.5 (36) | 
+Lopunny Dudunsparce | Basic Box | 52.0 | 57 | +0.31 | 46.8 (37) | 61.7 (20) | 
+Lopunny Dudunsparce | Mega Excadrill | 26.7 | 50 | -3.30 | 28.6 (42) | 16.7 (8) | 
+Lopunny Dudunsparce | N's Zoroark | 39.1 | 29 | -1.18 | 31.6 (19) | 53.3 (10) | 
+Lopunny Dudunsparce | Mega Rayquaza | 61.2 | 43 | +1.47 | 58.6 (33) | 70.0 (10) | 
+Lopunny Dudunsparce | Slowking | 58.5 | 53 | +1.24 | 54.6 (36) | 66.7 (17) | 
+Lopunny Dudunsparce | Ogerpon Meganium Hydrapple | 42.5 | 40 | -0.95 | 41.9 (31) | 44.4 (9) | 
+Lopunny Dudunsparce | Alakazam Dudunsparce | 70.5 | 35 | +2.42 | 70.8 (24) | 69.7 (11) | 
+Lopunny Dudunsparce | Lucario Hariyama | 32.5 | 39 | -2.19 | 37.5 (32) | 9.5 (7) | 
+Lopunny Dudunsparce | Mega Venusaur | 65.5 | 29 | +1.67 | 64.0 (25) | 75.0 (4) | 
+Lopunny Dudunsparce | Rocket's Honchkrow | 25.0 | 24 | -2.45 | 26.1 (23) | 0.0 (1) | 
+Lopunny Dudunsparce | Dragapult Blaziken | 40.6 | 23 | -0.90 | 53.3 (15) | 16.7 (8) | 
+Lopunny Dudunsparce | Dhelmise | 50.7 | 25 | +0.07 | 45.8 (16) | 59.3 (9) | 
+Lopunny Dudunsparce | Mega Greninja | 52.2 | 23 | +0.21 | 50.0 (22) | 100.0 (1) | 
+Lopunny Dudunsparce | Talonflame Dusknoir | 75.0 | 16 | +2.00 | 80.0 (15) | 0.0 (1) | 
+Lopunny Dudunsparce | Mega Lucario | 50.0 | 18 | +0.00 | 50.0 (18) | - | 
+Lopunny Dudunsparce | Ethan's Typhlosion | 70.6 | 17 | +1.70 | 69.2 (13) | 75.0 (4) | 
+Lopunny Dudunsparce | Festival Lead | 40.0 | 20 | -0.89 | 47.1 (17) | 0.0 (3) | 
+Lopunny Dudunsparce | Greninja | 36.4 | 22 | -1.28 | 33.3 (21) | 100.0 (1) | 
+Lopunny Dudunsparce | OVERALL | 48.40130418105101 | 869 |
