@@ -393,6 +393,18 @@
    "name": "Blaziken Dragapult\n4th (pax not stated), 5th Star Alchemy Cup, Dec 27, player ライ",
    "msg": 65690,
    "matchups": false
+  },
+  "20261227-x2137151482474717392-1": {
+   "day": "2026-12-27",
+   "name": "Crushing Hammer Mega Lucario\n1st (pax not stated), 3rd Itadaki e no Yukimichi Cup (Open), Dec 27, player らむね",
+   "msg": 65691,
+   "matchups": false
+  },
+  "20261227-x2137151482474717392-2": {
+   "day": "2026-12-27",
+   "name": "Mega Rayquaza\n2nd (pax not stated), 3rd Itadaki e no Yukimichi Cup (Open), Dec 27, player クウヤ",
+   "msg": 65692,
+   "matchups": true
   }
  },
  "messages": [
@@ -507,17 +519,20 @@
    ],
    "what": "Japan tournament · 5th Star Alchemy Cup · Dec 27",
    "at": "2026-12-28T18:10:09+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    65691,
+    65692
+   ],
    "for": [
     "20261227-x2137151482474717392-1",
     "20261227-x2137151482474717392-2"
    ],
    "what": "Japan tournament · 3rd Itadaki e no Yukimichi Cup (Open) · Dec 27",
-   "at": "2026-12-28T18:10:14+08:00"
+   "at": "2026-12-28T18:10:18+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
