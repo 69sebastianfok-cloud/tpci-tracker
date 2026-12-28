@@ -525,6 +525,12 @@
    "name": "Slowking\n1st (pax not stated), Shimane University Tournament, Dec 20, player かじゅ",
    "msg": 66273,
    "matchups": true
+  },
+  "20261220-VbfkVk-76I7tI-kVVbVk": {
+   "day": "2026-12-20",
+   "name": "Slop Box\nTop 4 of 96 players, 16th Kagai Jugyo Cup, Dec 20",
+   "msg": 66274,
+   "matchups": false
   }
  },
  "messages": [
@@ -751,16 +757,18 @@
    ],
    "what": "Japan tournament · Shimane University Tournament · Dec 20",
    "at": "2026-12-29T06:01:11+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66274
+   ],
    "for": [
     "20261220-VbfkVk-76I7tI-kVVbVk"
    ],
    "what": "Japan tournament · 16th Kagai Jugyo Cup · Dec 20 · 96 players",
-   "at": "2026-12-29T06:01:17+08:00"
+   "at": "2026-12-29T06:01:21+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
