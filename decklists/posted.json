@@ -841,6 +841,17 @@
    "at": "2026-12-29T06:01:49+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261226-N9gL9g-pgAjxO-nnnLNn",
+    "20261226-iiLnHQ-2iK7UT-n9gnHL",
+    "20261226-x2136754122774991175-1",
+    "20261226-x2136754979671335398-1"
+   ],
+   "what": "Japan tournament · FUMO TCG CUP #5 Grand Final · Dec 26 · 18 players",
+   "at": "2026-12-29T06:01:55+08:00"
+  }
+ ],
  "owed_text": []
 }
