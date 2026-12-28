@@ -1,11 +1,4 @@
 {
-  "6b2a4a28ef9304f9b97ab514": {
-    "name": "Tournoi amical LEAGUE canto N67° SPECIAL",
-    "start": "2026-12-27T21:00:00+08:00",
-    "msg": 63564,
-    "closing": true,
-    "closed": true
-  },
   "6b15b3ab13afd1a674545a4f": {
     "name": "Finisterrae Series Elite Cup TCG #1",
     "start": "2026-12-27T23:00:00+08:00",
@@ -31,7 +24,7 @@
     "name": "Assault 5 - Sponsored by Hide N Sneak Discord",
     "start": "2026-12-28T22:00:00+08:00",
     "msg": 65759,
-    "closing": false,
+    "closing": true,
     "closed": false
   },
   "6b32492f1778cf2281e84ef7": {
