@@ -357,6 +357,12 @@
    "name": "Zoroark\n2nd (pax not stated), EMBERZ CUP vol.2, Dec 19, player こーせー",
    "msg": 65684,
    "matchups": false
+  },
+  "20261219-V1kvkF-1bXBST-FFbF5k": {
+   "day": "2026-12-19",
+   "name": "Bomb Mega Lopunny Bronzong\nTeam placing: 1st (pax not stated), B-Honpo Fes (3on3), Dec 19, player 凱",
+   "msg": 65685,
+   "matchups": true
   }
  },
  "messages": [
@@ -419,16 +425,18 @@
    ],
    "what": "Japan tournament · EMBERZ CUP vol.2 · Dec 19",
    "at": "2026-12-28T18:09:21+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    65685
+   ],
    "for": [
     "20261219-V1kvkF-1bXBST-FFbF5k"
    ],
    "what": "Japan tournament · B-Honpo Fes (3on3) · Dec 19",
-   "at": "2026-12-28T18:09:27+08:00"
+   "at": "2026-12-28T18:09:30+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
