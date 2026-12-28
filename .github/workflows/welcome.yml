@@ -1,0 +1,44 @@
+name: welcome-new-members
+
+# Greets new group members in the rules topic (25679) and the intro topic (17581). Polls every 5 minutes
+# (GitHub may run it later than that when busy).
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      run_mode:
+        type: choice
+        options: [post, dry-run]
+        default: post
+
+permissions:
+  contents: write
+
+concurrency:
+  group: welcome
+  cancel-in-progress: false
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Greet new members
+        env:
+          ADMIN_BOT_TOKEN: ${{ secrets.ADMIN_BOT_TOKEN }}
+          DRY_RUN: ${{ github.event.inputs.run_mode == 'dry-run' && '1' || '0' }}
+        run: python scripts/welcome_post.py
+      - name: Save offset
+        if: always()
+        run: |
+          git config user.name "tpci-tracker"; git config user.email "tpci-tracker@users.noreply.github.com"
+          if [ -f state/welcome.json ]; then git add state/welcome.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -qm "Welcome bot offset"; git pull -q --rebase origin main; git push -q origin main
+          fi
