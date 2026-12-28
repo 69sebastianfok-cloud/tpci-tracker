@@ -47,7 +47,7 @@ jobs:
         run: python scripts/decklist_test.py
       - name: Post decklists
         env:
-          DECKLIST_BOT_TOKEN: ${{ (inputs.run_mode == 'post' || github.event_name == 'schedule') && (secrets.JAPAN_BOT_TOKEN || secrets.TPCI_BOT_TOKEN) || '' }}
+          DECKLIST_BOT_TOKEN: ${{ (inputs.run_mode == 'post' || github.event_name == 'schedule') && secrets.JAPAN_BOT_TOKEN || '' }}
           DRY_RUN: ${{ (inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
           DAYS: ${{ inputs.days || '' }}
         run: |

@@ -12,3 +12,10 @@ jobs:
       - run: pip install -q requests && python scripts/decklist_check.py
         env:
           JAPAN_BOT_TOKEN: ${{ secrets.JAPAN_BOT_TOKEN }}
+          TRY_JAPANTCG_BOT_TOKEN: ${{ secrets.JAPANTCG_BOT_TOKEN }}
+          TRY_JAPAN_TCG_BOT_TOKEN: ${{ secrets.JAPAN_TCG_BOT_TOKEN }}
+          TRY_JAPANTCG_BOT: ${{ secrets.JAPANTCG_BOT }}
+          TRY_JAPAN_BOT: ${{ secrets.JAPAN_BOT }}
+          TRY_DECKLIST_BOT_TOKEN: ${{ secrets.DECKLIST_BOT_TOKEN }}
+          TRY_JAPANTCGBOT_TOKEN: ${{ secrets.JAPANTCGBOT_TOKEN }}
+          TRY_JAPAN_TOKEN: ${{ secrets.JAPAN_TOKEN }}

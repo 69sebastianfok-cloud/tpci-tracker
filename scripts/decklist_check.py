@@ -1,6 +1,9 @@
 """Which bot would post, and is it allowed to? Sends nothing."""
 import os
 import requests
+for k in sorted(os.environ):
+    if k.startswith("TRY_"):
+        print("CHECK", k[4:], "exists" if os.environ[k] else "missing")
 tok = os.environ.get("JAPAN_BOT_TOKEN", "")
 print("CHECK JAPAN_BOT_TOKEN present:", bool(tok))
 if tok:
