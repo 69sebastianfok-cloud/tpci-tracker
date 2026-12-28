@@ -10,8 +10,8 @@ MODE: auto (default: roundup on Mondays, updates otherwise; seed on the very fir
       | tomorrow (evening reminder of shows running tomorrow; only records that the reminder went out)
 DRY_RUN=1 prints and writes previews/cardshow_preview.txt instead of posting or saving.
 
-Posting: either straight to Telegram with CARDSHOW_BOT_TOKEN + CARDSHOW_THREAD_ID, or, if no
-token is set, through the existing "MP Tradeshow Poster" Zap hook (CARDSHOW_HOOK_URL).
+Posting: straight to Telegram as @MPTradeshow_Bot with CARDSHOW_BOT_TOKEN + CARDSHOW_THREAD_ID.
+It never goes through Zapier (the old "MP Tradeshow Poster" Zap hook was removed in Dec 2026).
 """
 import datetime as dt
 import html
@@ -31,7 +31,6 @@ SOURCES = [
 TOKEN = os.environ.get("CARDSHOW_BOT_TOKEN", "")
 CHAT_ID = os.environ.get("CARDSHOW_CHAT_ID", "-1002721945854")
 THREAD_ID = os.environ.get("CARDSHOW_THREAD_ID", "")
-HOOK_URL = os.environ.get("CARDSHOW_HOOK_URL", "")
 DRY = os.environ.get("DRY_RUN", "1") != "0"
 MODE = os.environ.get("MODE", "auto")
 STATE = Path("state/cardshow.json")
@@ -342,11 +341,8 @@ def send(text):
         r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage", data={
             "chat_id": CHAT_ID, "message_thread_id": THREAD_ID, "text": text,
             "disable_web_page_preview": "true"}, timeout=30)
-    elif HOOK_URL:
-        r = requests.post(HOOK_URL, json={"method": "sendMessage", "photo": "", "caption": "", "media": "",
-                                          "text": text, "reply_parameters": "", "ref": "note"}, timeout=30)
     else:
-        print("No CARDSHOW_HOOK_URL secret or bot token set yet; nothing sent.")
+        print("No CARDSHOW_BOT_TOKEN secret set; nothing sent.")
         return
     r.raise_for_status()
     time.sleep(5)
@@ -475,8 +471,8 @@ def main():
         PREVIEW.write_text(report + "\n")
         print("\n(dry run: nothing posted, list not saved)")
         return
-    if messages and not (HOOK_URL or (TOKEN and THREAD_ID)):
-        print("Posting is not set up yet (add the CARDSHOW_HOOK_URL secret); list not saved so nothing is lost.")
+    if messages and not (TOKEN and THREAD_ID):
+        print("Posting is not set up (add the CARDSHOW_BOT_TOKEN secret); list not saved so nothing is lost.")
         return
     if mode == "tomorrow":
         # Leave the tracked list untouched so the 6am run still announces any changes it finds;
