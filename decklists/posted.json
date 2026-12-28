@@ -203,11 +203,10 @@
      "msg": 65170,
      "matchups": true
     }
-   },
-   "next_page": 4
+   }
   },
   "2026-12-27": {
-   "page": 0,
+   "page": 5,
    "decks": {
     "fV1kFd-Z7nZIi-bk1kkk": {
      "name": "Slop Box\n1st place, City League BOOKOFF PLUS Amyu Atsugi, Kanagawa, Dec 27, player カドワキ",
@@ -319,11 +318,10 @@
      "msg": 65678,
      "matchups": false
     }
-   },
-   "next_page": 5
+   }
   },
   "2026-12-28": {
-   "page": 0,
+   "page": 1,
    "decks": {
     "pyMSpy-ju1gBC-UyMyER": {
      "name": "Bomb Dragapult\n1st place, City League Seibado Main Store, Kanagawa, Dec 28, player ドゥー",
@@ -335,8 +333,7 @@
      "msg": 65681,
      "matchups": false
     }
-   },
-   "next_page": 1
+   }
   }
  },
  "events": {
