@@ -633,6 +633,12 @@
    "name": "Blaziken Dragapult\n2nd of 50 players, 14th Magokoro Cup, Dec 26, player まっつん",
    "msg": 66291,
    "matchups": true
+  },
+  "20261226-wvkbVk-izkTat-1VkkkF": {
+   "day": "2026-12-26",
+   "name": "Slop Box\n1st (pax not stated), Torecamp Winter Cup, Dec 26, player とわ龍",
+   "msg": 66292,
+   "matchups": true
   }
  },
  "messages": [
@@ -959,16 +965,18 @@
    ],
    "what": "Japan tournament · 14th Magokoro Cup · Dec 26 · 50 players",
    "at": "2026-12-29T06:02:29+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66292
+   ],
    "for": [
     "20261226-wvkbVk-izkTat-1VkkkF"
    ],
    "what": "Japan tournament · Torecamp Winter Cup · Dec 26",
-   "at": "2026-12-29T06:02:34+08:00"
+   "at": "2026-12-29T06:02:38+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
