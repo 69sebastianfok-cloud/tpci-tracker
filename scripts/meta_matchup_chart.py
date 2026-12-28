@@ -23,6 +23,7 @@ ap.add_argument("--log", required=True)
 ap.add_argument("--out", required=True)
 ap.add_argument("--label", required=True)
 ap.add_argument("--min-lists", type=int, default=140)
+ap.add_argument("--sort", choices=["lists", "blue"], default="lists", help="blue = most winning matchups (shown as 51% or more) first")
 ap.add_argument("--majors", help="meta_majors log to pool in (optional)")
 a = ap.parse_args()
 txt = re.sub(r"^\d{4}-\d\d-\d\dT[\d:.]+Z ", "", Path(a.log).read_text(encoding="utf-8"), flags=re.M)
@@ -66,6 +67,14 @@ if a.majors:
 decks = [d for d, v in sorted(D.items(), key=lambda kv: -kv[1]["lists"]) if v["lists"] >= a.min_lists and d not in ("Other", "Unknown")]
 K = len(decks)
 rnd = lambda x: int(x + 0.5)
+def blue(d):  # (winning, shown) matchups among the decks on the chart
+    c = [rnd(M[(d, o)]["wr"]) for o in decks if o != d and (d, o) in M and M[(d, o)]["n"] >= 15]
+    return sum(v >= 51 for v in c), len(c)
+
+
+BL = {d: blue(d) for d in decks}
+if a.sort == "blue":  # ties: higher overall win rate first
+    decks.sort(key=lambda d: (-BL[d][0], -D[d]["wr"]))
 SHORT = {"Ogerpon Meganium Hydrapple": "Ogerpon Hydrapple", "Alakazam Dudunsparce": "Alakazam Dudunsparce"}
 TXT, TXT2, NAVY, BG, RED, BLUE = "#191919", "#5f6472", "#1d2b4f", "#f6f7fb", "#ec4647", "#257de0"
 plt.rcParams.update({"font.family": "DejaVu Sans", "text.color": TXT})
@@ -115,6 +124,10 @@ for i, r in enumerate(decks):
                 fontweight="bold" if abs(m["z"]) >= 2 else "normal",
                 color="white" if abs(v - 50) >= 17 else TXT, alpha=1 if m["n"] >= 40 else .5)
 ax.axvline(K - .5, color=BG, lw=6)
+if a.sort == "blue":
+    ax.text(K + 1.05, -.75, "BLUE", ha="center", va="bottom", fontsize=9.2, rotation=55)
+    for i, r in enumerate(decks):
+        ax.text(K + 1.05, i, f"{BL[r][0]}/{BL[r][1]}", ha="center", va="center", fontsize=9.5, fontweight="bold", color="#1757ac", clip_on=False)
 ax.set_xticks(range(K + 1)); ax.set_xticklabels([SHORT.get(d, d) for d in decks] + ["OVERALL"], rotation=55, ha="left", fontsize=9.2)
 ax.set_yticks(range(K)); ax.set_yticklabels([f"{SHORT.get(d, d)}  ({D[d]['lists']})" for d in decks], fontsize=9.5)
 ax.xaxis.tick_top(); ax.tick_params(length=0)
@@ -123,7 +136,7 @@ ax.grid(which="minor", color="white", lw=1.6); ax.tick_params(which="minor", len
 for s in ax.spines.values():
     s.set_visible(False)
 fig.text(0.03, 0.012, "Read across a row: blue = row deck wins, red = it loses. Bold = probably real (|z| ≥ 2). Faded = under 40 games.\n"
-         "Blank = under 15 games. (n) = online decklists. Ties = 1/3 win. Mirrors excluded."
+         + ("Ranked by blue boxes (matchups won, 51%+); BLUE = won / matchups with data. " if a.sort == "blue" else "") + "Blank = under 15 games. (n) = online decklists. Ties = 1/3 win. Mirrors excluded."
          + (" Online games and major (best-of-3) matches are pooled." if EV else ""), va="bottom", fontsize=9.5, color=TXT2)
 fig.savefig(a.out, facecolor=BG)
 Path(a.out + ".check.txt").write_text("\n".join(check) + "\n", encoding="utf-8")
