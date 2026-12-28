@@ -323,6 +323,7 @@
    "Lopunny Dudunsparce"
   ],
   "Blowtorch": [
+   "Basic Box",
    "Festival Lead",
    "Lucario Hariyama",
    "Mega Venusaur",
@@ -346,6 +347,9 @@
    "Mega Venusaur",
    "Lucario Hariyama",
    "Mega Greninja"
+  ],
+  "Hero's Cape": [
+   "Alakazam Dudunsparce"
   ]
  },
  "print": {
@@ -390,5 +394,122 @@
   "Tool Scrapper": "ASC-212",
   "Xerosic's Machinations": "SFA-64",
   "Yveltal": "MEG-88"
- }
+ },
+ "guide": [
+  [
+   "HITS A DECK'S WEAKNESS",
+   [
+    [
+     "Moltres",
+     "Fire attacker, +90 damage into a Pokémon ex",
+     "Mega Excadrill, Grass ex decks"
+    ],
+    [
+     "Paldean Tauros",
+     "Fire attacker, +90 damage into a Stage 1",
+     "Mega Excadrill, other Stage 1 decks"
+    ],
+    [
+     "Lillie's Clefairy ex",
+     "Makes opposing Dragons weak to Psychic",
+     "Dragapult decks"
+    ],
+    [
+     "Dudunsparce ex",
+     "60 damage per opposing Pokémon ex in play",
+     "Decks full of ex (Basic Box, Rayquaza)"
+    ]
+   ]
+  ],
+  [
+   "PROTECTS YOUR SIDE",
+   [
+    [
+     "Shaymin",
+     "No attack damage to benched non-Rule Box Pokémon",
+     "Bench damage (Slowking)"
+    ],
+    [
+     "Battle Cage",
+     "No damage counters placed on either Bench",
+     "Dragapult, Dusknoir, Munkidori"
+    ],
+    [
+     "Patrat",
+     "Damage counters can't be moved",
+     "Munkidori"
+    ],
+    [
+     "Psyduck",
+     "Turns off Abilities that self-Knock Out",
+     "Dusknoir decks"
+    ],
+    [
+     "Hero's Cape",
+     "+100 HP (ACE SPEC)",
+     "Decks that need exact KOs"
+    ],
+    [
+     "Custom Vest",
+     "60 less damage from Mega Evolution ex",
+     "Mega decks"
+    ]
+   ]
+  ],
+  [
+   "SHUTS SOMETHING DOWN",
+   [
+    [
+     "Team Rocket's Watchtower",
+     "Colorless Pokémon have no Abilities",
+     "Basic Box, Rayquaza, Slowking engines"
+    ],
+    [
+     "Legendary Pyroduct",
+     "Evolution Pokémon have no Abilities",
+     "Dragapult, Alakazam, Zoroark"
+    ],
+    [
+     "Gravity Mountain",
+     "Stage 2 Pokémon get −30 HP",
+     "Dragapult and other Stage 2 decks"
+    ],
+    [
+     "Jamming Tower",
+     "Pokémon Tools do nothing",
+     "Tool decks (Festival Lead, Lucario)"
+    ],
+    [
+     "Nighttime Mine",
+     "Tera attacks cost 1 more Energy",
+     "Dragapult and other Tera decks"
+    ],
+    [
+     "Genesect",
+     "With a Tool on: opponent can't play ACE SPECs",
+     "Unfair Stamp, Secret Box and similar"
+    ]
+   ]
+  ],
+  [
+   "REMOVES CARDS",
+   [
+    [
+     "Tool Scrapper",
+     "Discards up to 2 Tools",
+     "Tool decks, Hero's Cape"
+    ],
+    [
+     "Blowtorch",
+     "Discards a Tool, Special Energy or Stadium",
+     "Area Zero (Basic Box), Tools"
+    ],
+    [
+     "Enhanced Hammer",
+     "Discards a Special Energy",
+     "Slowking, Alakazam, Dhelmise"
+    ]
+   ]
+  ]
+ ]
 }
