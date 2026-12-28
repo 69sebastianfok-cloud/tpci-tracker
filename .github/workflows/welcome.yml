@@ -2,9 +2,8 @@ name: welcome-new-members
 
 # Greets new group members in the rules topic (25679) and the intro topic (17581). Polls every 5 minutes
 # (GitHub may run it later than that when busy).
+# Replaced by the instant Cloudflare worker (worker/welcome); kept for manual use only.
 on:
-  schedule:
-    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       run_mode:
