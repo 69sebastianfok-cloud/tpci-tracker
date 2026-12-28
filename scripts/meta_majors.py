@@ -38,6 +38,7 @@ def get(url):
             time.sleep(10 * (i + 1))
             continue
         r.raise_for_status()
+        r.encoding = "utf-8"
         return r.text
     r.raise_for_status()
 
@@ -92,7 +93,9 @@ for eid, label, end in want:
         head = re.search(r"(\d+) wins - (\d+) losses - (\d+) ties", text(page))
         if head:
             print(f"CHECK\t{eid}\t{deck}\t{head.group(1)}\t{head.group(2)}\t{head.group(3)}")
-        for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
+        rows_found = 0
+        rows = re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S)
+        for row in rows:
             cells = [text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
             rec = next((c for c in cells if re.fullmatch(r"\d+ - \d+ - \d+", c)), None)
             if not cells or rec is None:
@@ -105,4 +108,10 @@ for eid, label, end in want:
             if n == 0 or opp == deck:
                 continue
             print(f"MAJ\t{eid}\t{deck}\t{opp}\t{n}\t{w}\t{l}\t{ti}\t{(w + ti / 3) / n * 100:.1f}")
+            rows_found += 1
+        if rows_found == 0 and not globals().get("_dbg"):
+            globals()["_dbg"] = 1
+            print("DEBUG no rows parsed for", sl, "; first rows raw:")
+            for row in rows[:3]:
+                print("DEBUG", repr(row[:1500]))
         time.sleep(0.6)
