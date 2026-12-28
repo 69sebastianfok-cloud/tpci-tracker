@@ -18,7 +18,7 @@
     "start": "2026-12-28T19:30:00+08:00",
     "msg": 63566,
     "closing": true,
-    "closed": false
+    "closed": true
   },
   "6b2f380605a20e299439ac47": {
     "name": "SEASAC League Challenge #17 (SEASON 7) [50 CODES]",
@@ -31,6 +31,20 @@
     "name": "Assault 5 - Sponsored by Hide N Sneak Discord",
     "start": "2026-12-28T22:00:00+08:00",
     "msg": 65759,
+    "closing": false,
+    "closed": false
+  },
+  "6b32492f1778cf2281e84ef7": {
+    "name": "SEASAC League Challenge #18 (SEASON 7) [50 CODES]",
+    "start": "2026-12-30T19:30:00+08:00",
+    "msg": 65818,
+    "closing": false,
+    "closed": false
+  },
+  "6b3249431778cf2281e84ef8": {
+    "name": "SEASAC League Challenge #19 (SEASON 7) [50 CODES]",
+    "start": "2026-12-31T19:30:00+08:00",
+    "msg": 65819,
     "closing": false,
     "closed": false
   }
