@@ -531,6 +531,12 @@
    "name": "Slop Box\nTop 4 of 96 players, 16th Kagai Jugyo Cup, Dec 20",
    "msg": 66274,
    "matchups": false
+  },
+  "20261220-x2134578793767706941-1": {
+   "day": "2026-12-20",
+   "name": "Blaziken Dragapult\n1st (pax not stated), SHOW Cup (Division 1), Dec 20, player play_pokemon9",
+   "msg": 66275,
+   "matchups": true
   }
  },
  "messages": [
@@ -767,16 +773,18 @@
    ],
    "what": "Japan tournament · 16th Kagai Jugyo Cup · Dec 20 · 96 players",
    "at": "2026-12-29T06:01:21+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66275
+   ],
    "for": [
     "20261220-x2134578793767706941-1"
    ],
    "what": "Japan tournament · SHOW Cup (Division 1) · Dec 20",
-   "at": "2026-12-29T06:01:27+08:00"
+   "at": "2026-12-29T06:01:30+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
