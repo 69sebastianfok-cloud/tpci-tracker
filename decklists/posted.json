@@ -669,6 +669,18 @@
    "name": "Ceruledge\n2nd of 38 players, 7th Chimpan Cup, Dec 27, player まねきイカ",
    "msg": 66297,
    "matchups": true
+  },
+  "20261227-x2137310944363675848-2": {
+   "day": "2026-12-27",
+   "name": "Mega Froslass Munkidori\n2nd of 144 players, 14th Consomme League, Dec 27, player のりべん",
+   "msg": 66298,
+   "matchups": false
+  },
+  "20261227-Myy2SU-yRwPGt-MRMpMy": {
+   "day": "2026-12-27",
+   "name": "Blaziken Dragapult\nTop 4 of 144 players, 14th Consomme League, Dec 27, player こもるー",
+   "msg": 66299,
+   "matchups": true
   }
  },
  "messages": [
@@ -1031,17 +1043,20 @@
    ],
    "what": "Japan tournament · 7th Chimpan Cup · Dec 27 · 38 players",
    "at": "2026-12-29T06:02:57+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66298,
+    66299
+   ],
    "for": [
     "20261227-x2137310944363675848-2",
     "20261227-Myy2SU-yRwPGt-MRMpMy"
    ],
    "what": "Japan tournament · 14th Consomme League · Dec 27 · 144 players",
-   "at": "2026-12-29T06:03:03+08:00"
+   "at": "2026-12-29T06:03:07+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
