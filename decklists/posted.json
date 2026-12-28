@@ -509,6 +509,15 @@
    "at": "2026-12-28T18:10:09+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261227-x2137151482474717392-1",
+    "20261227-x2137151482474717392-2"
+   ],
+   "what": "Japan tournament · 3rd Itadaki e no Yukimichi Cup (Open) · Dec 27",
+   "at": "2026-12-28T18:10:14+08:00"
+  }
+ ],
  "owed_text": []
 }
