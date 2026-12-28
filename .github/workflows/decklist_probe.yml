@@ -1,0 +1,16 @@
+name: decklist-probe
+on:
+  push:
+    branches: [japan-decklists]
+    paths: [scripts/decklist_probe.py]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python scripts/decklist_probe.py
+        env:
+          TPCI_BOT_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
+          LEAGUE_BOT_TOKEN: ${{ secrets.LEAGUE_BOT_TOKEN }}
