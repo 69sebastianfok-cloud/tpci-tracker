@@ -22,6 +22,9 @@ on:
         default: all
       lookback_hours:
         default: "72"
+      limit:
+        description: "Max majors per run (0 = no limit)"
+        default: "0"
 
 permissions:
   contents: write
@@ -43,6 +46,7 @@ env:
   LOOKBACK_HOURS: ${{ github.event.inputs.lookback_hours || '72' }}
   DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
   PART: ${{ github.event.inputs.part || 'all' }}
+  LIMIT: ${{ github.event.inputs.limit || '0' }}
 
 jobs:
   post:
