@@ -375,6 +375,18 @@
    "name": "Mega Lucario Dudunsparce\n3rd (pax not stated), Asakano Pokeca CS, Dec 19, player あしゅー",
    "msg": 65687,
    "matchups": false
+  },
+  "20261220-xD888x-FWTwzv-x8YxxG": {
+   "day": "2026-12-20",
+   "name": "Slowking\n1st of 96 players, 16th Kagai Jugyo Cup, Dec 20, player レモンティー",
+   "msg": 65688,
+   "matchups": false
+  },
+  "20261220-MMMXRy-pAglXe-RyyMyM": {
+   "day": "2026-12-20",
+   "name": "Alakazam\n2nd of 96 players, 16th Kagai Jugyo Cup, Dec 20, player 黒イッヌ",
+   "msg": 65689,
+   "matchups": false
   }
  },
  "messages": [
@@ -467,17 +479,20 @@
    ],
    "what": "Japan tournament · Asakano Pokeca CS · Dec 19",
    "at": "2026-12-28T18:09:51+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    65688,
+    65689
+   ],
    "for": [
     "20261220-xD888x-FWTwzv-x8YxxG",
     "20261220-MMMXRy-pAglXe-RyyMyM"
    ],
    "what": "Japan tournament · 16th Kagai Jugyo Cup · Dec 20 · 96 players",
-   "at": "2026-12-28T18:09:56+08:00"
+   "at": "2026-12-28T18:10:00+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
