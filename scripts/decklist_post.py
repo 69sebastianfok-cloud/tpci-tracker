@@ -297,13 +297,15 @@ def plan_city(state, matchups, days, table):
 def plan_events(state, queue, today):
     oldest, skip, decks = today - dt.timedelta(days=REPLY_DAYS), held(state), []
     taken = {(e["day"], i[9:]) for i, e in state["events"].items()}
+    choice, waiting = {"post": [], "skip": [], **load("scramble_choice.json", {})}, {}
     for key in sorted(queue):
         if key in state["events"] or key in skip:
             continue
         e = queue[key]
         s = lambda k: e.get(k).strip() if isinstance(e.get(k), str) else ""
-        if s("event").startswith("Scramble Battle") and (DIR / "HOLD_SCRAMBLE").exists():
-            note(f"Scramble Battle list {key} is on hold until Sebastian says which to post")
+        if s("event").startswith("Scramble Battle") and key not in choice["post"]:  # Sebastian is asked first, every time
+            if key not in choice["skip"] and key[:8] >= oldest.strftime("%Y%m%d"):
+                waiting.setdefault((s("event"), s("place")), []).append(s("deck"))
             continue
         try:
             day = dt.datetime.strptime(key[:8], "%Y%m%d").date()
@@ -331,6 +333,8 @@ def plan_events(state, queue, today):
         taken.add((d["day"], key[9:]))
         d["name"] = f"{d['deck']}\n{event_result(d)}, {d['event']}, {label(d['day'])}" + (f", player {d['player']}" if d["player"] else "")
         decks.append(d)
+    for (event, place), names in sorted(waiting.items()):
+        note(f"Ask Sebastian first, not posted: {len(names)} {place} list(s) from {event}: {', '.join(names)}")
     return event_posts(decks[:MAX_EVENT_DECKS])
 
 

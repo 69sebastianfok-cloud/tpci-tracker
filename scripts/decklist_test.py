@@ -139,6 +139,11 @@ sb = {f"{K(2)}-{C[0]}": event("7-0", C[0], event="Scramble Battle Kagawa (Solo)"
       f"{K(1)}-{C[5]}": event("5-2", C[5], event="Scramble Battle Kagawa (Trio)", team=True),
       f"{K(1)}-{C[2]}": event("1st", C[2], event="Scramble Battle Kagawa (Trio)"), f"{K(1)}-{C[3]}": event("7-0", C[3])}
 s, c, n, code = run(posted={**base, "cityleague": {}}, matchups={}, events_queue=sb)
+assert not c and not s["events"] and any("Ask Sebastian first" in x for x in n), n  # nothing goes out unapproved
+s, c, n, code = run(posted={**base, "cityleague": {}}, matchups={}, events_queue=sb, scramble_choice={"post": [f"{K(2)}-{C[0]}"], "skip": [k for k in sb if k != f"{K(2)}-{C[0]}"]})
+assert len(s["events"]) == 1 and not any("Ask" in x for x in n)  # only the approved one
+s, c, n, code = run(posted={**base, "cityleague": {}}, matchups={}, events_queue=sb, scramble_choice={"post": list(sb), "skip": []})
+n = [x for x in n if "Ask" not in x]
 assert len(s["events"]) == 3 and len(n) == 3 and all("place" in x for x in n), n
 caps = " ".join(x[1].get("caption") or json.loads(x[1]["media"])[0]["caption"] for x in c)  # an album carries its caption in "media"
 assert "Result: 7-0, undefeated, player p" in caps and "Result: 7-0 individual record (team 5-2), player p" in caps and "2. Deck: Slowking\nResult: 6-1 individual record, player p" in caps and "pax" not in caps
