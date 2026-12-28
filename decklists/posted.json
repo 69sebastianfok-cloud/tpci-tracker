@@ -363,6 +363,12 @@
    "name": "Bomb Mega Lopunny Bronzong\nTeam placing: 1st (pax not stated), B-Honpo Fes (3on3), Dec 19, player 凱",
    "msg": 65685,
    "matchups": true
+  },
+  "20261219-n9gHgn-UOMbpR-nnHigL": {
+   "day": "2026-12-19",
+   "name": "Slop Box\n1st (pax not stated), 4th Kajicchu Cup, Dec 19, player KJ",
+   "msg": 65686,
+   "matchups": true
   }
  },
  "messages": [
@@ -435,16 +441,18 @@
    ],
    "what": "Japan tournament · B-Honpo Fes (3on3) · Dec 19",
    "at": "2026-12-28T18:09:30+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    65686
+   ],
    "for": [
     "20261219-n9gHgn-UOMbpR-nnHigL"
    ],
    "what": "Japan tournament · 4th Kajicchu Cup · Dec 19",
-   "at": "2026-12-28T18:09:37+08:00"
+   "at": "2026-12-28T18:09:41+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
