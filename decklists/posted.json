@@ -262,8 +262,7 @@
     "k5VkVb-pkUf3Y-bkkdvk": {
      "name": "Crustle\n1st place, City League Card Shop At Home Kagoshima, Kagoshima, Dec 27, player norikaz",
      "msg": 65476,
-     "matchups": true,
-     "reply": 66271
+     "matchups": false
     },
     "nn9nig-vYJ7md-nQi9LQ": {
      "name": "Garchomp\n1st place, City League BOOKOFF SUPER BAZAAR Machida Chuo-dori (Books & Hobby), Tokyo, Dec 27, player はいいろ",
@@ -514,6 +513,12 @@
    "name": "Slowking\n6-1 individual record (team 5-2), Scramble Battle Kagawa (Trio), Dec 27, player ヒビキ。",
    "msg": 65738,
    "matchups": true
+  },
+  "20261220-Lng9n9-crmHjo-LnnnNL": {
+   "day": "2026-12-20",
+   "name": "Mew Box\nTeam placing: 1st (pax not stated), Atora Toyota No. 2 Store Opening Tournament (2-player teams), Dec 20, player ありぽけ",
+   "msg": 66272,
+   "matchups": true
   }
  },
  "messages": [
@@ -723,23 +728,15 @@
   },
   {
    "ids": [
-    66271
+    66272
    ],
-   "for": [
-    "reply:k5VkVb-pkUf3Y-bkkdvk"
-   ],
-   "what": "matchup reply for Crustle",
-   "at": "2026-12-29T06:00:21+08:00"
-  }
- ],
- "unconfirmed": [
-  {
    "for": [
     "20261220-Lng9n9-crmHjo-LnnnNL"
    ],
    "what": "Japan tournament · Atora Toyota No. 2 Store Opening Tournament (2-player teams) · Dec 20",
-   "at": "2026-12-29T06:00:56+08:00"
+   "at": "2026-12-29T06:01:00+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
