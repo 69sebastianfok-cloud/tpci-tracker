@@ -1,0 +1,1331 @@
+﻿2026-12-28T00:03:27.1140952Z ##[group]Run python scripts/meta_matchups.py
+[36;1mpython scripts/meta_matchups.py[0m
+shell: /usr/bin/bash -e {0}
+env:
+  pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+  PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+  Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+  Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+  Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+  LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+##[endgroup]
+skip 6b2390ecd3a8bbad6366bb9e 429 Client Error: Too Many Requests for url: https://play.limitlesstcg.com/api/tournaments/6b2390ecd3a8bbad6366bb9e/pairings
+118 of 119 events read (last 21 days, 32+ players)
+
+== DECK ==
+DECK	Dragapult	1029	4335	2248	2018	69	52.4
+DECK	Basic Box	839	3407	1731	1636	40	51.2
+DECK	Mega Excadrill	783	3331	1613	1693	25	48.7
+DECK	N's Zoroark	723	2957	1423	1500	34	48.5
+DECK	Slowking	628	2770	1342	1398	30	48.8
+DECK	Mega Rayquaza	646	2669	1201	1450	18	45.2
+DECK	Ogerpon Meganium Hydrapple	545	2464	1298	1146	20	52.9
+DECK	Alakazam Dudunsparce	503	2354	1202	1121	31	51.5
+DECK	Lucario Hariyama	493	2306	1217	1059	30	53.2
+DECK	Mega Venusaur	490	2147	1118	1006	23	52.4
+DECK	Rocket's Honchkrow	404	1830	953	857	20	52.4
+DECK	Other	439	1638	647	965	26	40.0
+DECK	Dragapult Blaziken	320	1548	833	695	20	54.2
+DECK	Dhelmise	315	1399	678	712	9	48.7
+DECK	Talonflame Dusknoir	308	1338	692	639	7	51.9
+DECK	Ethan's Typhlosion	281	1308	677	618	13	52.1
+DECK	Mega Greninja	312	1285	593	681	11	46.4
+DECK	Mega Lucario	284	1275	627	633	15	49.6
+DECK	Festival Lead	260	1257	694	541	22	55.8
+DECK	Dragapult Dudunsparce	241	1176	655	500	21	56.3
+DECK	Crustle	256	1107	556	539	12	50.6
+DECK	Greninja	230	1066	557	502	7	52.5
+DECK	Cynthia's Garchomp	226	976	472	495	9	48.7
+DECK	Dragapult Dusknoir	196	807	385	414	8	48.0
+DECK	Toucannon	144	719	390	321	8	54.6
+DECK	Lopunny Dudunsparce	143	659	318	335	6	48.6
+DECK	Sharpedo Toxtricity	119	531	258	267	6	49.0
+DECK	Mega Starmie	109	510	242	268	0	47.5
+DECK	Beedrill	99	424	199	219	6	47.4
+DECK	Alakazam Dusknoir	89	407	214	190	3	52.8
+DECK	Grimmsnarl Froslass	89	397	222	173	2	56.1
+DECK	Lopunny Dusknoir	89	366	168	198	0	45.9
+DECK	Mega Camerupt	81	348	165	178	5	47.9
+DECK	Mega Golisopod	75	342	145	194	3	42.7
+DECK	Starmie Froslass	73	332	161	168	3	48.8
+DECK	Ceruledge	81	317	139	177	1	44.0
+DECK	Starmie Dusknoir	66	294	150	143	1	51.1
+DECK	Raging Bolt Ogerpon	73	284	131	150	3	46.5
+DECK	Rocket's Mewtwo	58	284	131	149	4	46.6
+DECK	Cinccino	55	276	132	140	4	48.3
+DECK	Metagross	41	263	156	103	4	59.8
+DECK	Kangaskhan Bouffalant	60	259	133	118	8	52.4
+DECK	Ogerpon Meganium Arboliva	56	254	127	124	3	50.4
+DECK	Mega Charizard Y	64	249	109	140	0	43.8
+DECK	Toxtricity Box	54	213	105	107	1	49.5
+DECK	Mega Chandelure	51	212	104	106	2	49.4
+DECK	Seaking Festival Lead	39	189	97	91	1	51.5
+DECK	Doublade	39	183	77	104	2	42.4
+DECK	Okidogi Barbaracle	41	179	85	91	3	48.0
+DECK	Manectric Eelektrik	44	178	75	101	2	42.5
+DECK	Absol Audino	35	171	84	87	0	49.1
+DECK	Hydreigon	36	162	65	94	3	40.7
+DECK	Mega Malamar	35	153	66	87	0	43.1
+DECK	Froslass Munkidori	31	136	70	65	1	51.7
+DECK	Hop's Trevenant	28	131	70	61	0	53.4
+DECK	Joltik Box	28	124	67	55	2	54.6
+DECK	Archaludon Dudunsparce	25	120	63	55	2	53.1
+DECK	Mega Charizard X	32	115	40	74	1	35.1
+DECK	Mew Box	29	115	48	67	0	41.7
+DECK	Hop's Zacian	31	114	48	66	0	42.1
+DECK	Flareon Noctowl	24	107	49	56	2	46.4
+DECK	Iron Thorns	26	106	45	60	1	42.8
+DECK	Decidueye	26	103	48	54	1	46.9
+DECK	Flareon	24	100	55	43	2	55.7
+DECK	Igglybuff	27	98	38	60	0	38.8
+DECK	Gengar	24	92	35	56	1	38.4
+DECK	Yanmega	22	91	44	46	1	48.7
+DECK	Mamoswine	21	86	33	53	0	38.4
+DECK	Mega Absol Box	18	78	39	37	2	50.9
+DECK	Mega Dragonite	14	73	35	37	1	48.4
+DECK	Steven's Metagross	18	73	30	41	2	42.0
+DECK	Palafin	18	70	25	45	0	35.7
+DECK	Froslass Dudunsparce	16	69	30	37	2	44.4
+DECK	Dragapult Froslass	15	67	35	32	0	52.2
+DECK	Iono's Bellibolt	23	67	22	42	3	34.3
+DECK	Lillie's Clefairy	11	65	41	24	0	63.1
+DECK	Mega Abomasnow	19	61	16	45	0	26.2
+DECK	Mega Froslass	14	59	25	34	0	42.4
+DECK	Slaking	16	57	24	33	0	42.1
+DECK	Toxtricity	15	50	19	31	0	38.0
+DECK	Mega Darkrai	15	47	16	31	0	34.0
+DECK	Misty's Gyarados	13	45	15	30	0	33.3
+DECK	Mega Zygarde	9	44	20	24	0	45.5
+DECK	Hydrapple	7	43	25	18	0	58.1
+DECK	Ogerpon Meganium	7	43	18	25	0	41.9
+DECK	Sinistcha Ogerpon	10	42	21	21	0	50.0
+DECK	Mega Manectric	9	41	17	24	0	41.5
+DECK	Raging Bolt	10	37	9	26	2	26.1
+DECK	Mega Lopunny	11	35	9	25	1	26.7
+DECK	Mega Latias	10	33	11	22	0	33.3
+DECK	Mega Sharpedo	4	28	11	17	0	39.3
+DECK	Azumarill	5	25	14	11	0	56.0
+DECK	Alakazam	6	25	9	16	0	36.0
+DECK	Mega Gengar	5	25	10	15	0	40.0
+DECK	Archaludon	6	25	14	11	0	56.0
+DECK	Eelektrik	8	25	8	17	0	32.0
+DECK	Terapagos Noctowl	7	22	9	13	0	40.9
+DECK	Scizor	3	18	6	12	0	33.3
+DECK	Dragonite Eelektrik	5	18	8	10	0	44.4
+DECK	Meowscarada	5	17	4	13	0	23.5
+DECK	Mega Feraligatr	7	17	6	11	0	35.3
+DECK	Blaziken	4	17	5	11	1	31.4
+DECK	Zygarde Barbaracle	7	16	5	11	0	31.2
+DECK	Ethan's Magcargo	3	15	7	8	0	46.7
+DECK	Dragapult Alakazam	3	15	8	7	0	53.3
+DECK	Dragapult Iron Thorns	3	15	11	4	0	73.3
+DECK	Paldean Tauros	3	15	7	8	0	46.7
+DECK	Archaludon Zoroark	5	13	4	9	0	30.8
+DECK	Ursaluna Lunatone	6	11	2	9	0	18.2
+DECK	Tera Box	3	11	5	6	0	45.5
+DECK	Marnie's Grimmsnarl	2	11	6	5	0	54.5
+DECK	Wailord	3	10	3	7	0	30.0
+DECK	Rocket's Nidoking	2	8	2	6	0	25.0
+DECK	Okidogi	3	7	1	6	0	14.3
+DECK	Greninja Froslass	2	7	1	6	0	14.3
+DECK	Scovillain	1	7	2	5	0	28.6
+DECK	Blaziken Zoroark	1	7	3	4	0	42.9
+DECK	Miraidon	2	7	3	4	0	42.9
+DECK	Dragapult Toucannon	1	7	4	3	0	57.1
+DECK	Alolan Exeggutor ex	1	6	2	4	0	33.3
+DECK	Rocket's Porygon-Z	1	6	4	2	0	66.7
+DECK	Luxray	2	6	1	5	0	16.7
+DECK	Jellicent Dusknoir	3	6	2	4	0	33.3
+DECK	Bloodmoon Ursaluna	1	6	3	3	0	50.0
+DECK	Salamence	1	6	2	4	0	33.3
+DECK	Relicanth	1	6	3	3	0	50.0
+DECK	Rocket's Spidops	3	5	0	5	0	0.0
+DECK	Dragapult Zoroark	1	5	2	3	0	40.0
+DECK	Incineroar	2	5	1	4	0	20.0
+DECK	Mega Diancie	1	5	2	3	0	40.0
+DECK	Galvantula	1	4	1	3	0	25.0
+DECK	Tapu Koko Spread	1	4	2	2	0	50.0
+DECK	Gouging Fire	1	3	1	2	0	33.3
+DECK	Diancie Dusknoir	2	3	0	3	0	0.0
+DECK	Milotic	1	3	0	3	0	0.0
+DECK	Cornerstone Mask Ogerpon	1	2	0	2	0	0.0
+DECK	Cinderace	2	2	0	2	0	0.0
+DECK	Clefairy Ogerpon	1	2	1	1	0	50.0
+DECK	Toxtricity Brute Bonnet	1	2	0	2	0	0.0
+DECK	Hydrapple Ogerpon	1	1	1	0	0	100.0
+
+== MU ==
+MU	Absol Audino	Dragapult	14	6	8	0	42.9	-0.53
+MU	Absol Audino	Mega Excadrill	10	3	7	0	30.0	-1.26
+MU	Absol Audino	Mega Rayquaza	12	8	4	0	66.7	+1.15
+MU	Alakazam Dudunsparce	Alakazam Dusknoir	21	9	12	0	42.9	-0.65
+MU	Alakazam Dudunsparce	Basic Box	145	78	66	1	54.0	+0.97
+MU	Alakazam Dudunsparce	Beedrill	22	16	6	0	72.7	+2.13
+MU	Alakazam Dudunsparce	Ceruledge	18	12	6	0	66.7	+1.41
+MU	Alakazam Dudunsparce	Cinccino	15	9	6	0	60.0	+0.77
+MU	Alakazam Dudunsparce	Crustle	48	12	36	0	25.0	-3.46
+MU	Alakazam Dudunsparce	Cynthia's Garchomp	47	18	27	2	39.7	-1.41
+MU	Alakazam Dudunsparce	Dhelmise	49	26	23	0	53.1	+0.43
+MU	Alakazam Dudunsparce	Dragapult	205	85	113	7	42.6	-2.12
+MU	Alakazam Dudunsparce	Dragapult Blaziken	66	23	41	2	35.9	-2.30
+MU	Alakazam Dudunsparce	Dragapult Dudunsparce	38	19	17	2	51.8	+0.22
+MU	Alakazam Dudunsparce	Dragapult Dusknoir	34	19	14	1	56.9	+0.80
+MU	Alakazam Dudunsparce	Ethan's Typhlosion	69	48	21	0	69.6	+3.25
+MU	Alakazam Dudunsparce	Festival Lead	46	17	26	3	39.1	-1.47
+MU	Alakazam Dudunsparce	Greninja	35	15	19	1	43.8	-0.73
+MU	Alakazam Dudunsparce	Grimmsnarl Froslass	15	11	4	0	73.3	+1.81
+MU	Alakazam Dudunsparce	Kangaskhan Bouffalant	18	8	9	1	46.3	-0.31
+MU	Alakazam Dudunsparce	Lopunny Dudunsparce	24	7	17	0	29.2	-2.04
+MU	Alakazam Dudunsparce	Lopunny Dusknoir	20	9	11	0	45.0	-0.45
+MU	Alakazam Dudunsparce	Lucario Hariyama	92	47	43	2	51.8	+0.35
+MU	Alakazam Dudunsparce	Mega Chandelure	14	7	7	0	50.0	+0.00
+MU	Alakazam Dudunsparce	Mega Charizard Y	12	10	2	0	83.3	+2.31
+MU	Alakazam Dudunsparce	Mega Excadrill	119	73	46	0	61.3	+2.48
+MU	Alakazam Dudunsparce	Mega Greninja	49	26	23	0	53.1	+0.43
+MU	Alakazam Dudunsparce	Mega Lucario	57	34	23	0	59.6	+1.46
+MU	Alakazam Dudunsparce	Mega Rayquaza	109	62	47	0	56.9	+1.44
+MU	Alakazam Dudunsparce	Mega Starmie	26	11	15	0	42.3	-0.78
+MU	Alakazam Dudunsparce	Mega Venusaur	92	56	36	0	60.9	+2.09
+MU	Alakazam Dudunsparce	N's Zoroark	126	63	62	1	50.3	+0.06
+MU	Alakazam Dudunsparce	Ogerpon Meganium Arboliva	12	6	6	0	50.0	+0.00
+MU	Alakazam Dudunsparce	Ogerpon Meganium Hydrapple	109	66	43	0	60.6	+2.20
+MU	Alakazam Dudunsparce	Other	56	26	30	0	46.4	-0.53
+MU	Alakazam Dudunsparce	Raging Bolt Ogerpon	10	7	3	0	70.0	+1.26
+MU	Alakazam Dudunsparce	Rocket's Honchkrow	78	21	52	5	29.1	-3.70
+MU	Alakazam Dudunsparce	Rocket's Mewtwo	14	4	10	0	28.6	-1.60
+MU	Alakazam Dudunsparce	Sharpedo Toxtricity	17	7	9	1	43.1	-0.57
+MU	Alakazam Dudunsparce	Slowking	114	69	44	1	60.8	+2.31
+MU	Alakazam Dudunsparce	Starmie Dusknoir	11	2	9	0	18.2	-2.11
+MU	Alakazam Dudunsparce	Talonflame Dusknoir	57	26	31	0	45.6	-0.66
+MU	Alakazam Dudunsparce	Toucannon	33	15	18	0	45.5	-0.52
+MU	Alakazam Dusknoir	Alakazam Dudunsparce	21	12	9	0	57.1	+0.65
+MU	Alakazam Dusknoir	Basic Box	22	13	9	0	59.1	+0.85
+MU	Alakazam Dusknoir	Dragapult	44	23	20	1	53.0	+0.40
+MU	Alakazam Dusknoir	Dragapult Blaziken	11	4	7	0	36.4	-0.90
+MU	Alakazam Dusknoir	Ethan's Typhlosion	10	5	4	1	53.3	+0.21
+MU	Alakazam Dusknoir	Festival Lead	12	5	7	0	41.7	-0.58
+MU	Alakazam Dusknoir	Lucario Hariyama	10	7	3	0	70.0	+1.26
+MU	Alakazam Dusknoir	Mega Excadrill	23	15	8	0	65.2	+1.46
+MU	Alakazam Dusknoir	Mega Lucario	10	2	8	0	20.0	-1.90
+MU	Alakazam Dusknoir	Mega Rayquaza	21	9	12	0	42.9	-0.65
+MU	Alakazam Dusknoir	Mega Venusaur	13	9	4	0	69.2	+1.39
+MU	Alakazam Dusknoir	N's Zoroark	20	12	8	0	60.0	+0.89
+MU	Alakazam Dusknoir	Ogerpon Meganium Hydrapple	19	13	6	0	68.4	+1.61
+MU	Alakazam Dusknoir	Other	14	7	7	0	50.0	+0.00
+MU	Alakazam Dusknoir	Rocket's Honchkrow	10	4	6	0	40.0	-0.63
+MU	Alakazam Dusknoir	Slowking	20	15	4	1	76.7	+2.39
+MU	Alakazam Dusknoir	Talonflame Dusknoir	12	3	9	0	25.0	-1.73
+MU	Archaludon Dudunsparce	Dragapult	10	4	6	0	40.0	-0.63
+MU	Archaludon Dudunsparce	Other	11	7	4	0	63.6	+0.90
+MU	Basic Box	Alakazam Dudunsparce	145	66	78	1	45.7	-1.02
+MU	Basic Box	Alakazam Dusknoir	22	9	13	0	40.9	-0.85
+MU	Basic Box	Beedrill	28	10	18	0	35.7	-1.51
+MU	Basic Box	Ceruledge	19	13	6	0	68.4	+1.61
+MU	Basic Box	Cinccino	17	8	8	1	49.0	-0.08
+MU	Basic Box	Crustle	71	28	43	0	39.4	-1.78
+MU	Basic Box	Cynthia's Garchomp	60	33	27	0	55.0	+0.77
+MU	Basic Box	Dhelmise	65	42	20	3	66.2	+2.60
+MU	Basic Box	Doublade	10	7	3	0	70.0	+1.26
+MU	Basic Box	Dragapult	264	147	113	4	56.2	+2.01
+MU	Basic Box	Dragapult Blaziken	96	54	41	1	56.6	+1.29
+MU	Basic Box	Dragapult Dudunsparce	75	30	44	1	40.4	-1.66
+MU	Basic Box	Dragapult Dusknoir	52	39	13	0	75.0	+3.61
+MU	Basic Box	Ethan's Typhlosion	82	42	40	0	51.2	+0.22
+MU	Basic Box	Festival Lead	65	24	40	1	37.4	-2.03
+MU	Basic Box	Greninja	71	31	40	0	43.7	-1.07
+MU	Basic Box	Grimmsnarl Froslass	15	7	8	0	46.7	-0.26
+MU	Basic Box	Kangaskhan Bouffalant	16	5	8	3	37.5	-1.00
+MU	Basic Box	Lopunny Dudunsparce	37	19	17	1	52.3	+0.27
+MU	Basic Box	Lopunny Dusknoir	21	19	2	0	90.5	+3.71
+MU	Basic Box	Lucario Hariyama	148	81	66	1	55.0	+1.21
+MU	Basic Box	Manectric Eelektrik	17	5	11	1	31.4	-1.54
+MU	Basic Box	Mega Camerupt	28	14	13	1	51.2	+0.13
+MU	Basic Box	Mega Chandelure	13	11	2	0	84.6	+2.50
+MU	Basic Box	Mega Charizard X	10	5	5	0	50.0	+0.00
+MU	Basic Box	Mega Charizard Y	14	6	8	0	42.9	-0.53
+MU	Basic Box	Mega Excadrill	201	104	94	3	52.2	+0.63
+MU	Basic Box	Mega Golisopod	29	14	15	0	48.3	-0.19
+MU	Basic Box	Mega Greninja	72	39	32	1	54.6	+0.79
+MU	Basic Box	Mega Lucario	76	39	33	4	53.1	+0.54
+MU	Basic Box	Mega Malamar	11	8	3	0	72.7	+1.51
+MU	Basic Box	Mega Rayquaza	182	91	88	3	50.5	+0.15
+MU	Basic Box	Mega Starmie	28	11	17	0	39.3	-1.13
+MU	Basic Box	Mega Venusaur	150	73	77	0	48.7	-0.33
+MU	Basic Box	Metagross	20	4	16	0	20.0	-2.68
+MU	Basic Box	N's Zoroark	193	87	105	1	45.3	-1.32
+MU	Basic Box	Ogerpon Meganium Arboliva	14	5	8	1	38.1	-0.89
+MU	Basic Box	Ogerpon Meganium Hydrapple	161	65	95	1	40.6	-2.39
+MU	Basic Box	Other	76	39	35	2	52.2	+0.38
+MU	Basic Box	Raging Bolt Ogerpon	16	12	4	0	75.0	+2.00
+MU	Basic Box	Rocket's Honchkrow	118	52	65	1	44.4	-1.23
+MU	Basic Box	Rocket's Mewtwo	18	10	8	0	55.6	+0.47
+MU	Basic Box	Seaking Festival Lead	11	8	3	0	72.7	+1.51
+MU	Basic Box	Sharpedo Toxtricity	34	20	14	0	58.8	+1.03
+MU	Basic Box	Slowking	182	93	87	2	51.5	+0.40
+MU	Basic Box	Starmie Dusknoir	20	16	4	0	80.0	+2.68
+MU	Basic Box	Starmie Froslass	14	9	5	0	64.3	+1.07
+MU	Basic Box	Talonflame Dusknoir	84	47	37	0	56.0	+1.09
+MU	Basic Box	Toucannon	39	19	18	2	50.4	+0.05
+MU	Basic Box	Toxtricity Box	13	7	6	0	53.8	+0.28
+MU	Beedrill	Alakazam Dudunsparce	22	6	16	0	27.3	-2.13
+MU	Beedrill	Basic Box	28	18	10	0	64.3	+1.51
+MU	Beedrill	Cynthia's Garchomp	10	4	6	0	40.0	-0.63
+MU	Beedrill	Dragapult	24	7	17	0	29.2	-2.04
+MU	Beedrill	Dragapult Dudunsparce	10	2	8	0	20.0	-1.90
+MU	Beedrill	Ethan's Typhlosion	13	2	11	0	15.4	-2.50
+MU	Beedrill	Lucario Hariyama	13	8	5	0	61.5	+0.83
+MU	Beedrill	Mega Excadrill	28	10	18	0	35.7	-1.51
+MU	Beedrill	Mega Lucario	12	7	5	0	58.3	+0.58
+MU	Beedrill	Mega Rayquaza	20	10	8	2	53.3	+0.30
+MU	Beedrill	Mega Venusaur	14	6	8	0	42.9	-0.53
+MU	Beedrill	N's Zoroark	19	8	10	1	43.9	-0.54
+MU	Beedrill	Ogerpon Meganium Hydrapple	21	10	11	0	47.6	-0.22
+MU	Beedrill	Other	19	9	10	0	47.4	-0.23
+MU	Beedrill	Rocket's Honchkrow	11	6	5	0	54.5	+0.30
+MU	Beedrill	Slowking	23	15	8	0	65.2	+1.46
+MU	Beedrill	Talonflame Dusknoir	11	7	4	0	63.6	+0.90
+MU	Beedrill	Toucannon	10	5	5	0	50.0	+0.00
+MU	Ceruledge	Alakazam Dudunsparce	18	6	12	0	33.3	-1.41
+MU	Ceruledge	Basic Box	19	6	13	0	31.6	-1.61
+MU	Ceruledge	Dragapult	24	10	14	0	41.7	-0.82
+MU	Ceruledge	Lucario Hariyama	15	6	9	0	40.0	-0.77
+MU	Ceruledge	Mega Excadrill	14	8	5	1	59.5	+0.71
+MU	Ceruledge	Mega Rayquaza	14	9	5	0	64.3	+1.07
+MU	Ceruledge	Mega Venusaur	12	6	6	0	50.0	+0.00
+MU	Ceruledge	N's Zoroark	23	7	16	0	30.4	-1.88
+MU	Ceruledge	Ogerpon Meganium Hydrapple	12	9	3	0	75.0	+1.73
+MU	Ceruledge	Other	10	3	7	0	30.0	-1.26
+MU	Ceruledge	Rocket's Honchkrow	10	3	7	0	30.0	-1.26
+MU	Ceruledge	Slowking	19	7	12	0	36.8	-1.15
+MU	Cinccino	Alakazam Dudunsparce	15	6	9	0	40.0	-0.77
+MU	Cinccino	Basic Box	17	8	8	1	49.0	-0.08
+MU	Cinccino	Cynthia's Garchomp	13	5	8	0	38.5	-0.83
+MU	Cinccino	Dragapult	16	8	7	1	52.1	+0.17
+MU	Cinccino	Mega Excadrill	33	14	18	1	43.4	-0.75
+MU	Cinccino	Mega Rayquaza	12	7	5	0	58.3	+0.58
+MU	Cinccino	N's Zoroark	12	2	10	0	16.7	-2.31
+MU	Cinccino	Ogerpon Meganium Hydrapple	14	8	6	0	57.1	+0.53
+MU	Cinccino	Slowking	11	3	8	0	27.3	-1.51
+MU	Crustle	Alakazam Dudunsparce	48	36	12	0	75.0	+3.46
+MU	Crustle	Basic Box	71	43	28	0	60.6	+1.78
+MU	Crustle	Cynthia's Garchomp	15	11	4	0	73.3	+1.81
+MU	Crustle	Dhelmise	18	11	7	0	61.1	+0.94
+MU	Crustle	Dragapult	92	64	23	5	71.4	+4.10
+MU	Crustle	Dragapult Blaziken	31	15	14	2	50.5	+0.06
+MU	Crustle	Dragapult Dudunsparce	26	12	14	0	46.2	-0.39
+MU	Crustle	Dragapult Dusknoir	14	8	5	1	59.5	+0.71
+MU	Crustle	Ethan's Typhlosion	22	5	17	0	22.7	-2.56
+MU	Crustle	Festival Lead	18	3	15	0	16.7	-2.83
+MU	Crustle	Greninja	21	12	9	0	57.1	+0.65
+MU	Crustle	Lopunny Dusknoir	12	5	7	0	41.7	-0.58
+MU	Crustle	Lucario Hariyama	39	10	29	0	25.6	-3.04
+MU	Crustle	Mega Camerupt	10	7	3	0	70.0	+1.26
+MU	Crustle	Mega Excadrill	81	15	66	0	18.5	-5.67
+MU	Crustle	Mega Greninja	29	19	10	0	65.5	+1.67
+MU	Crustle	Mega Lucario	24	11	13	0	45.8	-0.41
+MU	Crustle	Mega Rayquaza	43	17	26	0	39.5	-1.37
+MU	Crustle	Mega Venusaur	44	24	20	0	54.5	+0.60
+MU	Crustle	N's Zoroark	66	44	22	0	66.7	+2.71
+MU	Crustle	Ogerpon Meganium Hydrapple	50	31	18	1	62.7	+1.79
+MU	Crustle	Other	31	15	15	1	49.5	-0.06
+MU	Crustle	Rocket's Honchkrow	49	14	34	1	29.3	-2.90
+MU	Crustle	Sharpedo Toxtricity	12	5	7	0	41.7	-0.58
+MU	Crustle	Slowking	46	23	23	0	50.0	+0.00
+MU	Crustle	Starmie Froslass	11	3	8	0	27.3	-1.51
+MU	Crustle	Talonflame Dusknoir	18	10	8	0	55.6	+0.47
+MU	Crustle	Toucannon	13	6	7	0	46.2	-0.28
+MU	Cynthia's Garchomp	Alakazam Dudunsparce	47	27	18	2	58.9	+1.22
+MU	Cynthia's Garchomp	Basic Box	60	27	33	0	45.0	-0.77
+MU	Cynthia's Garchomp	Beedrill	10	6	4	0	60.0	+0.63
+MU	Cynthia's Garchomp	Cinccino	13	8	5	0	61.5	+0.83
+MU	Cynthia's Garchomp	Crustle	15	4	11	0	26.7	-1.81
+MU	Cynthia's Garchomp	Dhelmise	20	12	8	0	60.0	+0.89
+MU	Cynthia's Garchomp	Dragapult	75	41	34	0	54.7	+0.81
+MU	Cynthia's Garchomp	Dragapult Blaziken	24	18	6	0	75.0	+2.45
+MU	Cynthia's Garchomp	Dragapult Dudunsparce	17	8	8	1	49.0	-0.08
+MU	Cynthia's Garchomp	Dragapult Dusknoir	10	3	7	0	30.0	-1.26
+MU	Cynthia's Garchomp	Ethan's Typhlosion	22	14	8	0	63.6	+1.28
+MU	Cynthia's Garchomp	Festival Lead	23	3	20	0	13.0	-3.54
+MU	Cynthia's Garchomp	Greninja	16	9	7	0	56.2	+0.50
+MU	Cynthia's Garchomp	Lucario Hariyama	34	20	14	0	58.8	+1.03
+MU	Cynthia's Garchomp	Mega Excadrill	74	42	32	0	56.8	+1.16
+MU	Cynthia's Garchomp	Mega Greninja	20	10	10	0	50.0	+0.00
+MU	Cynthia's Garchomp	Mega Lucario	18	6	12	0	33.3	-1.41
+MU	Cynthia's Garchomp	Mega Rayquaza	43	17	26	0	39.5	-1.37
+MU	Cynthia's Garchomp	Mega Venusaur	33	2	31	0	6.1	-5.05
+MU	Cynthia's Garchomp	N's Zoroark	51	35	16	0	68.6	+2.66
+MU	Cynthia's Garchomp	Ogerpon Meganium Hydrapple	44	8	34	2	19.7	-4.02
+MU	Cynthia's Garchomp	Other	15	8	6	1	55.6	+0.43
+MU	Cynthia's Garchomp	Rocket's Honchkrow	37	24	13	0	64.9	+1.81
+MU	Cynthia's Garchomp	Slowking	53	29	22	2	56.0	+0.87
+MU	Cynthia's Garchomp	Talonflame Dusknoir	21	11	10	0	52.4	+0.22
+MU	Cynthia's Garchomp	Toucannon	10	2	8	0	20.0	-1.90
+MU	Decidueye	Other	12	11	1	0	91.7	+2.89
+MU	Dhelmise	Alakazam Dudunsparce	49	23	26	0	46.9	-0.43
+MU	Dhelmise	Basic Box	65	20	42	3	32.3	-2.85
+MU	Dhelmise	Crustle	18	7	11	0	38.9	-0.94
+MU	Dhelmise	Cynthia's Garchomp	20	8	12	0	40.0	-0.89
+MU	Dhelmise	Dragapult	117	63	54	0	53.8	+0.83
+MU	Dhelmise	Dragapult Blaziken	38	22	16	0	57.9	+0.97
+MU	Dhelmise	Dragapult Dudunsparce	31	16	15	0	51.6	+0.18
+MU	Dhelmise	Dragapult Dusknoir	24	13	11	0	54.2	+0.41
+MU	Dhelmise	Ethan's Typhlosion	24	17	7	0	70.8	+2.04
+MU	Dhelmise	Festival Lead	25	7	17	1	29.3	-2.07
+MU	Dhelmise	Greninja	25	13	12	0	52.0	+0.20
+MU	Dhelmise	Lopunny Dudunsparce	16	8	7	1	52.1	+0.17
+MU	Dhelmise	Lucario Hariyama	68	59	8	1	87.3	+6.14
+MU	Dhelmise	Mega Excadrill	94	42	51	1	45.0	-0.96
+MU	Dhelmise	Mega Greninja	30	11	19	0	36.7	-1.46
+MU	Dhelmise	Mega Lucario	37	30	7	0	81.1	+3.78
+MU	Dhelmise	Mega Rayquaza	58	17	41	0	29.3	-3.15
+MU	Dhelmise	Mega Venusaur	47	21	26	0	44.7	-0.73
+MU	Dhelmise	Metagross	11	6	5	0	54.5	+0.30
+MU	Dhelmise	N's Zoroark	77	26	50	1	34.2	-2.77
+MU	Dhelmise	Ogerpon Meganium Hydrapple	71	30	41	0	42.3	-1.31
+MU	Dhelmise	Other	43	30	13	0	69.8	+2.59
+MU	Dhelmise	Raging Bolt Ogerpon	10	5	5	0	50.0	+0.00
+MU	Dhelmise	Rocket's Honchkrow	46	28	18	0	60.9	+1.47
+MU	Dhelmise	Sharpedo Toxtricity	19	4	15	0	21.1	-2.52
+MU	Dhelmise	Slowking	83	48	34	1	58.2	+1.50
+MU	Dhelmise	Talonflame Dusknoir	35	11	24	0	31.4	-2.20
+MU	Dhelmise	Toucannon	21	9	12	0	42.9	-0.65
+MU	Doublade	Basic Box	10	3	7	0	30.0	-1.26
+MU	Doublade	Dragapult	11	3	8	0	27.3	-1.51
+MU	Doublade	Mega Excadrill	13	11	2	0	84.6	+2.50
+MU	Doublade	N's Zoroark	11	6	5	0	54.5	+0.30
+MU	Dragapult	Absol Audino	14	8	6	0	57.1	+0.53
+MU	Dragapult	Alakazam Dudunsparce	205	113	85	7	56.3	+1.79
+MU	Dragapult	Alakazam Dusknoir	44	20	23	1	46.2	-0.50
+MU	Dragapult	Archaludon Dudunsparce	10	6	4	0	60.0	+0.63
+MU	Dragapult	Basic Box	264	113	147	4	43.3	-2.17
+MU	Dragapult	Beedrill	24	17	7	0	70.8	+2.04
+MU	Dragapult	Ceruledge	24	14	10	0	58.3	+0.82
+MU	Dragapult	Cinccino	16	7	8	1	45.8	-0.33
+MU	Dragapult	Crustle	92	23	64	5	26.8	-4.45
+MU	Dragapult	Cynthia's Garchomp	75	34	41	0	45.3	-0.81
+MU	Dragapult	Dhelmise	117	54	63	0	46.2	-0.83
+MU	Dragapult	Doublade	11	8	3	0	72.7	+1.51
+MU	Dragapult	Dragapult Blaziken	134	70	64	0	52.2	+0.52
+MU	Dragapult	Dragapult Dudunsparce	89	50	36	3	57.3	+1.38
+MU	Dragapult	Dragapult Dusknoir	74	37	36	1	50.5	+0.08
+MU	Dragapult	Ethan's Typhlosion	104	63	39	2	61.2	+2.29
+MU	Dragapult	Festival Lead	96	52	42	2	54.9	+0.95
+MU	Dragapult	Gengar	12	7	5	0	58.3	+0.58
+MU	Dragapult	Greninja	93	54	37	2	58.8	+1.69
+MU	Dragapult	Grimmsnarl Froslass	41	21	20	0	51.2	+0.16
+MU	Dragapult	Hop's Trevenant	10	5	5	0	50.0	+0.00
+MU	Dragapult	Hop's Zacian	11	7	4	0	63.6	+0.90
+MU	Dragapult	Iron Thorns	15	8	7	0	53.3	+0.26
+MU	Dragapult	Kangaskhan Bouffalant	21	11	9	1	54.0	+0.36
+MU	Dragapult	Lillie's Clefairy	10	2	8	0	20.0	-1.90
+MU	Dragapult	Lopunny Dudunsparce	43	24	19	0	55.8	+0.76
+MU	Dragapult	Lopunny Dusknoir	27	10	17	0	37.0	-1.35
+MU	Dragapult	Lucario Hariyama	198	103	91	4	52.7	+0.76
+MU	Dragapult	Manectric Eelektrik	10	8	2	0	80.0	+1.90
+MU	Dragapult	Mega Camerupt	28	18	10	0	64.3	+1.51
+MU	Dragapult	Mega Chandelure	15	8	7	0	53.3	+0.26
+MU	Dragapult	Mega Charizard Y	21	12	9	0	57.1	+0.65
+MU	Dragapult	Mega Excadrill	275	129	145	1	47.0	-0.98
+MU	Dragapult	Mega Golisopod	18	14	4	0	77.8	+2.36
+MU	Dragapult	Mega Greninja	102	59	43	0	57.8	+1.58
+MU	Dragapult	Mega Lucario	102	60	38	4	60.1	+2.05
+MU	Dragapult	Mega Malamar	10	7	3	0	70.0	+1.26
+MU	Dragapult	Mega Rayquaza	197	115	80	2	58.7	+2.45
+MU	Dragapult	Mega Starmie	39	19	20	0	48.7	-0.16
+MU	Dragapult	Mega Venusaur	185	93	88	4	51.0	+0.27
+MU	Dragapult	Metagross	22	9	13	0	40.9	-0.85
+MU	Dragapult	N's Zoroark	232	102	126	4	44.5	-1.66
+MU	Dragapult	Ogerpon Meganium Arboliva	29	11	18	0	37.9	-1.30
+MU	Dragapult	Ogerpon Meganium Hydrapple	189	100	88	1	53.1	+0.85
+MU	Dragapult	Okidogi Barbaracle	10	10	0	0	100.0	+3.16
+MU	Dragapult	Other	116	70	39	7	62.4	+2.66
+MU	Dragapult	Raging Bolt Ogerpon	21	11	10	0	52.4	+0.22
+MU	Dragapult	Rocket's Honchkrow	129	79	49	1	61.5	+2.61
+MU	Dragapult	Rocket's Mewtwo	15	7	8	0	46.7	-0.26
+MU	Dragapult	Seaking Festival Lead	13	7	6	0	53.8	+0.28
+MU	Dragapult	Sharpedo Toxtricity	40	14	25	1	35.8	-1.79
+MU	Dragapult	Slowking	218	93	120	5	43.4	-1.94
+MU	Dragapult	Starmie Dusknoir	22	14	8	0	63.6	+1.28
+MU	Dragapult	Starmie Froslass	21	15	5	1	73.0	+2.11
+MU	Dragapult	Talonflame Dusknoir	105	49	54	2	47.3	-0.55
+MU	Dragapult	Toucannon	64	34	30	0	53.1	+0.50
+MU	Dragapult	Toxtricity Box	19	10	9	0	52.6	+0.23
+MU	Dragapult Blaziken	Alakazam Dudunsparce	66	41	23	2	63.1	+2.13
+MU	Dragapult Blaziken	Alakazam Dusknoir	11	7	4	0	63.6	+0.90
+MU	Dragapult Blaziken	Basic Box	96	41	54	1	43.1	-1.36
+MU	Dragapult Blaziken	Crustle	31	14	15	2	47.3	-0.30
+MU	Dragapult Blaziken	Cynthia's Garchomp	24	6	18	0	25.0	-2.45
+MU	Dragapult Blaziken	Dhelmise	38	16	22	0	42.1	-0.97
+MU	Dragapult Blaziken	Dragapult	134	64	70	0	47.8	-0.52
+MU	Dragapult Blaziken	Dragapult Dudunsparce	45	23	21	1	51.9	+0.25
+MU	Dragapult Blaziken	Dragapult Dusknoir	17	10	7	0	58.8	+0.73
+MU	Dragapult Blaziken	Ethan's Typhlosion	28	18	9	1	65.5	+1.64
+MU	Dragapult Blaziken	Festival Lead	30	14	15	1	47.8	-0.24
+MU	Dragapult Blaziken	Greninja	25	13	12	0	52.0	+0.20
+MU	Dragapult Blaziken	Grimmsnarl Froslass	13	5	8	0	38.5	-0.83
+MU	Dragapult Blaziken	Lopunny Dudunsparce	15	7	8	0	46.7	-0.26
+MU	Dragapult Blaziken	Lopunny Dusknoir	15	8	7	0	53.3	+0.26
+MU	Dragapult Blaziken	Lucario Hariyama	71	42	28	1	59.6	+1.62
+MU	Dragapult Blaziken	Mega Camerupt	10	6	4	0	60.0	+0.63
+MU	Dragapult Blaziken	Mega Excadrill	85	52	32	1	61.6	+2.13
+MU	Dragapult Blaziken	Mega Greninja	37	17	18	2	47.7	-0.27
+MU	Dragapult Blaziken	Mega Lucario	28	17	11	0	60.7	+1.13
+MU	Dragapult Blaziken	Mega Rayquaza	69	45	24	0	65.2	+2.53
+MU	Dragapult Blaziken	Mega Starmie	10	9	1	0	90.0	+2.53
+MU	Dragapult Blaziken	Mega Venusaur	65	41	24	0	63.1	+2.11
+MU	Dragapult Blaziken	N's Zoroark	72	37	32	3	52.8	+0.47
+MU	Dragapult Blaziken	Ogerpon Meganium Hydrapple	66	38	28	0	57.6	+1.23
+MU	Dragapult Blaziken	Other	36	24	11	1	67.6	+2.11
+MU	Dragapult Blaziken	Rocket's Honchkrow	63	29	34	0	46.0	-0.63
+MU	Dragapult Blaziken	Sharpedo Toxtricity	11	4	7	0	36.4	-0.90
+MU	Dragapult Blaziken	Slowking	81	40	40	1	49.8	-0.04
+MU	Dragapult Blaziken	Starmie Froslass	12	5	7	0	41.7	-0.58
+MU	Dragapult Blaziken	Talonflame Dusknoir	35	17	17	1	49.5	-0.06
+MU	Dragapult Blaziken	Toucannon	20	12	8	0	60.0	+0.89
+MU	Dragapult Dudunsparce	Alakazam Dudunsparce	38	17	19	2	46.5	-0.43
+MU	Dragapult Dudunsparce	Basic Box	75	44	30	1	59.1	+1.58
+MU	Dragapult Dudunsparce	Beedrill	10	8	2	0	80.0	+1.90
+MU	Dragapult Dudunsparce	Crustle	26	14	12	0	53.8	+0.39
+MU	Dragapult Dudunsparce	Cynthia's Garchomp	17	8	8	1	49.0	-0.08
+MU	Dragapult Dudunsparce	Dhelmise	31	15	16	0	48.4	-0.18
+MU	Dragapult Dudunsparce	Dragapult	89	36	50	3	41.6	-1.59
+MU	Dragapult Dudunsparce	Dragapult Blaziken	45	21	23	1	47.4	-0.35
+MU	Dragapult Dudunsparce	Dragapult Dusknoir	16	13	3	0	81.2	+2.50
+MU	Dragapult Dudunsparce	Ethan's Typhlosion	28	18	10	0	64.3	+1.51
+MU	Dragapult Dudunsparce	Festival Lead	34	24	10	0	70.6	+2.40
+MU	Dragapult Dudunsparce	Greninja	17	10	7	0	58.8	+0.73
+MU	Dragapult Dudunsparce	Lucario Hariyama	46	22	22	2	49.3	-0.10
+MU	Dragapult Dudunsparce	Mega Excadrill	55	29	25	1	53.3	+0.49
+MU	Dragapult Dudunsparce	Mega Greninja	28	21	7	0	75.0	+2.65
+MU	Dragapult Dudunsparce	Mega Lucario	28	11	16	1	40.5	-1.01
+MU	Dragapult Dudunsparce	Mega Rayquaza	53	35	18	0	66.0	+2.34
+MU	Dragapult Dudunsparce	Mega Starmie	13	8	5	0	61.5	+0.83
+MU	Dragapult Dudunsparce	Mega Venusaur	39	19	18	2	50.4	+0.05
+MU	Dragapult Dudunsparce	N's Zoroark	62	25	36	1	40.9	-1.44
+MU	Dragapult Dudunsparce	Ogerpon Meganium Hydrapple	58	39	19	0	67.2	+2.63
+MU	Dragapult Dudunsparce	Other	29	16	12	1	56.3	+0.68
+MU	Dragapult Dudunsparce	Rocket's Honchkrow	51	24	25	2	48.4	-0.23
+MU	Dragapult Dudunsparce	Sharpedo Toxtricity	12	8	4	0	66.7	+1.15
+MU	Dragapult Dudunsparce	Slowking	54	31	22	1	58.0	+1.18
+MU	Dragapult Dudunsparce	Starmie Froslass	12	4	7	1	36.1	-0.96
+MU	Dragapult Dudunsparce	Talonflame Dusknoir	27	13	14	0	48.1	-0.19
+MU	Dragapult Dudunsparce	Toucannon	16	12	3	1	77.1	+2.17
+MU	Dragapult Dusknoir	Alakazam Dudunsparce	34	14	19	1	42.2	-0.91
+MU	Dragapult Dusknoir	Basic Box	52	13	39	0	25.0	-3.61
+MU	Dragapult Dusknoir	Crustle	14	5	8	1	38.1	-0.89
+MU	Dragapult Dusknoir	Cynthia's Garchomp	10	7	3	0	70.0	+1.26
+MU	Dragapult Dusknoir	Dhelmise	24	11	13	0	45.8	-0.41
+MU	Dragapult Dusknoir	Dragapult	74	36	37	1	49.1	-0.15
+MU	Dragapult Dusknoir	Dragapult Blaziken	17	7	10	0	41.2	-0.73
+MU	Dragapult Dusknoir	Dragapult Dudunsparce	16	3	13	0	18.8	-2.50
+MU	Dragapult Dusknoir	Ethan's Typhlosion	22	17	4	1	78.8	+2.70
+MU	Dragapult Dusknoir	Festival Lead	13	8	5	0	61.5	+0.83
+MU	Dragapult Dusknoir	Greninja	12	5	7	0	41.7	-0.58
+MU	Dragapult Dusknoir	Lucario Hariyama	24	10	13	1	43.1	-0.68
+MU	Dragapult Dusknoir	Mega Excadrill	42	19	23	0	45.2	-0.62
+MU	Dragapult Dusknoir	Mega Greninja	22	12	10	0	54.5	+0.43
+MU	Dragapult Dusknoir	Mega Lucario	20	13	7	0	65.0	+1.34
+MU	Dragapult Dusknoir	Mega Rayquaza	39	17	22	0	43.6	-0.80
+MU	Dragapult Dusknoir	Mega Venusaur	36	16	19	1	45.4	-0.56
+MU	Dragapult Dusknoir	N's Zoroark	34	16	18	0	47.1	-0.34
+MU	Dragapult Dusknoir	Ogerpon Meganium Hydrapple	40	20	20	0	50.0	+0.00
+MU	Dragapult Dusknoir	Other	21	10	10	1	49.2	-0.07
+MU	Dragapult Dusknoir	Rocket's Honchkrow	30	19	11	0	63.3	+1.46
+MU	Dragapult Dusknoir	Slowking	47	24	22	1	51.8	+0.24
+MU	Dragapult Dusknoir	Talonflame Dusknoir	19	12	7	0	63.2	+1.15
+MU	Ethan's Typhlosion	Alakazam Dudunsparce	69	21	48	0	30.4	-3.25
+MU	Ethan's Typhlosion	Alakazam Dusknoir	10	4	5	1	43.3	-0.42
+MU	Ethan's Typhlosion	Basic Box	82	40	42	0	48.8	-0.22
+MU	Ethan's Typhlosion	Beedrill	13	11	2	0	84.6	+2.50
+MU	Ethan's Typhlosion	Crustle	22	17	5	0	77.3	+2.56
+MU	Ethan's Typhlosion	Cynthia's Garchomp	22	8	14	0	36.4	-1.28
+MU	Ethan's Typhlosion	Dhelmise	24	7	17	0	29.2	-2.04
+MU	Ethan's Typhlosion	Dragapult	104	39	63	2	38.1	-2.42
+MU	Ethan's Typhlosion	Dragapult Blaziken	28	9	18	1	33.3	-1.76
+MU	Ethan's Typhlosion	Dragapult Dudunsparce	28	10	18	0	35.7	-1.51
+MU	Ethan's Typhlosion	Dragapult Dusknoir	22	4	17	1	19.7	-2.84
+MU	Ethan's Typhlosion	Festival Lead	24	8	16	0	33.3	-1.63
+MU	Ethan's Typhlosion	Greninja	24	8	16	0	33.3	-1.63
+MU	Ethan's Typhlosion	Grimmsnarl Froslass	10	4	6	0	40.0	-0.63
+MU	Ethan's Typhlosion	Lopunny Dudunsparce	13	4	9	0	30.8	-1.39
+MU	Ethan's Typhlosion	Lucario Hariyama	48	13	34	1	27.8	-3.08
+MU	Ethan's Typhlosion	Mega Excadrill	94	73	19	2	78.4	+5.50
+MU	Ethan's Typhlosion	Mega Greninja	29	9	20	0	31.0	-2.04
+MU	Ethan's Typhlosion	Mega Lucario	35	14	20	1	41.0	-1.07
+MU	Ethan's Typhlosion	Mega Rayquaza	60	40	20	0	66.7	+2.58
+MU	Ethan's Typhlosion	Mega Venusaur	47	36	11	0	76.6	+3.65
+MU	Ethan's Typhlosion	N's Zoroark	66	40	26	0	60.6	+1.72
+MU	Ethan's Typhlosion	Ogerpon Meganium Hydrapple	41	37	4	0	90.2	+5.15
+MU	Ethan's Typhlosion	Other	40	27	13	0	67.5	+2.21
+MU	Ethan's Typhlosion	Rocket's Honchkrow	40	18	20	2	46.7	-0.42
+MU	Ethan's Typhlosion	Sharpedo Toxtricity	15	9	6	0	60.0	+0.77
+MU	Ethan's Typhlosion	Slowking	56	37	19	0	66.1	+2.41
+MU	Ethan's Typhlosion	Talonflame Dusknoir	34	16	18	0	47.1	-0.34
+MU	Ethan's Typhlosion	Toucannon	12	6	6	0	50.0	+0.00
+MU	Festival Lead	Alakazam Dudunsparce	46	26	17	3	58.7	+1.18
+MU	Festival Lead	Alakazam Dusknoir	12	7	5	0	58.3	+0.58
+MU	Festival Lead	Basic Box	65	40	24	1	62.1	+1.94
+MU	Festival Lead	Crustle	18	15	3	0	83.3	+2.83
+MU	Festival Lead	Cynthia's Garchomp	23	20	3	0	87.0	+3.54
+MU	Festival Lead	Dhelmise	25	17	7	1	69.3	+1.93
+MU	Festival Lead	Dragapult	96	42	52	2	44.4	-1.09
+MU	Festival Lead	Dragapult Blaziken	30	15	14	1	51.1	+0.12
+MU	Festival Lead	Dragapult Dudunsparce	34	10	24	0	29.4	-2.40
+MU	Festival Lead	Dragapult Dusknoir	13	5	8	0	38.5	-0.83
+MU	Festival Lead	Ethan's Typhlosion	24	16	8	0	66.7	+1.63
+MU	Festival Lead	Greninja	17	5	11	1	31.4	-1.54
+MU	Festival Lead	Grimmsnarl Froslass	11	4	7	0	36.4	-0.90
+MU	Festival Lead	Lopunny Dudunsparce	17	9	8	0	52.9	+0.24
+MU	Festival Lead	Lucario Hariyama	73	49	22	2	68.0	+3.08
+MU	Festival Lead	Mega Excadrill	90	43	46	1	48.1	-0.35
+MU	Festival Lead	Mega Golisopod	10	7	3	0	70.0	+1.26
+MU	Festival Lead	Mega Greninja	31	16	14	1	52.7	+0.30
+MU	Festival Lead	Mega Lucario	27	18	8	1	67.9	+1.86
+MU	Festival Lead	Mega Rayquaza	62	33	29	0	53.2	+0.51
+MU	Festival Lead	Mega Venusaur	51	28	22	1	55.6	+0.79
+MU	Festival Lead	N's Zoroark	61	40	19	2	66.7	+2.60
+MU	Festival Lead	Ogerpon Meganium Hydrapple	48	26	20	2	55.6	+0.77
+MU	Festival Lead	Other	38	21	17	0	55.3	+0.65
+MU	Festival Lead	Rocket's Honchkrow	40	31	9	0	77.5	+3.48
+MU	Festival Lead	Slowking	56	26	28	2	47.6	-0.36
+MU	Festival Lead	Talonflame Dusknoir	34	10	24	0	29.4	-2.40
+MU	Festival Lead	Toucannon	12	7	5	0	58.3	+0.58
+MU	Flareon Noctowl	Mega Excadrill	10	4	6	0	40.0	-0.63
+MU	Froslass Munkidori	N's Zoroark	14	5	9	0	35.7	-1.07
+MU	Froslass Munkidori	Rocket's Honchkrow	10	4	6	0	40.0	-0.63
+MU	Gengar	Dragapult	12	5	7	0	41.7	-0.58
+MU	Greninja	Alakazam Dudunsparce	35	19	15	1	55.2	+0.62
+MU	Greninja	Basic Box	71	40	31	0	56.3	+1.07
+MU	Greninja	Crustle	21	9	12	0	42.9	-0.65
+MU	Greninja	Cynthia's Garchomp	16	7	9	0	43.8	-0.50
+MU	Greninja	Dhelmise	25	12	13	0	48.0	-0.20
+MU	Greninja	Dragapult	93	37	54	2	40.5	-1.83
+MU	Greninja	Dragapult Blaziken	25	12	13	0	48.0	-0.20
+MU	Greninja	Dragapult Dudunsparce	17	7	10	0	41.2	-0.73
+MU	Greninja	Dragapult Dusknoir	12	7	5	0	58.3	+0.58
+MU	Greninja	Ethan's Typhlosion	24	16	8	0	66.7	+1.63
+MU	Greninja	Festival Lead	17	11	5	1	66.7	+1.37
+MU	Greninja	Grimmsnarl Froslass	11	4	7	0	36.4	-0.90
+MU	Greninja	Lopunny Dudunsparce	21	14	7	0	66.7	+1.53
+MU	Greninja	Lucario Hariyama	54	27	27	0	50.0	+0.00
+MU	Greninja	Mega Excadrill	51	28	23	0	54.9	+0.70
+MU	Greninja	Mega Greninja	30	21	9	0	70.0	+2.19
+MU	Greninja	Mega Lucario	30	17	13	0	56.7	+0.73
+MU	Greninja	Mega Rayquaza	44	25	19	0	56.8	+0.90
+MU	Greninja	Mega Venusaur	46	25	20	1	55.1	+0.69
+MU	Greninja	N's Zoroark	63	38	25	0	60.3	+1.64
+MU	Greninja	Ogerpon Meganium Hydrapple	50	19	31	0	38.0	-1.70
+MU	Greninja	Other	30	20	9	1	67.8	+1.95
+MU	Greninja	Rocket's Honchkrow	34	16	18	0	47.1	-0.34
+MU	Greninja	Slowking	37	20	17	0	54.1	+0.49
+MU	Greninja	Talonflame Dusknoir	17	10	7	0	58.8	+0.73
+MU	Greninja	Toucannon	11	4	7	0	36.4	-0.90
+MU	Grimmsnarl Froslass	Alakazam Dudunsparce	15	4	11	0	26.7	-1.81
+MU	Grimmsnarl Froslass	Basic Box	15	8	7	0	53.3	+0.26
+MU	Grimmsnarl Froslass	Dragapult	41	20	21	0	48.8	-0.16
+MU	Grimmsnarl Froslass	Dragapult Blaziken	13	8	5	0	61.5	+0.83
+MU	Grimmsnarl Froslass	Ethan's Typhlosion	10	6	4	0	60.0	+0.63
+MU	Grimmsnarl Froslass	Festival Lead	11	7	4	0	63.6	+0.90
+MU	Grimmsnarl Froslass	Greninja	11	7	4	0	63.6	+0.90
+MU	Grimmsnarl Froslass	Mega Excadrill	18	12	6	0	66.7	+1.41
+MU	Grimmsnarl Froslass	Mega Greninja	13	7	6	0	53.8	+0.28
+MU	Grimmsnarl Froslass	Mega Rayquaza	15	9	6	0	60.0	+0.77
+MU	Grimmsnarl Froslass	Mega Venusaur	16	5	11	0	31.2	-1.50
+MU	Grimmsnarl Froslass	N's Zoroark	24	12	12	0	50.0	+0.00
+MU	Grimmsnarl Froslass	Ogerpon Meganium Hydrapple	19	11	8	0	57.9	+0.69
+MU	Grimmsnarl Froslass	Rocket's Honchkrow	11	7	4	0	63.6	+0.90
+MU	Grimmsnarl Froslass	Slowking	29	17	12	0	58.6	+0.93
+MU	Grimmsnarl Froslass	Talonflame Dusknoir	10	5	5	0	50.0	+0.00
+MU	Hop's Trevenant	Dragapult	10	5	5	0	50.0	+0.00
+MU	Hop's Zacian	Dragapult	11	4	7	0	36.4	-0.90
+MU	Hydreigon	Mega Rayquaza	11	1	10	0	9.1	-2.71
+MU	Hydreigon	Other	13	10	3	0	76.9	+1.94
+MU	Iron Thorns	Dragapult	15	7	8	0	46.7	-0.26
+MU	Kangaskhan Bouffalant	Alakazam Dudunsparce	18	9	8	1	51.9	+0.16
+MU	Kangaskhan Bouffalant	Basic Box	16	8	5	3	56.2	+0.50
+MU	Kangaskhan Bouffalant	Dragapult	21	9	11	1	44.4	-0.51
+MU	Kangaskhan Bouffalant	Lucario Hariyama	15	0	14	1	2.2	-3.70
+MU	Kangaskhan Bouffalant	Mega Excadrill	12	7	5	0	58.3	+0.58
+MU	Kangaskhan Bouffalant	Mega Rayquaza	17	12	5	0	70.6	+1.70
+MU	Kangaskhan Bouffalant	N's Zoroark	12	7	5	0	58.3	+0.58
+MU	Kangaskhan Bouffalant	Ogerpon Meganium Hydrapple	15	8	7	0	53.3	+0.26
+MU	Kangaskhan Bouffalant	Slowking	10	9	1	0	90.0	+2.53
+MU	Lillie's Clefairy	Dragapult	10	8	2	0	80.0	+1.90
+MU	Lopunny Dudunsparce	Alakazam Dudunsparce	24	17	7	0	70.8	+2.04
+MU	Lopunny Dudunsparce	Basic Box	37	17	19	1	46.8	-0.38
+MU	Lopunny Dudunsparce	Dhelmise	16	7	8	1	45.8	-0.33
+MU	Lopunny Dudunsparce	Dragapult	43	19	24	0	44.2	-0.76
+MU	Lopunny Dudunsparce	Dragapult Blaziken	15	8	7	0	53.3	+0.26
+MU	Lopunny Dudunsparce	Ethan's Typhlosion	13	9	4	0	69.2	+1.39
+MU	Lopunny Dudunsparce	Festival Lead	17	8	9	0	47.1	-0.24
+MU	Lopunny Dudunsparce	Greninja	21	7	14	0	33.3	-1.53
+MU	Lopunny Dudunsparce	Lucario Hariyama	32	12	20	0	37.5	-1.41
+MU	Lopunny Dudunsparce	Mega Excadrill	42	12	30	0	28.6	-2.78
+MU	Lopunny Dudunsparce	Mega Greninja	22	11	11	0	50.0	+0.00
+MU	Lopunny Dudunsparce	Mega Lucario	18	9	9	0	50.0	+0.00
+MU	Lopunny Dudunsparce	Mega Rayquaza	33	19	13	1	58.6	+0.99
+MU	Lopunny Dudunsparce	Mega Venusaur	25	16	9	0	64.0	+1.40
+MU	Lopunny Dudunsparce	N's Zoroark	19	6	13	0	31.6	-1.61
+MU	Lopunny Dudunsparce	Ogerpon Meganium Hydrapple	31	13	18	0	41.9	-0.90
+MU	Lopunny Dudunsparce	Other	22	13	9	0	59.1	+0.85
+MU	Lopunny Dudunsparce	Rocket's Honchkrow	23	6	17	0	26.1	-2.29
+MU	Lopunny Dudunsparce	Slowking	36	19	15	2	54.6	+0.56
+MU	Lopunny Dudunsparce	Talonflame Dusknoir	15	12	3	0	80.0	+2.32
+MU	Lopunny Dusknoir	Alakazam Dudunsparce	20	11	9	0	55.0	+0.45
+MU	Lopunny Dusknoir	Basic Box	21	2	19	0	9.5	-3.71
+MU	Lopunny Dusknoir	Crustle	12	7	5	0	58.3	+0.58
+MU	Lopunny Dusknoir	Dragapult	27	17	10	0	63.0	+1.35
+MU	Lopunny Dusknoir	Dragapult Blaziken	15	7	8	0	46.7	-0.26
+MU	Lopunny Dusknoir	Lucario Hariyama	19	5	14	0	26.3	-2.06
+MU	Lopunny Dusknoir	Mega Excadrill	21	9	12	0	42.9	-0.65
+MU	Lopunny Dusknoir	Mega Rayquaza	15	7	8	0	46.7	-0.26
+MU	Lopunny Dusknoir	Mega Venusaur	10	5	5	0	50.0	+0.00
+MU	Lopunny Dusknoir	N's Zoroark	21	10	11	0	47.6	-0.22
+MU	Lopunny Dusknoir	Ogerpon Meganium Hydrapple	18	6	12	0	33.3	-1.41
+MU	Lopunny Dusknoir	Rocket's Honchkrow	14	8	6	0	57.1	+0.53
+MU	Lopunny Dusknoir	Slowking	18	12	6	0	66.7	+1.41
+MU	Lucario Hariyama	Alakazam Dudunsparce	92	43	47	2	47.5	-0.49
+MU	Lucario Hariyama	Alakazam Dusknoir	10	3	7	0	30.0	-1.26
+MU	Lucario Hariyama	Basic Box	148	66	81	1	44.8	-1.26
+MU	Lucario Hariyama	Beedrill	13	5	8	0	38.5	-0.83
+MU	Lucario Hariyama	Ceruledge	15	9	6	0	60.0	+0.77
+MU	Lucario Hariyama	Crustle	39	29	10	0	74.4	+3.04
+MU	Lucario Hariyama	Cynthia's Garchomp	34	14	20	0	41.2	-1.03
+MU	Lucario Hariyama	Dhelmise	68	8	59	1	12.3	-6.23
+MU	Lucario Hariyama	Dragapult	198	91	103	4	46.6	-0.95
+MU	Lucario Hariyama	Dragapult Blaziken	71	28	42	1	39.9	-1.70
+MU	Lucario Hariyama	Dragapult Dudunsparce	46	22	22	2	49.3	-0.10
+MU	Lucario Hariyama	Dragapult Dusknoir	24	13	10	1	55.6	+0.54
+MU	Lucario Hariyama	Ethan's Typhlosion	48	34	13	1	71.5	+2.98
+MU	Lucario Hariyama	Festival Lead	73	22	49	2	31.1	-3.24
+MU	Lucario Hariyama	Greninja	54	27	27	0	50.0	+0.00
+MU	Lucario Hariyama	Kangaskhan Bouffalant	15	14	0	1	95.6	+3.53
+MU	Lucario Hariyama	Lopunny Dudunsparce	32	20	12	0	62.5	+1.41
+MU	Lucario Hariyama	Lopunny Dusknoir	19	14	5	0	73.7	+2.06
+MU	Lucario Hariyama	Mega Camerupt	19	10	8	1	54.4	+0.38
+MU	Lucario Hariyama	Mega Chandelure	10	2	8	0	20.0	-1.90
+MU	Lucario Hariyama	Mega Charizard Y	13	13	0	0	100.0	+3.61
+MU	Lucario Hariyama	Mega Excadrill	129	84	44	1	65.4	+3.49
+MU	Lucario Hariyama	Mega Golisopod	20	13	7	0	65.0	+1.34
+MU	Lucario Hariyama	Mega Greninja	56	34	21	1	61.3	+1.69
+MU	Lucario Hariyama	Mega Lucario	49	27	22	0	55.1	+0.71
+MU	Lucario Hariyama	Mega Rayquaza	106	60	45	1	56.9	+1.42
+MU	Lucario Hariyama	Mega Starmie	21	16	5	0	76.2	+2.40
+MU	Lucario Hariyama	Mega Venusaur	74	46	27	1	62.6	+2.17
+MU	Lucario Hariyama	Metagross	11	6	4	1	57.6	+0.50
+MU	Lucario Hariyama	N's Zoroark	120	78	39	3	65.8	+3.47
+MU	Lucario Hariyama	Ogerpon Meganium Hydrapple	90	51	36	3	57.8	+1.48
+MU	Lucario Hariyama	Other	69	40	29	0	58.0	+1.32
+MU	Lucario Hariyama	Raging Bolt Ogerpon	13	9	4	0	69.2	+1.39
+MU	Lucario Hariyama	Rocket's Honchkrow	65	31	33	1	48.2	-0.29
+MU	Lucario Hariyama	Rocket's Mewtwo	11	2	9	0	18.2	-2.11
+MU	Lucario Hariyama	Sharpedo Toxtricity	24	14	10	0	58.3	+0.82
+MU	Lucario Hariyama	Slowking	103	41	61	1	40.1	-2.00
+MU	Lucario Hariyama	Starmie Froslass	15	11	4	0	73.3	+1.81
+MU	Lucario Hariyama	Talonflame Dusknoir	46	28	18	0	60.9	+1.47
+MU	Lucario Hariyama	Toucannon	36	22	14	0	61.1	+1.33
+MU	Manectric Eelektrik	Basic Box	17	11	5	1	66.7	+1.37
+MU	Manectric Eelektrik	Dragapult	10	2	8	0	20.0	-1.90
+MU	Manectric Eelektrik	Mega Excadrill	11	7	4	0	63.6	+0.90
+MU	Manectric Eelektrik	Mega Rayquaza	10	8	2	0	80.0	+1.90
+MU	Mega Camerupt	Basic Box	28	13	14	1	47.6	-0.25
+MU	Mega Camerupt	Crustle	10	3	7	0	30.0	-1.26
+MU	Mega Camerupt	Dragapult	28	10	18	0	35.7	-1.51
+MU	Mega Camerupt	Dragapult Blaziken	10	4	6	0	40.0	-0.63
+MU	Mega Camerupt	Lucario Hariyama	19	8	10	1	43.9	-0.54
+MU	Mega Camerupt	Mega Excadrill	17	8	9	0	47.1	-0.24
+MU	Mega Camerupt	Mega Lucario	11	4	7	0	36.4	-0.90
+MU	Mega Camerupt	Mega Rayquaza	24	19	5	0	79.2	+2.86
+MU	Mega Camerupt	N's Zoroark	22	11	11	0	50.0	+0.00
+MU	Mega Camerupt	Ogerpon Meganium Hydrapple	12	7	5	0	58.3	+0.58
+MU	Mega Camerupt	Slowking	21	9	10	2	46.0	-0.36
+MU	Mega Chandelure	Alakazam Dudunsparce	14	7	7	0	50.0	+0.00
+MU	Mega Chandelure	Basic Box	13	2	11	0	15.4	-2.50
+MU	Mega Chandelure	Dragapult	15	7	8	0	46.7	-0.26
+MU	Mega Chandelure	Lucario Hariyama	10	8	2	0	80.0	+1.90
+MU	Mega Chandelure	Mega Excadrill	12	9	3	0	75.0	+1.73
+MU	Mega Chandelure	Mega Rayquaza	11	2	9	0	18.2	-2.11
+MU	Mega Chandelure	N's Zoroark	10	5	5	0	50.0	+0.00
+MU	Mega Chandelure	Slowking	16	11	4	1	70.8	+1.67
+MU	Mega Charizard X	Basic Box	10	5	5	0	50.0	+0.00
+MU	Mega Charizard Y	Alakazam Dudunsparce	12	2	10	0	16.7	-2.31
+MU	Mega Charizard Y	Basic Box	14	8	6	0	57.1	+0.53
+MU	Mega Charizard Y	Dragapult	21	9	12	0	42.9	-0.65
+MU	Mega Charizard Y	Lucario Hariyama	13	0	13	0	0.0	-3.61
+MU	Mega Charizard Y	Mega Excadrill	16	11	5	0	68.8	+1.50
+MU	Mega Charizard Y	Mega Rayquaza	10	8	2	0	80.0	+1.90
+MU	Mega Charizard Y	Mega Venusaur	10	5	5	0	50.0	+0.00
+MU	Mega Charizard Y	Ogerpon Meganium Hydrapple	10	3	7	0	30.0	-1.26
+MU	Mega Charizard Y	Slowking	16	8	8	0	50.0	+0.00
+MU	Mega Excadrill	Absol Audino	10	7	3	0	70.0	+1.26
+MU	Mega Excadrill	Alakazam Dudunsparce	119	46	73	0	38.7	-2.48
+MU	Mega Excadrill	Alakazam Dusknoir	23	8	15	0	34.8	-1.46
+MU	Mega Excadrill	Basic Box	201	94	104	3	47.3	-0.78
+MU	Mega Excadrill	Beedrill	28	18	10	0	64.3	+1.51
+MU	Mega Excadrill	Ceruledge	14	5	8	1	38.1	-0.89
+MU	Mega Excadrill	Cinccino	33	18	14	1	55.6	+0.64
+MU	Mega Excadrill	Crustle	81	66	15	0	81.5	+5.67
+MU	Mega Excadrill	Cynthia's Garchomp	74	32	42	0	43.2	-1.16
+MU	Mega Excadrill	Dhelmise	94	51	42	1	54.6	+0.89
+MU	Mega Excadrill	Doublade	13	2	11	0	15.4	-2.50
+MU	Mega Excadrill	Dragapult	275	145	129	1	52.8	+0.94
+MU	Mega Excadrill	Dragapult Blaziken	85	32	52	1	38.0	-2.21
+MU	Mega Excadrill	Dragapult Dudunsparce	55	25	29	1	46.1	-0.58
+MU	Mega Excadrill	Dragapult Dusknoir	42	23	19	0	54.8	+0.62
+MU	Mega Excadrill	Ethan's Typhlosion	94	19	73	2	20.9	-5.64
+MU	Mega Excadrill	Festival Lead	90	46	43	1	51.5	+0.28
+MU	Mega Excadrill	Flareon Noctowl	10	6	4	0	60.0	+0.63
+MU	Mega Excadrill	Greninja	51	23	28	0	45.1	-0.70
+MU	Mega Excadrill	Grimmsnarl Froslass	18	6	12	0	33.3	-1.41
+MU	Mega Excadrill	Kangaskhan Bouffalant	12	5	7	0	41.7	-0.58
+MU	Mega Excadrill	Lopunny Dudunsparce	42	30	12	0	71.4	+2.78
+MU	Mega Excadrill	Lopunny Dusknoir	21	12	9	0	57.1	+0.65
+MU	Mega Excadrill	Lucario Hariyama	129	44	84	1	34.4	-3.55
+MU	Mega Excadrill	Manectric Eelektrik	11	4	7	0	36.4	-0.90
+MU	Mega Excadrill	Mega Camerupt	17	9	8	0	52.9	+0.24
+MU	Mega Excadrill	Mega Chandelure	12	3	9	0	25.0	-1.73
+MU	Mega Excadrill	Mega Charizard Y	16	5	11	0	31.2	-1.50
+MU	Mega Excadrill	Mega Greninja	68	39	28	1	57.8	+1.29
+MU	Mega Excadrill	Mega Lucario	83	32	51	0	38.6	-2.09
+MU	Mega Excadrill	Mega Rayquaza	150	79	71	0	52.7	+0.65
+MU	Mega Excadrill	Mega Starmie	27	13	14	0	48.1	-0.19
+MU	Mega Excadrill	Mega Venusaur	122	45	75	2	37.4	-2.78
+MU	Mega Excadrill	Metagross	12	3	9	0	25.0	-1.73
+MU	Mega Excadrill	Mew Box	11	8	3	0	72.7	+1.51
+MU	Mega Excadrill	N's Zoroark	205	112	91	2	55.0	+1.42
+MU	Mega Excadrill	Ogerpon Meganium Arboliva	17	10	7	0	58.8	+0.73
+MU	Mega Excadrill	Ogerpon Meganium Hydrapple	125	56	67	2	45.3	-1.04
+MU	Mega Excadrill	Okidogi Barbaracle	11	3	8	0	27.3	-1.51
+MU	Mega Excadrill	Other	85	60	24	1	71.0	+3.87
+MU	Mega Excadrill	Raging Bolt Ogerpon	21	13	7	1	63.5	+1.24
+MU	Mega Excadrill	Rocket's Honchkrow	116	54	61	1	46.8	-0.68
+MU	Mega Excadrill	Rocket's Mewtwo	16	9	7	0	56.2	+0.50
+MU	Mega Excadrill	Seaking Festival Lead	11	2	9	0	18.2	-2.11
+MU	Mega Excadrill	Sharpedo Toxtricity	32	18	14	0	56.2	+0.71
+MU	Mega Excadrill	Slowking	169	83	86	0	49.1	-0.23
+MU	Mega Excadrill	Starmie Dusknoir	26	11	15	0	42.3	-0.78
+MU	Mega Excadrill	Starmie Froslass	21	15	5	1	73.0	+2.11
+MU	Mega Excadrill	Talonflame Dusknoir	83	40	42	1	48.6	-0.26
+MU	Mega Excadrill	Toucannon	42	15	27	0	35.7	-1.85
+MU	Mega Excadrill	Toxtricity Box	12	1	11	0	8.3	-2.89
+MU	Mega Golisopod	Basic Box	29	15	14	0	51.7	+0.19
+MU	Mega Golisopod	Dragapult	18	4	14	0	22.2	-2.36
+MU	Mega Golisopod	Festival Lead	10	3	7	0	30.0	-1.26
+MU	Mega Golisopod	Lucario Hariyama	20	7	13	0	35.0	-1.34
+MU	Mega Golisopod	Mega Rayquaza	21	9	12	0	42.9	-0.65
+MU	Mega Golisopod	Mega Venusaur	11	3	8	0	27.3	-1.51
+MU	Mega Golisopod	N's Zoroark	19	11	8	0	57.9	+0.69
+MU	Mega Golisopod	Ogerpon Meganium Hydrapple	17	10	7	0	58.8	+0.73
+MU	Mega Golisopod	Other	17	9	7	1	54.9	+0.40
+MU	Mega Golisopod	Rocket's Honchkrow	12	4	8	0	33.3	-1.15
+MU	Mega Golisopod	Slowking	18	10	8	0	55.6	+0.47
+MU	Mega Greninja	Alakazam Dudunsparce	49	23	26	0	46.9	-0.43
+MU	Mega Greninja	Basic Box	72	32	39	1	44.9	-0.86
+MU	Mega Greninja	Crustle	29	10	19	0	34.5	-1.67
+MU	Mega Greninja	Cynthia's Garchomp	20	10	10	0	50.0	+0.00
+MU	Mega Greninja	Dhelmise	30	19	11	0	63.3	+1.46
+MU	Mega Greninja	Dragapult	102	43	59	0	42.2	-1.58
+MU	Mega Greninja	Dragapult Blaziken	37	18	17	2	50.5	+0.05
+MU	Mega Greninja	Dragapult Dudunsparce	28	7	21	0	25.0	-2.65
+MU	Mega Greninja	Dragapult Dusknoir	22	10	12	0	45.5	-0.43
+MU	Mega Greninja	Ethan's Typhlosion	29	20	9	0	69.0	+2.04
+MU	Mega Greninja	Festival Lead	31	14	16	1	46.2	-0.42
+MU	Mega Greninja	Greninja	30	9	21	0	30.0	-2.19
+MU	Mega Greninja	Grimmsnarl Froslass	13	6	7	0	46.2	-0.28
+MU	Mega Greninja	Lopunny Dudunsparce	22	11	11	0	50.0	+0.00
+MU	Mega Greninja	Lucario Hariyama	56	21	34	1	38.1	-1.78
+MU	Mega Greninja	Mega Excadrill	68	28	39	1	41.7	-1.37
+MU	Mega Greninja	Mega Lucario	23	13	10	0	56.5	+0.63
+MU	Mega Greninja	Mega Rayquaza	60	26	34	0	43.3	-1.03
+MU	Mega Greninja	Mega Starmie	15	9	6	0	60.0	+0.77
+MU	Mega Greninja	Mega Venusaur	56	23	33	0	41.1	-1.34
+MU	Mega Greninja	N's Zoroark	77	35	40	2	46.3	-0.65
+MU	Mega Greninja	Ogerpon Meganium Hydrapple	58	19	39	0	32.8	-2.63
+MU	Mega Greninja	Other	33	17	16	0	51.5	+0.17
+MU	Mega Greninja	Rocket's Honchkrow	45	27	17	1	60.7	+1.44
+MU	Mega Greninja	Sharpedo Toxtricity	12	6	6	0	50.0	+0.00
+MU	Mega Greninja	Slowking	44	16	28	0	36.4	-1.81
+MU	Mega Greninja	Talonflame Dusknoir	31	13	18	0	41.9	-0.90
+MU	Mega Greninja	Toucannon	11	8	3	0	72.7	+1.51
+MU	Mega Lucario	Alakazam Dudunsparce	57	23	34	0	40.4	-1.46
+MU	Mega Lucario	Alakazam Dusknoir	10	8	2	0	80.0	+1.90
+MU	Mega Lucario	Basic Box	76	33	39	4	45.2	-0.84
+MU	Mega Lucario	Beedrill	12	5	7	0	41.7	-0.58
+MU	Mega Lucario	Crustle	24	13	11	0	54.2	+0.41
+MU	Mega Lucario	Cynthia's Garchomp	18	12	6	0	66.7	+1.41
+MU	Mega Lucario	Dhelmise	37	7	30	0	18.9	-3.78
+MU	Mega Lucario	Dragapult	102	38	60	4	38.6	-2.31
+MU	Mega Lucario	Dragapult Blaziken	28	11	17	0	39.3	-1.13
+MU	Mega Lucario	Dragapult Dudunsparce	28	16	11	1	58.3	+0.88
+MU	Mega Lucario	Dragapult Dusknoir	20	7	13	0	35.0	-1.34
+MU	Mega Lucario	Ethan's Typhlosion	35	20	14	1	58.1	+0.96
+MU	Mega Lucario	Festival Lead	27	8	18	1	30.9	-1.99
+MU	Mega Lucario	Greninja	30	13	17	0	43.3	-0.73
+MU	Mega Lucario	Lopunny Dudunsparce	18	9	9	0	50.0	+0.00
+MU	Mega Lucario	Lucario Hariyama	49	22	27	0	44.9	-0.71
+MU	Mega Lucario	Mega Camerupt	11	7	4	0	63.6	+0.90
+MU	Mega Lucario	Mega Excadrill	83	51	32	0	61.4	+2.09
+MU	Mega Lucario	Mega Greninja	23	10	13	0	43.5	-0.63
+MU	Mega Lucario	Mega Rayquaza	71	43	28	0	60.6	+1.78
+MU	Mega Lucario	Mega Starmie	14	4	10	0	28.6	-1.60
+MU	Mega Lucario	Mega Venusaur	48	21	25	2	45.1	-0.67
+MU	Mega Lucario	N's Zoroark	74	49	25	0	66.2	+2.79
+MU	Mega Lucario	Ogerpon Meganium Hydrapple	46	19	26	1	42.0	-1.08
+MU	Mega Lucario	Other	36	25	11	0	69.4	+2.33
+MU	Mega Lucario	Rocket's Honchkrow	32	12	20	0	37.5	-1.41
+MU	Mega Lucario	Slowking	51	18	32	1	35.9	-2.01
+MU	Mega Lucario	Talonflame Dusknoir	29	18	11	0	62.1	+1.30
+MU	Mega Malamar	Basic Box	11	3	8	0	27.3	-1.51
+MU	Mega Malamar	Dragapult	10	3	7	0	30.0	-1.26
+MU	Mega Malamar	Mega Rayquaza	11	8	3	0	72.7	+1.51
+MU	Mega Malamar	N's Zoroark	10	7	3	0	70.0	+1.26
+MU	Mega Malamar	Slowking	11	3	8	0	27.3	-1.51
+MU	Mega Rayquaza	Absol Audino	12	4	8	0	33.3	-1.15
+MU	Mega Rayquaza	Alakazam Dudunsparce	109	47	62	0	43.1	-1.44
+MU	Mega Rayquaza	Alakazam Dusknoir	21	12	9	0	57.1	+0.65
+MU	Mega Rayquaza	Basic Box	182	88	91	3	48.9	-0.30
+MU	Mega Rayquaza	Beedrill	20	8	10	2	43.3	-0.60
+MU	Mega Rayquaza	Ceruledge	14	5	9	0	35.7	-1.07
+MU	Mega Rayquaza	Cinccino	12	5	7	0	41.7	-0.58
+MU	Mega Rayquaza	Crustle	43	26	17	0	60.5	+1.37
+MU	Mega Rayquaza	Cynthia's Garchomp	43	26	17	0	60.5	+1.37
+MU	Mega Rayquaza	Dhelmise	58	41	17	0	70.7	+3.15
+MU	Mega Rayquaza	Dragapult	197	80	115	2	40.9	-2.54
+MU	Mega Rayquaza	Dragapult Blaziken	69	24	45	0	34.8	-2.53
+MU	Mega Rayquaza	Dragapult Dudunsparce	53	18	35	0	34.0	-2.34
+MU	Mega Rayquaza	Dragapult Dusknoir	39	22	17	0	56.4	+0.80
+MU	Mega Rayquaza	Ethan's Typhlosion	60	20	40	0	33.3	-2.58
+MU	Mega Rayquaza	Festival Lead	62	29	33	0	46.8	-0.51
+MU	Mega Rayquaza	Greninja	44	19	25	0	43.2	-0.90
+MU	Mega Rayquaza	Grimmsnarl Froslass	15	6	9	0	40.0	-0.77
+MU	Mega Rayquaza	Hydreigon	11	10	1	0	90.9	+2.71
+MU	Mega Rayquaza	Kangaskhan Bouffalant	17	5	12	0	29.4	-1.70
+MU	Mega Rayquaza	Lopunny Dudunsparce	33	13	19	1	40.4	-1.10
+MU	Mega Rayquaza	Lopunny Dusknoir	15	8	7	0	53.3	+0.26
+MU	Mega Rayquaza	Lucario Hariyama	106	45	60	1	42.8	-1.49
+MU	Mega Rayquaza	Manectric Eelektrik	10	2	8	0	20.0	-1.90
+MU	Mega Rayquaza	Mega Camerupt	24	5	19	0	20.8	-2.86
+MU	Mega Rayquaza	Mega Chandelure	11	9	2	0	81.8	+2.11
+MU	Mega Rayquaza	Mega Charizard Y	10	2	8	0	20.0	-1.90
+MU	Mega Rayquaza	Mega Excadrill	150	71	79	0	47.3	-0.65
+MU	Mega Rayquaza	Mega Golisopod	21	12	9	0	57.1	+0.65
+MU	Mega Rayquaza	Mega Greninja	60	34	26	0	56.7	+1.03
+MU	Mega Rayquaza	Mega Lucario	71	28	43	0	39.4	-1.78
+MU	Mega Rayquaza	Mega Malamar	11	3	8	0	27.3	-1.51
+MU	Mega Rayquaza	Mega Starmie	40	19	21	0	47.5	-0.32
+MU	Mega Rayquaza	Mega Venusaur	104	52	51	1	50.3	+0.07
+MU	Mega Rayquaza	Metagross	14	4	10	0	28.6	-1.60
+MU	Mega Rayquaza	N's Zoroark	126	44	82	0	34.9	-3.39
+MU	Mega Rayquaza	Ogerpon Meganium Arboliva	12	7	5	0	58.3	+0.58
+MU	Mega Rayquaza	Ogerpon Meganium Hydrapple	117	34	82	1	29.3	-4.47
+MU	Mega Rayquaza	Okidogi Barbaracle	10	7	3	0	70.0	+1.26
+MU	Mega Rayquaza	Other	99	56	41	2	57.2	+1.44
+MU	Mega Rayquaza	Raging Bolt Ogerpon	10	5	5	0	50.0	+0.00
+MU	Mega Rayquaza	Rocket's Honchkrow	72	25	47	0	34.7	-2.59
+MU	Mega Rayquaza	Rocket's Mewtwo	15	8	6	1	55.6	+0.43
+MU	Mega Rayquaza	Sharpedo Toxtricity	22	8	12	2	39.4	-0.99
+MU	Mega Rayquaza	Slowking	135	63	72	0	46.7	-0.77
+MU	Mega Rayquaza	Starmie Dusknoir	15	4	11	0	26.7	-1.81
+MU	Mega Rayquaza	Starmie Froslass	19	7	12	0	36.8	-1.15
+MU	Mega Rayquaza	Talonflame Dusknoir	61	28	33	0	45.9	-0.64
+MU	Mega Rayquaza	Toucannon	35	15	20	0	42.9	-0.85
+MU	Mega Starmie	Alakazam Dudunsparce	26	15	11	0	57.7	+0.78
+MU	Mega Starmie	Basic Box	28	17	11	0	60.7	+1.13
+MU	Mega Starmie	Dragapult	39	20	19	0	51.3	+0.16
+MU	Mega Starmie	Dragapult Blaziken	10	1	9	0	10.0	-2.53
+MU	Mega Starmie	Dragapult Dudunsparce	13	5	8	0	38.5	-0.83
+MU	Mega Starmie	Lucario Hariyama	21	5	16	0	23.8	-2.40
+MU	Mega Starmie	Mega Excadrill	27	14	13	0	51.9	+0.19
+MU	Mega Starmie	Mega Greninja	15	6	9	0	40.0	-0.77
+MU	Mega Starmie	Mega Lucario	14	10	4	0	71.4	+1.60
+MU	Mega Starmie	Mega Rayquaza	40	21	19	0	52.5	+0.32
+MU	Mega Starmie	Mega Venusaur	20	6	14	0	30.0	-1.79
+MU	Mega Starmie	N's Zoroark	31	16	15	0	51.6	+0.18
+MU	Mega Starmie	Ogerpon Meganium Hydrapple	20	5	15	0	25.0	-2.24
+MU	Mega Starmie	Other	13	9	4	0	69.2	+1.39
+MU	Mega Starmie	Rocket's Honchkrow	16	3	13	0	18.8	-2.50
+MU	Mega Starmie	Slowking	27	14	13	0	51.9	+0.19
+MU	Mega Starmie	Talonflame Dusknoir	10	4	6	0	40.0	-0.63
+MU	Mega Venusaur	Alakazam Dudunsparce	92	36	56	0	39.1	-2.09
+MU	Mega Venusaur	Alakazam Dusknoir	13	4	9	0	30.8	-1.39
+MU	Mega Venusaur	Basic Box	150	77	73	0	51.3	+0.33
+MU	Mega Venusaur	Beedrill	14	8	6	0	57.1	+0.53
+MU	Mega Venusaur	Ceruledge	12	6	6	0	50.0	+0.00
+MU	Mega Venusaur	Crustle	44	20	24	0	45.5	-0.60
+MU	Mega Venusaur	Cynthia's Garchomp	33	31	2	0	93.9	+5.05
+MU	Mega Venusaur	Dhelmise	47	26	21	0	55.3	+0.73
+MU	Mega Venusaur	Dragapult	185	88	93	4	48.3	-0.47
+MU	Mega Venusaur	Dragapult Blaziken	65	24	41	0	36.9	-2.11
+MU	Mega Venusaur	Dragapult Dudunsparce	39	18	19	2	47.9	-0.27
+MU	Mega Venusaur	Dragapult Dusknoir	36	19	16	1	53.7	+0.44
+MU	Mega Venusaur	Ethan's Typhlosion	47	11	36	0	23.4	-3.65
+MU	Mega Venusaur	Festival Lead	51	22	28	1	43.8	-0.89
+MU	Mega Venusaur	Greninja	46	20	25	1	44.2	-0.79
+MU	Mega Venusaur	Grimmsnarl Froslass	16	11	5	0	68.8	+1.50
+MU	Mega Venusaur	Lopunny Dudunsparce	25	9	16	0	36.0	-1.40
+MU	Mega Venusaur	Lopunny Dusknoir	10	5	5	0	50.0	+0.00
+MU	Mega Venusaur	Lucario Hariyama	74	27	46	1	36.9	-2.25
+MU	Mega Venusaur	Mega Charizard Y	10	5	5	0	50.0	+0.00
+MU	Mega Venusaur	Mega Excadrill	122	75	45	2	62.0	+2.66
+MU	Mega Venusaur	Mega Golisopod	11	8	3	0	72.7	+1.51
+MU	Mega Venusaur	Mega Greninja	56	33	23	0	58.9	+1.34
+MU	Mega Venusaur	Mega Lucario	48	25	21	2	53.5	+0.48
+MU	Mega Venusaur	Mega Rayquaza	104	51	52	1	49.4	-0.13
+MU	Mega Venusaur	Mega Starmie	20	14	6	0	70.0	+1.79
+MU	Mega Venusaur	N's Zoroark	114	73	38	3	64.9	+3.18
+MU	Mega Venusaur	Ogerpon Meganium Arboliva	13	5	8	0	38.5	-0.83
+MU	Mega Venusaur	Ogerpon Meganium Hydrapple	95	46	49	0	48.4	-0.31
+MU	Mega Venusaur	Other	64	39	25	0	60.9	+1.75
+MU	Mega Venusaur	Raging Bolt Ogerpon	10	8	2	0	80.0	+1.90
+MU	Mega Venusaur	Rocket's Honchkrow	63	28	34	1	45.0	-0.80
+MU	Mega Venusaur	Sharpedo Toxtricity	22	18	3	1	83.3	+3.13
+MU	Mega Venusaur	Slowking	93	61	31	1	65.9	+3.08
+MU	Mega Venusaur	Starmie Froslass	10	3	7	0	30.0	-1.26
+MU	Mega Venusaur	Talonflame Dusknoir	42	23	19	0	54.8	+0.62
+MU	Mega Venusaur	Toucannon	25	14	10	1	57.3	+0.73
+MU	Metagross	Basic Box	20	16	4	0	80.0	+2.68
+MU	Metagross	Dhelmise	11	5	6	0	45.5	-0.30
+MU	Metagross	Dragapult	22	13	9	0	59.1	+0.85
+MU	Metagross	Lucario Hariyama	11	4	6	1	39.4	-0.70
+MU	Metagross	Mega Excadrill	12	9	3	0	75.0	+1.73
+MU	Metagross	Mega Rayquaza	14	10	4	0	71.4	+1.60
+MU	Metagross	N's Zoroark	10	7	3	0	70.0	+1.26
+MU	Metagross	Ogerpon Meganium Hydrapple	17	12	3	2	74.5	+2.02
+MU	Metagross	Rocket's Honchkrow	17	9	8	0	52.9	+0.24
+MU	Metagross	Slowking	11	9	2	0	81.8	+2.11
+MU	Mew Box	Mega Excadrill	11	3	8	0	27.3	-1.51
+MU	N's Zoroark	Alakazam Dudunsparce	126	62	63	1	49.5	-0.12
+MU	N's Zoroark	Alakazam Dusknoir	20	8	12	0	40.0	-0.89
+MU	N's Zoroark	Basic Box	193	105	87	1	54.6	+1.27
+MU	N's Zoroark	Beedrill	19	10	8	1	54.4	+0.38
+MU	N's Zoroark	Ceruledge	23	16	7	0	69.6	+1.88
+MU	N's Zoroark	Cinccino	12	10	2	0	83.3	+2.31
+MU	N's Zoroark	Crustle	66	22	44	0	33.3	-2.71
+MU	N's Zoroark	Cynthia's Garchomp	51	16	35	0	31.4	-2.66
+MU	N's Zoroark	Dhelmise	77	50	26	1	65.4	+2.70
+MU	N's Zoroark	Doublade	11	5	6	0	45.5	-0.30
+MU	N's Zoroark	Dragapult	232	126	102	4	54.9	+1.49
+MU	N's Zoroark	Dragapult Blaziken	72	32	37	3	45.8	-0.71
+MU	N's Zoroark	Dragapult Dudunsparce	62	36	25	1	58.6	+1.35
+MU	N's Zoroark	Dragapult Dusknoir	34	18	16	0	52.9	+0.34
+MU	N's Zoroark	Ethan's Typhlosion	66	26	40	0	39.4	-1.72
+MU	N's Zoroark	Festival Lead	61	19	40	2	32.2	-2.77
+MU	N's Zoroark	Froslass Munkidori	14	9	5	0	64.3	+1.07
+MU	N's Zoroark	Greninja	63	25	38	0	39.7	-1.64
+MU	N's Zoroark	Grimmsnarl Froslass	24	12	12	0	50.0	+0.00
+MU	N's Zoroark	Kangaskhan Bouffalant	12	5	7	0	41.7	-0.58
+MU	N's Zoroark	Lopunny Dudunsparce	19	13	6	0	68.4	+1.61
+MU	N's Zoroark	Lopunny Dusknoir	21	11	10	0	52.4	+0.22
+MU	N's Zoroark	Lucario Hariyama	120	39	78	3	33.3	-3.65
+MU	N's Zoroark	Mega Camerupt	22	11	11	0	50.0	+0.00
+MU	N's Zoroark	Mega Chandelure	10	5	5	0	50.0	+0.00
+MU	N's Zoroark	Mega Excadrill	205	91	112	2	44.7	-1.51
+MU	N's Zoroark	Mega Golisopod	19	8	11	0	42.1	-0.69
+MU	N's Zoroark	Mega Greninja	77	40	35	2	52.8	+0.49
+MU	N's Zoroark	Mega Lucario	74	25	49	0	33.8	-2.79
+MU	N's Zoroark	Mega Malamar	10	3	7	0	30.0	-1.26
+MU	N's Zoroark	Mega Rayquaza	126	82	44	0	65.1	+3.39
+MU	N's Zoroark	Mega Starmie	31	15	16	0	48.4	-0.18
+MU	N's Zoroark	Mega Venusaur	114	38	73	3	34.2	-3.37
+MU	N's Zoroark	Metagross	10	3	7	0	30.0	-1.26
+MU	N's Zoroark	Ogerpon Meganium Hydrapple	156	55	100	1	35.5	-3.63
+MU	N's Zoroark	Other	61	42	19	0	68.9	+2.94
+MU	N's Zoroark	Raging Bolt Ogerpon	15	11	4	0	73.3	+1.81
+MU	N's Zoroark	Rocket's Honchkrow	97	55	42	0	56.7	+1.32
+MU	N's Zoroark	Rocket's Mewtwo	16	6	10	0	37.5	-1.00
+MU	N's Zoroark	Seaking Festival Lead	14	6	8	0	42.9	-0.53
+MU	N's Zoroark	Sharpedo Toxtricity	19	8	11	0	42.1	-0.69
+MU	N's Zoroark	Slowking	160	74	84	2	46.7	-0.84
+MU	N's Zoroark	Starmie Dusknoir	20	10	10	0	50.0	+0.00
+MU	N's Zoroark	Starmie Froslass	17	9	8	0	52.9	+0.24
+MU	N's Zoroark	Talonflame Dusknoir	69	32	36	1	46.9	-0.52
+MU	N's Zoroark	Toucannon	32	8	22	2	27.1	-2.59
+MU	N's Zoroark	Toxtricity Box	11	6	5	0	54.5	+0.30
+MU	Ogerpon Meganium Arboliva	Alakazam Dudunsparce	12	6	6	0	50.0	+0.00
+MU	Ogerpon Meganium Arboliva	Basic Box	14	8	5	1	59.5	+0.71
+MU	Ogerpon Meganium Arboliva	Dragapult	29	18	11	0	62.1	+1.30
+MU	Ogerpon Meganium Arboliva	Mega Excadrill	17	7	10	0	41.2	-0.73
+MU	Ogerpon Meganium Arboliva	Mega Rayquaza	12	5	7	0	41.7	-0.58
+MU	Ogerpon Meganium Arboliva	Mega Venusaur	13	8	5	0	61.5	+0.83
+MU	Ogerpon Meganium Arboliva	Slowking	11	4	6	1	39.4	-0.70
+MU	Ogerpon Meganium Hydrapple	Alakazam Dudunsparce	109	43	66	0	39.4	-2.20
+MU	Ogerpon Meganium Hydrapple	Alakazam Dusknoir	19	6	13	0	31.6	-1.61
+MU	Ogerpon Meganium Hydrapple	Basic Box	161	95	65	1	59.2	+2.34
+MU	Ogerpon Meganium Hydrapple	Beedrill	21	11	10	0	52.4	+0.22
+MU	Ogerpon Meganium Hydrapple	Ceruledge	12	3	9	0	25.0	-1.73
+MU	Ogerpon Meganium Hydrapple	Cinccino	14	6	8	0	42.9	-0.53
+MU	Ogerpon Meganium Hydrapple	Crustle	50	18	31	1	36.7	-1.89
+MU	Ogerpon Meganium Hydrapple	Cynthia's Garchomp	44	34	8	2	78.8	+3.82
+MU	Ogerpon Meganium Hydrapple	Dhelmise	71	41	30	0	57.7	+1.31
+MU	Ogerpon Meganium Hydrapple	Dragapult	189	88	100	1	46.7	-0.90
+MU	Ogerpon Meganium Hydrapple	Dragapult Blaziken	66	28	38	0	42.4	-1.23
+MU	Ogerpon Meganium Hydrapple	Dragapult Dudunsparce	58	19	39	0	32.8	-2.63
+MU	Ogerpon Meganium Hydrapple	Dragapult Dusknoir	40	20	20	0	50.0	+0.00
+MU	Ogerpon Meganium Hydrapple	Ethan's Typhlosion	41	4	37	0	9.8	-5.15
+MU	Ogerpon Meganium Hydrapple	Festival Lead	48	20	26	2	43.1	-0.96
+MU	Ogerpon Meganium Hydrapple	Greninja	50	31	19	0	62.0	+1.70
+MU	Ogerpon Meganium Hydrapple	Grimmsnarl Froslass	19	8	11	0	42.1	-0.69
+MU	Ogerpon Meganium Hydrapple	Kangaskhan Bouffalant	15	7	8	0	46.7	-0.26
+MU	Ogerpon Meganium Hydrapple	Lopunny Dudunsparce	31	18	13	0	58.1	+0.90
+MU	Ogerpon Meganium Hydrapple	Lopunny Dusknoir	18	12	6	0	66.7	+1.41
+MU	Ogerpon Meganium Hydrapple	Lucario Hariyama	90	36	51	3	41.1	-1.69
+MU	Ogerpon Meganium Hydrapple	Mega Camerupt	12	5	7	0	41.7	-0.58
+MU	Ogerpon Meganium Hydrapple	Mega Charizard Y	10	7	3	0	70.0	+1.26
+MU	Ogerpon Meganium Hydrapple	Mega Excadrill	125	67	56	2	54.1	+0.92
+MU	Ogerpon Meganium Hydrapple	Mega Golisopod	17	7	10	0	41.2	-0.73
+MU	Ogerpon Meganium Hydrapple	Mega Greninja	58	39	19	0	67.2	+2.63
+MU	Ogerpon Meganium Hydrapple	Mega Lucario	46	26	19	1	57.2	+0.98
+MU	Ogerpon Meganium Hydrapple	Mega Rayquaza	117	82	34	1	70.4	+4.41
+MU	Ogerpon Meganium Hydrapple	Mega Starmie	20	15	5	0	75.0	+2.24
+MU	Ogerpon Meganium Hydrapple	Mega Venusaur	95	49	46	0	51.6	+0.31
+MU	Ogerpon Meganium Hydrapple	Metagross	17	3	12	2	21.6	-2.34
+MU	Ogerpon Meganium Hydrapple	N's Zoroark	156	100	55	1	64.3	+3.58
+MU	Ogerpon Meganium Hydrapple	Other	63	39	24	0	61.9	+1.89
+MU	Ogerpon Meganium Hydrapple	Raging Bolt Ogerpon	11	5	6	0	45.5	-0.30
+MU	Ogerpon Meganium Hydrapple	Rocket's Honchkrow	60	29	31	0	48.3	-0.26
+MU	Ogerpon Meganium Hydrapple	Sharpedo Toxtricity	30	22	8	0	73.3	+2.56
+MU	Ogerpon Meganium Hydrapple	Slowking	129	80	48	1	62.3	+2.79
+MU	Ogerpon Meganium Hydrapple	Starmie Froslass	24	14	10	0	58.3	+0.82
+MU	Ogerpon Meganium Hydrapple	Talonflame Dusknoir	62	29	33	0	46.8	-0.51
+MU	Ogerpon Meganium Hydrapple	Toucannon	37	9	27	1	25.2	-3.01
+MU	Okidogi Barbaracle	Dragapult	10	0	10	0	0.0	-3.16
+MU	Okidogi Barbaracle	Mega Excadrill	11	8	3	0	72.7	+1.51
+MU	Okidogi Barbaracle	Mega Rayquaza	10	3	7	0	30.0	-1.26
+MU	Okidogi Barbaracle	Slowking	10	5	5	0	50.0	+0.00
+MU	Other	Alakazam Dudunsparce	56	30	26	0	53.6	+0.53
+MU	Other	Alakazam Dusknoir	14	7	7	0	50.0	+0.00
+MU	Other	Archaludon Dudunsparce	11	4	7	0	36.4	-0.90
+MU	Other	Basic Box	76	35	39	2	46.9	-0.54
+MU	Other	Beedrill	19	10	9	0	52.6	+0.23
+MU	Other	Ceruledge	10	7	3	0	70.0	+1.26
+MU	Other	Crustle	31	15	15	1	49.5	-0.06
+MU	Other	Cynthia's Garchomp	15	6	8	1	42.2	-0.60
+MU	Other	Decidueye	12	1	11	0	8.3	-2.89
+MU	Other	Dhelmise	43	13	30	0	30.2	-2.59
+MU	Other	Dragapult	116	39	70	7	35.6	-3.09
+MU	Other	Dragapult Blaziken	36	11	24	1	31.5	-2.22
+MU	Other	Dragapult Dudunsparce	29	12	16	1	42.5	-0.80
+MU	Other	Dragapult Dusknoir	21	10	10	1	49.2	-0.07
+MU	Other	Ethan's Typhlosion	40	13	27	0	32.5	-2.21
+MU	Other	Festival Lead	38	17	21	0	44.7	-0.65
+MU	Other	Greninja	30	9	20	1	31.1	-2.07
+MU	Other	Hydreigon	13	3	10	0	23.1	-1.94
+MU	Other	Lopunny Dudunsparce	22	9	13	0	40.9	-0.85
+MU	Other	Lucario Hariyama	69	29	40	0	42.0	-1.32
+MU	Other	Mega Excadrill	85	24	60	1	28.6	-3.94
+MU	Other	Mega Golisopod	17	7	9	1	43.1	-0.57
+MU	Other	Mega Greninja	33	16	17	0	48.5	-0.17
+MU	Other	Mega Lucario	36	11	25	0	30.6	-2.33
+MU	Other	Mega Rayquaza	99	41	56	2	42.1	-1.57
+MU	Other	Mega Starmie	13	4	9	0	30.8	-1.39
+MU	Other	Mega Venusaur	64	25	39	0	39.1	-1.75
+MU	Other	N's Zoroark	61	19	42	0	31.1	-2.94
+MU	Other	Ogerpon Meganium Hydrapple	63	24	39	0	38.1	-1.89
+MU	Other	Rocket's Honchkrow	47	15	32	0	31.9	-2.48
+MU	Other	Slowking	82	31	51	0	37.8	-2.21
+MU	Other	Starmie Froslass	10	4	6	0	40.0	-0.63
+MU	Other	Talonflame Dusknoir	41	16	25	0	39.0	-1.41
+MU	Other	Toucannon	14	5	9	0	35.7	-1.07
+MU	Other	Toxtricity Box	11	5	5	1	48.5	-0.10
+MU	Raging Bolt Ogerpon	Alakazam Dudunsparce	10	3	7	0	30.0	-1.26
+MU	Raging Bolt Ogerpon	Basic Box	16	4	12	0	25.0	-2.00
+MU	Raging Bolt Ogerpon	Dhelmise	10	5	5	0	50.0	+0.00
+MU	Raging Bolt Ogerpon	Dragapult	21	10	11	0	47.6	-0.22
+MU	Raging Bolt Ogerpon	Lucario Hariyama	13	4	9	0	30.8	-1.39
+MU	Raging Bolt Ogerpon	Mega Excadrill	21	7	13	1	34.9	-1.38
+MU	Raging Bolt Ogerpon	Mega Rayquaza	10	5	5	0	50.0	+0.00
+MU	Raging Bolt Ogerpon	Mega Venusaur	10	2	8	0	20.0	-1.90
+MU	Raging Bolt Ogerpon	N's Zoroark	15	4	11	0	26.7	-1.81
+MU	Raging Bolt Ogerpon	Ogerpon Meganium Hydrapple	11	6	5	0	54.5	+0.30
+MU	Raging Bolt Ogerpon	Slowking	13	11	2	0	84.6	+2.50
+MU	Rocket's Honchkrow	Alakazam Dudunsparce	78	52	21	5	68.8	+3.32
+MU	Rocket's Honchkrow	Alakazam Dusknoir	10	6	4	0	60.0	+0.63
+MU	Rocket's Honchkrow	Basic Box	118	65	52	1	55.4	+1.17
+MU	Rocket's Honchkrow	Beedrill	11	5	6	0	45.5	-0.30
+MU	Rocket's Honchkrow	Ceruledge	10	7	3	0	70.0	+1.26
+MU	Rocket's Honchkrow	Crustle	49	34	14	1	70.1	+2.81
+MU	Rocket's Honchkrow	Cynthia's Garchomp	37	13	24	0	35.1	-1.81
+MU	Rocket's Honchkrow	Dhelmise	46	18	28	0	39.1	-1.47
+MU	Rocket's Honchkrow	Dragapult	129	49	79	1	38.2	-2.67
+MU	Rocket's Honchkrow	Dragapult Blaziken	63	34	29	0	54.0	+0.63
+MU	Rocket's Honchkrow	Dragapult Dudunsparce	51	25	24	2	50.3	+0.05
+MU	Rocket's Honchkrow	Dragapult Dusknoir	30	11	19	0	36.7	-1.46
+MU	Rocket's Honchkrow	Ethan's Typhlosion	40	20	18	2	51.7	+0.21
+MU	Rocket's Honchkrow	Festival Lead	40	9	31	0	22.5	-3.48
+MU	Rocket's Honchkrow	Froslass Munkidori	10	6	4	0	60.0	+0.63
+MU	Rocket's Honchkrow	Greninja	34	18	16	0	52.9	+0.34
+MU	Rocket's Honchkrow	Grimmsnarl Froslass	11	4	7	0	36.4	-0.90
+MU	Rocket's Honchkrow	Lopunny Dudunsparce	23	17	6	0	73.9	+2.29
+MU	Rocket's Honchkrow	Lopunny Dusknoir	14	6	8	0	42.9	-0.53
+MU	Rocket's Honchkrow	Lucario Hariyama	65	33	31	1	51.3	+0.21
+MU	Rocket's Honchkrow	Mega Excadrill	116	61	54	1	52.9	+0.62
+MU	Rocket's Honchkrow	Mega Golisopod	12	8	4	0	66.7	+1.15
+MU	Rocket's Honchkrow	Mega Greninja	45	17	27	1	38.5	-1.54
+MU	Rocket's Honchkrow	Mega Lucario	32	20	12	0	62.5	+1.41
+MU	Rocket's Honchkrow	Mega Rayquaza	72	47	25	0	65.3	+2.59
+MU	Rocket's Honchkrow	Mega Starmie	16	13	3	0	81.2	+2.50
+MU	Rocket's Honchkrow	Mega Venusaur	63	34	28	1	54.5	+0.71
+MU	Rocket's Honchkrow	Metagross	17	8	9	0	47.1	-0.24
+MU	Rocket's Honchkrow	N's Zoroark	97	42	55	0	43.3	-1.32
+MU	Rocket's Honchkrow	Ogerpon Meganium Hydrapple	60	31	29	0	51.7	+0.26
+MU	Rocket's Honchkrow	Other	47	32	15	0	68.1	+2.48
+MU	Rocket's Honchkrow	Rocket's Mewtwo	13	11	2	0	84.6	+2.50
+MU	Rocket's Honchkrow	Sharpedo Toxtricity	27	16	11	0	59.3	+0.96
+MU	Rocket's Honchkrow	Slowking	97	40	57	0	41.2	-1.73
+MU	Rocket's Honchkrow	Talonflame Dusknoir	35	16	17	2	47.6	-0.28
+MU	Rocket's Honchkrow	Toucannon	20	3	16	1	16.7	-2.98
+MU	Rocket's Mewtwo	Alakazam Dudunsparce	14	10	4	0	71.4	+1.60
+MU	Rocket's Mewtwo	Basic Box	18	8	10	0	44.4	-0.47
+MU	Rocket's Mewtwo	Dragapult	15	8	7	0	53.3	+0.26
+MU	Rocket's Mewtwo	Lucario Hariyama	11	9	2	0	81.8	+2.11
+MU	Rocket's Mewtwo	Mega Excadrill	16	7	9	0	43.8	-0.50
+MU	Rocket's Mewtwo	Mega Rayquaza	15	6	8	1	42.2	-0.60
+MU	Rocket's Mewtwo	N's Zoroark	16	10	6	0	62.5	+1.00
+MU	Rocket's Mewtwo	Rocket's Honchkrow	13	2	11	0	15.4	-2.50
+MU	Rocket's Mewtwo	Slowking	13	6	6	1	48.7	-0.09
+MU	Seaking Festival Lead	Basic Box	11	3	8	0	27.3	-1.51
+MU	Seaking Festival Lead	Dragapult	13	6	7	0	46.2	-0.28
+MU	Seaking Festival Lead	Mega Excadrill	11	9	2	0	81.8	+2.11
+MU	Seaking Festival Lead	N's Zoroark	14	8	6	0	57.1	+0.53
+MU	Sharpedo Toxtricity	Alakazam Dudunsparce	17	9	7	1	54.9	+0.40
+MU	Sharpedo Toxtricity	Basic Box	34	14	20	0	41.2	-1.03
+MU	Sharpedo Toxtricity	Crustle	12	7	5	0	58.3	+0.58
+MU	Sharpedo Toxtricity	Dhelmise	19	15	4	0	78.9	+2.52
+MU	Sharpedo Toxtricity	Dragapult	40	25	14	1	63.3	+1.69
+MU	Sharpedo Toxtricity	Dragapult Blaziken	11	7	4	0	63.6	+0.90
+MU	Sharpedo Toxtricity	Dragapult Dudunsparce	12	4	8	0	33.3	-1.15
+MU	Sharpedo Toxtricity	Ethan's Typhlosion	15	6	9	0	40.0	-0.77
+MU	Sharpedo Toxtricity	Lucario Hariyama	24	10	14	0	41.7	-0.82
+MU	Sharpedo Toxtricity	Mega Excadrill	32	14	18	0	43.8	-0.71
+MU	Sharpedo Toxtricity	Mega Greninja	12	6	6	0	50.0	+0.00
+MU	Sharpedo Toxtricity	Mega Rayquaza	22	12	8	2	57.6	+0.71
+MU	Sharpedo Toxtricity	Mega Venusaur	22	3	18	1	15.2	-3.27
+MU	Sharpedo Toxtricity	N's Zoroark	19	11	8	0	57.9	+0.69
+MU	Sharpedo Toxtricity	Ogerpon Meganium Hydrapple	30	8	22	0	26.7	-2.56
+MU	Sharpedo Toxtricity	Rocket's Honchkrow	27	11	16	0	40.7	-0.96
+MU	Sharpedo Toxtricity	Slowking	29	9	20	0	31.0	-2.04
+MU	Sharpedo Toxtricity	Talonflame Dusknoir	17	8	9	0	47.1	-0.24
+MU	Slowking	Alakazam Dudunsparce	114	44	69	1	38.9	-2.37
+MU	Slowking	Alakazam Dusknoir	20	4	15	1	21.7	-2.53
+MU	Slowking	Basic Box	182	87	93	2	48.2	-0.49
+MU	Slowking	Beedrill	23	8	15	0	34.8	-1.46
+MU	Slowking	Ceruledge	19	12	7	0	63.2	+1.15
+MU	Slowking	Cinccino	11	8	3	0	72.7	+1.51
+MU	Slowking	Crustle	46	23	23	0	50.0	+0.00
+MU	Slowking	Cynthia's Garchomp	53	22	29	2	42.8	-1.05
+MU	Slowking	Dhelmise	83	34	48	1	41.4	-1.57
+MU	Slowking	Dragapult	218	120	93	5	55.8	+1.72
+MU	Slowking	Dragapult Blaziken	81	40	40	1	49.8	-0.04
+MU	Slowking	Dragapult Dudunsparce	54	22	31	1	41.4	-1.27
+MU	Slowking	Dragapult Dusknoir	47	22	24	1	47.5	-0.34
+MU	Slowking	Ethan's Typhlosion	56	19	37	0	33.9	-2.41
+MU	Slowking	Festival Lead	56	28	26	2	51.2	+0.18
+MU	Slowking	Greninja	37	17	20	0	45.9	-0.49
+MU	Slowking	Grimmsnarl Froslass	29	12	17	0	41.4	-0.93
+MU	Slowking	Kangaskhan Bouffalant	10	1	9	0	10.0	-2.53
+MU	Slowking	Lopunny Dudunsparce	36	15	19	2	43.5	-0.78
+MU	Slowking	Lopunny Dusknoir	18	6	12	0	33.3	-1.41
+MU	Slowking	Lucario Hariyama	103	61	41	1	59.5	+1.94
+MU	Slowking	Mega Camerupt	21	10	9	2	50.8	+0.07
+MU	Slowking	Mega Chandelure	16	4	11	1	27.1	-1.83
+MU	Slowking	Mega Charizard Y	16	8	8	0	50.0	+0.00
+MU	Slowking	Mega Excadrill	169	86	83	0	50.9	+0.23
+MU	Slowking	Mega Golisopod	18	8	10	0	44.4	-0.47
+MU	Slowking	Mega Greninja	44	28	16	0	63.6	+1.81
+MU	Slowking	Mega Lucario	51	32	18	1	63.4	+1.91
+MU	Slowking	Mega Malamar	11	8	3	0	72.7	+1.51
+MU	Slowking	Mega Rayquaza	135	72	63	0	53.3	+0.77
+MU	Slowking	Mega Starmie	27	13	14	0	48.1	-0.19
+MU	Slowking	Mega Venusaur	93	31	61	1	33.7	-3.15
+MU	Slowking	Metagross	11	2	9	0	18.2	-2.11
+MU	Slowking	N's Zoroark	160	84	74	2	52.9	+0.74
+MU	Slowking	Ogerpon Meganium Arboliva	11	6	4	1	57.6	+0.50
+MU	Slowking	Ogerpon Meganium Hydrapple	129	48	80	1	37.5	-2.85
+MU	Slowking	Okidogi Barbaracle	10	5	5	0	50.0	+0.00
+MU	Slowking	Other	82	51	31	0	62.2	+2.21
+MU	Slowking	Raging Bolt Ogerpon	13	2	11	0	15.4	-2.50
+MU	Slowking	Rocket's Honchkrow	97	57	40	0	58.8	+1.73
+MU	Slowking	Rocket's Mewtwo	13	6	6	1	48.7	-0.09
+MU	Slowking	Sharpedo Toxtricity	29	20	9	0	69.0	+2.04
+MU	Slowking	Starmie Dusknoir	12	9	3	0	75.0	+1.73
+MU	Slowking	Starmie Froslass	10	4	6	0	40.0	-0.63
+MU	Slowking	Talonflame Dusknoir	65	30	35	0	46.2	-0.62
+MU	Slowking	Toucannon	31	9	22	0	29.0	-2.33
+MU	Starmie Dusknoir	Alakazam Dudunsparce	11	9	2	0	81.8	+2.11
+MU	Starmie Dusknoir	Basic Box	20	4	16	0	20.0	-2.68
+MU	Starmie Dusknoir	Dragapult	22	8	14	0	36.4	-1.28
+MU	Starmie Dusknoir	Mega Excadrill	26	15	11	0	57.7	+0.78
+MU	Starmie Dusknoir	Mega Rayquaza	15	11	4	0	73.3	+1.81
+MU	Starmie Dusknoir	N's Zoroark	20	10	10	0	50.0	+0.00
+MU	Starmie Dusknoir	Slowking	12	3	9	0	25.0	-1.73
+MU	Starmie Froslass	Basic Box	14	5	9	0	35.7	-1.07
+MU	Starmie Froslass	Crustle	11	8	3	0	72.7	+1.51
+MU	Starmie Froslass	Dragapult	21	5	15	1	25.4	-2.25
+MU	Starmie Froslass	Dragapult Blaziken	12	7	5	0	58.3	+0.58
+MU	Starmie Froslass	Dragapult Dudunsparce	12	7	4	1	61.1	+0.77
+MU	Starmie Froslass	Lucario Hariyama	15	4	11	0	26.7	-1.81
+MU	Starmie Froslass	Mega Excadrill	21	5	15	1	25.4	-2.25
+MU	Starmie Froslass	Mega Rayquaza	19	12	7	0	63.2	+1.15
+MU	Starmie Froslass	Mega Venusaur	10	7	3	0	70.0	+1.26
+MU	Starmie Froslass	N's Zoroark	17	8	9	0	47.1	-0.24
+MU	Starmie Froslass	Ogerpon Meganium Hydrapple	24	10	14	0	41.7	-0.82
+MU	Starmie Froslass	Other	10	6	4	0	60.0	+0.63
+MU	Starmie Froslass	Slowking	10	6	4	0	60.0	+0.63
+MU	Talonflame Dusknoir	Alakazam Dudunsparce	57	31	26	0	54.4	+0.66
+MU	Talonflame Dusknoir	Alakazam Dusknoir	12	9	3	0	75.0	+1.73
+MU	Talonflame Dusknoir	Basic Box	84	37	47	0	44.0	-1.09
+MU	Talonflame Dusknoir	Beedrill	11	4	7	0	36.4	-0.90
+MU	Talonflame Dusknoir	Crustle	18	8	10	0	44.4	-0.47
+MU	Talonflame Dusknoir	Cynthia's Garchomp	21	10	11	0	47.6	-0.22
+MU	Talonflame Dusknoir	Dhelmise	35	24	11	0	68.6	+2.20
+MU	Talonflame Dusknoir	Dragapult	105	54	49	2	52.1	+0.42
+MU	Talonflame Dusknoir	Dragapult Blaziken	35	17	17	1	49.5	-0.06
+MU	Talonflame Dusknoir	Dragapult Dudunsparce	27	14	13	0	51.9	+0.19
+MU	Talonflame Dusknoir	Dragapult Dusknoir	19	7	12	0	36.8	-1.15
+MU	Talonflame Dusknoir	Ethan's Typhlosion	34	18	16	0	52.9	+0.34
+MU	Talonflame Dusknoir	Festival Lead	34	24	10	0	70.6	+2.40
+MU	Talonflame Dusknoir	Greninja	17	7	10	0	41.2	-0.73
+MU	Talonflame Dusknoir	Grimmsnarl Froslass	10	5	5	0	50.0	+0.00
+MU	Talonflame Dusknoir	Lopunny Dudunsparce	15	3	12	0	20.0	-2.32
+MU	Talonflame Dusknoir	Lucario Hariyama	46	18	28	0	39.1	-1.47
+MU	Talonflame Dusknoir	Mega Excadrill	83	42	40	1	51.0	+0.18
+MU	Talonflame Dusknoir	Mega Greninja	31	18	13	0	58.1	+0.90
+MU	Talonflame Dusknoir	Mega Lucario	29	11	18	0	37.9	-1.30
+MU	Talonflame Dusknoir	Mega Rayquaza	61	33	28	0	54.1	+0.64
+MU	Talonflame Dusknoir	Mega Starmie	10	6	4	0	60.0	+0.63
+MU	Talonflame Dusknoir	Mega Venusaur	42	19	23	0	45.2	-0.62
+MU	Talonflame Dusknoir	N's Zoroark	69	36	32	1	52.7	+0.44
+MU	Talonflame Dusknoir	Ogerpon Meganium Hydrapple	62	33	29	0	53.2	+0.51
+MU	Talonflame Dusknoir	Other	41	25	16	0	61.0	+1.41
+MU	Talonflame Dusknoir	Rocket's Honchkrow	35	17	16	2	50.5	+0.06
+MU	Talonflame Dusknoir	Sharpedo Toxtricity	17	9	8	0	52.9	+0.24
+MU	Talonflame Dusknoir	Slowking	65	35	30	0	53.8	+0.62
+MU	Talonflame Dusknoir	Toucannon	24	12	12	0	50.0	+0.00
+MU	Toucannon	Alakazam Dudunsparce	33	18	15	0	54.5	+0.52
+MU	Toucannon	Basic Box	39	18	19	2	47.9	-0.27
+MU	Toucannon	Beedrill	10	5	5	0	50.0	+0.00
+MU	Toucannon	Crustle	13	7	6	0	53.8	+0.28
+MU	Toucannon	Cynthia's Garchomp	10	8	2	0	80.0	+1.90
+MU	Toucannon	Dhelmise	21	12	9	0	57.1	+0.65
+MU	Toucannon	Dragapult	64	30	34	0	46.9	-0.50
+MU	Toucannon	Dragapult Blaziken	20	8	12	0	40.0	-0.89
+MU	Toucannon	Dragapult Dudunsparce	16	3	12	1	20.8	-2.33
+MU	Toucannon	Ethan's Typhlosion	12	6	6	0	50.0	+0.00
+MU	Toucannon	Festival Lead	12	5	7	0	41.7	-0.58
+MU	Toucannon	Greninja	11	7	4	0	63.6	+0.90
+MU	Toucannon	Lucario Hariyama	36	14	22	0	38.9	-1.33
+MU	Toucannon	Mega Excadrill	42	27	15	0	64.3	+1.85
+MU	Toucannon	Mega Greninja	11	3	8	0	27.3	-1.51
+MU	Toucannon	Mega Rayquaza	35	20	15	0	57.1	+0.85
+MU	Toucannon	Mega Venusaur	25	10	14	1	41.3	-0.87
+MU	Toucannon	N's Zoroark	32	22	8	2	70.8	+2.36
+MU	Toucannon	Ogerpon Meganium Hydrapple	37	27	9	1	73.9	+2.90
+MU	Toucannon	Other	14	9	5	0	64.3	+1.07
+MU	Toucannon	Rocket's Honchkrow	20	16	3	1	81.7	+2.83
+MU	Toucannon	Slowking	31	22	9	0	71.0	+2.33
+MU	Toucannon	Talonflame Dusknoir	24	12	12	0	50.0	+0.00
+MU	Toxtricity Box	Basic Box	13	6	7	0	46.2	-0.28
+MU	Toxtricity Box	Dragapult	19	9	10	0	47.4	-0.23
+MU	Toxtricity Box	Mega Excadrill	12	11	1	0	91.7	+2.89
+MU	Toxtricity Box	N's Zoroark	11	5	6	0	45.5	-0.30
+MU	Toxtricity Box	Other	11	5	5	1	48.5	-0.10
