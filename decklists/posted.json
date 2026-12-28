@@ -537,6 +537,30 @@
    "name": "Blaziken Dragapult\n1st (pax not stated), SHOW Cup (Division 1), Dec 20, player play_pokemon9",
    "msg": 66275,
    "matchups": true
+  },
+  "20261226-88GYxx-iwfpFr-cax84J": {
+   "day": "2026-12-26",
+   "name": "Mega Lucario Z\n1st (pax not stated), Field Cup Winter, Dec 26, player なる",
+   "msg": 66276,
+   "matchups": false
+  },
+  "20261226-x2136762645470728554-2": {
+   "day": "2026-12-26",
+   "name": "Slop Box (Legendary Pyroduct)\n2nd (pax not stated), Field Cup Winter, Dec 26, player もと",
+   "msg": 66277,
+   "matchups": false
+  },
+  "20261226-Fbwbvk-jhaI09-kk5V1V": {
+   "day": "2026-12-26",
+   "name": "Mega Lucario Mega Excadrill\nTop 4 (pax not stated), Field Cup Winter, Dec 26, player クジャン",
+   "msg": 66278,
+   "matchups": false
+  },
+  "20261226-x2136762645470728554-4": {
+   "day": "2026-12-26",
+   "name": "Cynthia's Garchomp\nTop 4 (pax not stated), Field Cup Winter, Dec 26, player くまー",
+   "msg": 66279,
+   "matchups": false
   }
  },
  "messages": [
@@ -783,10 +807,14 @@
    ],
    "what": "Japan tournament · SHOW Cup (Division 1) · Dec 20",
    "at": "2026-12-29T06:01:30+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66276,
+    66277,
+    66278,
+    66279
+   ],
    "for": [
     "20261226-88GYxx-iwfpFr-cax84J",
     "20261226-x2136762645470728554-2",
@@ -794,8 +822,9 @@
     "20261226-x2136762645470728554-4"
    ],
    "what": "Japan tournament · Field Cup Winter · Dec 26",
-   "at": "2026-12-29T06:01:36+08:00"
+   "at": "2026-12-29T06:01:40+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
