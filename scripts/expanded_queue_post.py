@@ -94,7 +94,7 @@ def build(decks):
                     + f"\nFormat: {d0['format']} · {title} · {len(b)} winning list{'s' if len(b) > 1 else ''}")
             blocks = [block(i + 1, d) for i, d in enumerate(b)]
             if title == "Other winning decks":
-                blocks = [x.replace(f"{i + 1}. Deck:", f"{i + 1}. [{d['archetype']}] Deck:", 1) for i, (x, d) in enumerate(zip(blocks, b))]
+                blocks = [x if d["deck"].lower().startswith(d["archetype"].lower()) else x.replace(f"{i + 1}. Deck:", f"{i + 1}. [{d['archetype']}] Deck:", 1) for i, (x, d) in enumerate(zip(blocks, b))]
             full = head + "\n\n" + "\n\n".join(blocks) + "\n\n" + "\n".join(sources)
             if len(full) <= 1024:
                 msgs.append({"photos": [d["photo"] for d in b], "caption": full, "text": ""})
