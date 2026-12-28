@@ -6,9 +6,8 @@ name: expanded-decklists
 #  3. Queue from the 5am trawl (Pokecabook エクストラ, X): state/expanded_queue.json.
 # Daily run starts 5:30am SGT and waits until 6:00 (GitHub's schedule is often late).
 on:
-  # Switched on once the dry run is approved:
-  # schedule:
-  #   - cron: "30 21 * * *"   # 21:30 UTC = 5:30am Singapore
+  schedule:
+    - cron: "30 21 * * *"   # 21:30 UTC = 5:30am Singapore, waits until 6:00
   workflow_dispatch:
     inputs:
       run_mode:
