@@ -567,6 +567,30 @@
    "name": "Cynthia's Garchomp\n1st (pax not stated), Babaroko CS, Dec 26, player moderin",
    "msg": 66280,
    "matchups": true
+  },
+  "20261226-N9gL9g-pgAjxO-nnnLNn": {
+   "day": "2026-12-26",
+   "name": "Slop Box (Legendary Pyroduct)\n1st of 18 players, FUMO TCG CUP #5 Grand Final, Dec 26, player ヤマグチヨシユキ",
+   "msg": 66281,
+   "matchups": false
+  },
+  "20261226-iiLnHQ-2iK7UT-n9gnHL": {
+   "day": "2026-12-26",
+   "name": "Blaziken Dragapult\n2nd of 18 players, FUMO TCG CUP #5 Grand Final, Dec 26, player yoshihara",
+   "msg": 66282,
+   "matchups": true
+  },
+  "20261226-x2136754122774991175-1": {
+   "day": "2026-12-26",
+   "name": "Bomb Dragapult\nTop 4 of 18 players, FUMO TCG CUP #5 Grand Final, Dec 26, player とげきす",
+   "msg": 66283,
+   "matchups": true
+  },
+  "20261226-x2136754979671335398-1": {
+   "day": "2026-12-26",
+   "name": "Crushing Hammer Dragapult\nTop 4 of 18 players, FUMO TCG CUP #5 Grand Final, Dec 26, player くらぽん",
+   "msg": 66284,
+   "matchups": false
   }
  },
  "messages": [
@@ -839,10 +863,14 @@
    ],
    "what": "Japan tournament · Babaroko CS · Dec 26",
    "at": "2026-12-29T06:01:49+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66281,
+    66282,
+    66283,
+    66284
+   ],
    "for": [
     "20261226-N9gL9g-pgAjxO-nnnLNn",
     "20261226-iiLnHQ-2iK7UT-n9gnHL",
@@ -850,8 +878,9 @@
     "20261226-x2136754979671335398-1"
    ],
    "what": "Japan tournament · FUMO TCG CUP #5 Grand Final · Dec 26 · 18 players",
-   "at": "2026-12-29T06:01:55+08:00"
+   "at": "2026-12-29T06:02:00+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
