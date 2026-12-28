@@ -615,6 +615,18 @@
    "name": "Mega Lucario Z\n4th of 21 players, 3rd Seneto King Tournament, Dec 26, player 卵かけご飯",
    "msg": 66288,
    "matchups": false
+  },
+  "20261226-vk5bVv-nokIBZ-kkk1FV": {
+   "day": "2026-12-26",
+   "name": "Crushing Hammer Dragapult\n1st (pax not stated), CS Kumamoto (Open), Dec 26, player シキ",
+   "msg": 66289,
+   "matchups": false
+  },
+  "20261226-iNL9Ln-CJF6ou-nginQP": {
+   "day": "2026-12-26",
+   "name": "Kangaskhan Crustle\nTop 4 (pax not stated), CS Kumamoto (Open), Dec 26, player ペダル",
+   "msg": 66290,
+   "matchups": true
   }
  },
  "messages": [
@@ -919,17 +931,20 @@
    ],
    "what": "Japan tournament · 3rd Seneto King Tournament · Dec 26 · 21 players",
    "at": "2026-12-29T06:02:10+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66289,
+    66290
+   ],
    "for": [
     "20261226-vk5bVv-nokIBZ-kkk1FV",
     "20261226-iNL9Ln-CJF6ou-nginQP"
    ],
    "what": "Japan tournament · CS Kumamoto (Open) · Dec 26",
-   "at": "2026-12-29T06:02:15+08:00"
+   "at": "2026-12-29T06:02:19+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
