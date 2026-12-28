@@ -1,0 +1,65 @@
+name: decklists
+
+# Japanese decklists to the Decklist Sharing topic: City League winners, CS / cup / box battle top 4,
+# and matchup replies. See scripts/decklist_post.py.
+on:
+  push:
+    branches: [japan-decklists]     # dry run only
+  workflow_dispatch:
+    inputs:
+      run_mode:
+        description: "dry-run prints only; post sends to the group"
+        type: choice
+        options: [dry-run, post]
+        default: dry-run
+      days:
+        description: "Optional City League dates, e.g. 2026-12-27 2026-12-28 (default: last 3 Japan days)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  # Posting runs never overlap; dry runs have their own group so they can't push a posting run out.
+  group: decklists-${{ (inputs.run_mode == 'post' || github.event_name == 'schedule') && 'post' || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  decklists:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    steps:
+      - name: Wait for 6:00am Singapore
+        if: github.event_name == 'schedule'
+        run: |
+          now=$(date -u +%s); six=$(date -u -d "22:00" +%s)
+          if [ $((six - now)) -gt 0 ] && [ $((six - now)) -lt 9000 ]; then sleep $((six - now)); fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - name: Tests
+        run: python scripts/decklist_test.py
+      - name: Post decklists
+        env:
+          DECKLIST_BOT_TOKEN: ${{ (inputs.run_mode == 'post' || github.event_name == 'schedule') && (secrets.JAPAN_BOT_TOKEN || secrets.TPCI_BOT_TOKEN) || '' }}
+          DRY_RUN: ${{ (inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
+          DAYS: ${{ inputs.days || '2026-12-26 2026-12-27 2026-12-28' }}
+        run: |
+          git config user.name "tpci-tracker"
+          git config user.email "tpci-tracker@users.noreply.github.com"
+          python scripts/decklist_post.py
+      - name: Sample of the CS and cup format
+        run: |
+          mkdir -p /tmp/s && cat > /tmp/s/events_queue.json <<'J'
+          {"20261220-xD888x-FWTwzv-x8YxxG": {"event": "Kagai Jugyo Cup", "place": "1st", "team": false, "pax": null, "player": "レモンティー", "deck": "Slowking", "code": "xD888x-FWTwzv-x8YxxG", "img": "", "matchups": "", "source": "https://x.com/kirikapokeca/status/2134624344290832805"},
+           "20261220-MMMXRy-pAglXe-RyyMyM": {"event": "Kagai Jugyo Cup", "place": "2nd", "team": false, "pax": null, "player": "黒イッヌ", "deck": "Alakazam", "code": "MMMXRy-pAglXe-RyyMyM", "img": "", "matchups": "", "source": "https://x.com/kirikapokeca/status/2134624355808383121"}}
+          J
+          DECKLIST_DIR=/tmp/s DAYS=2026-12-01 DRY_RUN=1 python scripts/decklist_post.py
+          python - <<'P'
+          import sys; sys.path.insert(0, "scripts")
+          import decklist_post as p
+          for c in ("FVkdkF-ky1tUS-k5bVdk","JcxY8x-c4Tb2L-88cG8x","kVbkFk-z32peJ-dkvvFv","gn99n6-SWc3XJ-LnHgnn","xD888x-FWTwzv-x8YxxG","MMMXRy-pAglXe-RyyMyM"):
+              b = p.picture([f"https://www.pokemon-card.com/deck/deckView.php/deckID/{c}.png"]); print("PICTURE", c, len(b) if b else None)
+          P

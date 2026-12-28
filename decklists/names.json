@@ -1,0 +1,339 @@
+{
+ "_about": "Deck names. 'decks' are exact names (en = name shown, group = posted under). 'words' are joined together for names not listed. Every official Pokemon name is in species.json.",
+ "decks": {
+  "ドラパルト/バシャーモ": {
+   "en": "Blaziken Dragapult",
+   "group": "Blaziken Dragapult"
+  },
+  "バシャドラパ": {
+   "en": "Blaziken Dragapult",
+   "group": "Blaziken Dragapult"
+  },
+  "バシャーモドラパルト": {
+   "en": "Blaziken Dragapult",
+   "group": "Blaziken Dragapult"
+  },
+  "バシャクラハン": {
+   "en": "Blaziken Dragapult Crushing Hammers",
+   "group": "Blaziken Dragapult"
+  },
+  "ドラパ": {
+   "en": "Dragapult",
+   "group": "Dragapult"
+  },
+  "クラハンドラパ": {
+   "en": "Crushing Hammer Dragapult",
+   "group": "Crushing Hammer Dragapult"
+  },
+  "ハンマードラパ": {
+   "en": "Crushing Hammer Dragapult",
+   "group": "Crushing Hammer Dragapult"
+  },
+  "クラハンドラパルト": {
+   "en": "Crushing Hammer Dragapult",
+   "group": "Crushing Hammer Dragapult"
+  },
+  "ボムドラパ": {
+   "en": "Bomb Dragapult",
+   "group": "Bomb Dragapult"
+  },
+  "ボムドラパルト": {
+   "en": "Bomb Dragapult",
+   "group": "Bomb Dragapult"
+  },
+  "アメドラパ": {
+   "en": "Rare Candy Dragapult",
+   "group": "Dragapult"
+  },
+  "ノコドラパ": {
+   "en": "Dudunsparce Dragapult",
+   "group": "Dragapult"
+  },
+  "ドラパルト/ノココッチ": {
+   "en": "Dudunsparce Dragapult",
+   "group": "Dragapult"
+  },
+  "ガルーラバレット": {
+   "en": "Slop Box",
+   "group": "Slop Box"
+  },
+  "ガルーラBOX": {
+   "en": "Slop Box",
+   "group": "Slop Box"
+  },
+  "ガルーラボックス": {
+   "en": "Slop Box",
+   "group": "Slop Box"
+  },
+  "ピッピバレット": {
+   "en": "Slop Box",
+   "group": "Slop Box"
+  },
+  "タケルライコ": {
+   "en": "Raging Bolt",
+   "group": "Slop Box"
+  },
+  "ライコ": {
+   "en": "Raging Bolt",
+   "group": "Slop Box"
+  },
+  "タケルライコ/バチュル": {
+   "en": "Raging Bolt/Joltik",
+   "group": "Slop Box"
+  },
+  "カミツオロチ": {
+   "en": "Hydrapple",
+   "group": "Hydrapple"
+  },
+  "ばけがくれ": {
+   "en": "Hide n Sneak",
+   "group": "Hide n Sneak"
+  },
+  "ねこ": {
+   "en": "Meowth Box",
+   "group": "Meowth Box"
+  },
+  "ねこにこばん": {
+   "en": "Meowth Box",
+   "group": "Meowth Box"
+  },
+  "ニャース系": {
+   "en": "Meowth Box",
+   "group": "Meowth Box"
+  },
+  "おまつりおんど": {
+   "en": "Festival Lead",
+   "group": "Festival Lead"
+  },
+  "おまつり": {
+   "en": "Festival Lead",
+   "group": "Festival Lead"
+  },
+  "ひらめき": {
+   "en": "Slowking",
+   "group": "Slowking"
+  },
+  "ひらめきチャレンジ": {
+   "en": "Slowking",
+   "group": "Slowking"
+  },
+  "ピッピ/フーディン": {
+   "en": "Clefairy/Alakazam",
+   "group": "Alakazam"
+  },
+  "ピッピフーディン": {
+   "en": "Clefairy/Alakazam",
+   "group": "Alakazam"
+  },
+  "フーディン/ドデカバシ": {
+   "en": "Alakazam/Toucannon",
+   "group": "Alakazam"
+  },
+  "フーディン/ドラパルト": {
+   "en": "Alakazam/Dragapult",
+   "group": "Alakazam"
+  },
+  "ルカリオZ": {
+   "en": "Mega Lucario Z",
+   "group": "Mega Lucario Z"
+  },
+  "メガルカリオZ": {
+   "en": "Mega Lucario Z",
+   "group": "Mega Lucario Z"
+  },
+  "メガルカZ": {
+   "en": "Mega Lucario Z",
+   "group": "Mega Lucario Z"
+  },
+  "ルカZ": {
+   "en": "Mega Lucario Z",
+   "group": "Mega Lucario Z"
+  },
+  "ルカリオZ/メタング": {
+   "en": "Mega Lucario Z/Metang",
+   "group": "Mega Lucario Z"
+  },
+  "ボムルカリオZ": {
+   "en": "Bomb Mega Lucario Z",
+   "group": "Bomb Mega Lucario Z"
+  },
+  "闘ルカリオ": {
+   "en": "Fighting Lucario",
+   "group": "Lucario"
+  },
+  "鋼ルカリオ": {
+   "en": "Metal Lucario",
+   "group": "Lucario"
+  },
+  "ルカリオ/ノココッチ": {
+   "en": "Lucario/Dudunsparce",
+   "group": "Lucario"
+  },
+  "ソルルナルカリオ": {
+   "en": "Solrock/Lunatone Lucario",
+   "group": "Lucario"
+  },
+  "スターミー/ユキメノコ": {
+   "en": "Mega Froslass Starmie",
+   "group": "Mega Froslass Starmie"
+  },
+  "メノコスターミー": {
+   "en": "Mega Froslass Starmie",
+   "group": "Mega Froslass Starmie"
+  },
+  "ユキメノコ": {
+   "en": "Mega Froslass",
+   "group": "Mega Froslass"
+  },
+  "メノコ": {
+   "en": "Mega Froslass",
+   "group": "Mega Froslass"
+  },
+  "メガユキメノコ": {
+   "en": "Mega Froslass",
+   "group": "Mega Froslass"
+  },
+  "ボムゲッコウガ/ノココッチ": {
+   "en": "Bomb Greninja/Dudunsparce",
+   "group": "Bomb Greninja"
+  },
+  "ゲコ": {
+   "en": "Greninja",
+   "group": "Greninja"
+  },
+  "バシャゲコ": {
+   "en": "Blaziken Greninja",
+   "group": "Blaziken Greninja"
+  },
+  "ゲコガルーラ": {
+   "en": "Greninja/Kangaskhan",
+   "group": "Greninja"
+  },
+  "シロガブ": {
+   "en": "Cynthia's Garchomp",
+   "group": "Garchomp"
+  },
+  "シロナガブ": {
+   "en": "Cynthia's Garchomp",
+   "group": "Garchomp"
+  },
+  "シロナのガブリアス": {
+   "en": "Cynthia's Garchomp",
+   "group": "Garchomp"
+  },
+  "ガブ": {
+   "en": "Garchomp",
+   "group": "Garchomp"
+  },
+  "レック": {
+   "en": "Rayquaza",
+   "group": "Rayquaza"
+  },
+  "メガリザ": {
+   "en": "Mega Charizard",
+   "group": "Mega Charizard"
+  },
+  "メガリザードン": {
+   "en": "Mega Charizard",
+   "group": "Mega Charizard"
+  },
+  "Nゾロ": {
+   "en": "N's Zoroark",
+   "group": "Zoroark"
+  },
+  "Nのゾロアーク": {
+   "en": "N's Zoroark",
+   "group": "Zoroark"
+  },
+  "Nゾロアーク": {
+   "en": "N's Zoroark",
+   "group": "Zoroark"
+  },
+  "ゾロ": {
+   "en": "Zoroark",
+   "group": "Zoroark"
+  },
+  "ダルマゾロアーク": {
+   "en": "Zoroark (Darmanitan)",
+   "group": "Zoroark"
+  },
+  "ヒビキのバクフーン": {
+   "en": "Ethan's Typhlosion",
+   "group": "Typhlosion"
+  },
+  "ロケット団のドンカラス": {
+   "en": "Team Rocket's Honchkrow",
+   "group": "Honchkrow"
+  },
+  "ミュウバレット": {
+   "en": "Mew Bullet",
+   "group": "Mew Bullet"
+  },
+  "ミュウバレ": {
+   "en": "Mew Bullet",
+   "group": "Mew Bullet"
+  },
+  "メタングバレット": {
+   "en": "Metang Bullet",
+   "group": "Metang Bullet"
+  },
+  "バチュルバレット": {
+   "en": "Joltik Bullet",
+   "group": "Joltik Bullet"
+  },
+  "バチュバレ": {
+   "en": "Joltik Bullet",
+   "group": "Joltik Bullet"
+  },
+  "ストリンダーバレット": {
+   "en": "Toxtricity Bullet",
+   "group": "Toxtricity Bullet"
+  },
+  "ドラパルト/ガルーラ": {
+   "en": "Dragapult/Kangaskhan",
+   "group": "Dragapult",
+   "unsure": true
+  },
+  "ゲッコウガ/ガルーラ": {
+   "en": "Greninja/Kangaskhan",
+   "group": "Greninja",
+   "unsure": true
+  },
+  "プリズムバレット": {
+   "en": "Prism Bullet",
+   "group": "Prism Bullet",
+   "unsure": true
+  },
+  "宝石ドデカバシ": {
+   "en": "Jewel Toucannon",
+   "group": "Jewel Toucannon",
+   "unsure": true
+  },
+  "ノココッチドラパ": {
+   "en": "Dudunsparce Dragapult",
+   "group": "Dragapult"
+  },
+  "メガルカリオ(闘)": {
+   "en": "Fighting Lucario",
+   "group": "Lucario"
+  }
+ },
+ "words": {
+  "ボム": "Bomb",
+  "メガ": "Mega",
+  "クラハン": "Crushing Hammer",
+  "シロナの": "Cynthia's",
+  "Nの": "N's",
+  "ヒビキの": "Ethan's",
+  "ダイゴの": "Steven's",
+  "ロケット団の": "Team Rocket's",
+  "バレット": "Bullet",
+  "BOX": "Box",
+  "ボックス": "Box",
+  "溶岩洞": "(Legendary Pyroduct)",
+  "ドラパ": "Dragapult",
+  "バシャ": "Blaziken",
+  "ライコ": "Raging Bolt",
+  "Z": "Z"
+ }
+}
