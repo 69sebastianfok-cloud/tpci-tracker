@@ -203,7 +203,8 @@
      "msg": 65170,
      "matchups": true
     }
-   }
+   },
+   "next_page": 4
   },
   "2026-12-27": {
    "page": 5,
@@ -319,7 +320,8 @@
      "msg": 65678,
      "matchups": false
     }
-   }
+   },
+   "next_page": 5
   },
   "2026-12-28": {
    "page": 1,
@@ -334,7 +336,8 @@
      "msg": 65681,
      "matchups": false
     }
-   }
+   },
+   "next_page": 1
   }
  },
  "events": {
@@ -729,6 +732,14 @@
    "at": "2026-12-29T06:00:21+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261220-Lng9n9-crmHjo-LnnnNL"
+   ],
+   "what": "Japan tournament · Atora Toyota No. 2 Store Opening Tournament (2-player teams) · Dec 20",
+   "at": "2026-12-29T06:00:56+08:00"
+  }
+ ],
  "owed_text": []
 }
