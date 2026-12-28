@@ -657,6 +657,18 @@
    "name": "Mega Lucario Z\n3rd (pax not stated), 5th Star Alchemy Cup, Dec 27, player わをん",
    "msg": 66295,
    "matchups": false
+  },
+  "20261227-x2137079815719247928-1": {
+   "day": "2026-12-27",
+   "name": "Mega Rayquaza (Legendary Pyroduct)\n1st of 38 players, 7th Chimpan Cup, Dec 27, player SK",
+   "msg": 66296,
+   "matchups": true
+  },
+  "20261227-MpyXpM-UWVHMW-ySMyUR": {
+   "day": "2026-12-27",
+   "name": "Ceruledge\n2nd of 38 players, 7th Chimpan Cup, Dec 27, player まねきイカ",
+   "msg": 66297,
+   "matchups": true
   }
  },
  "messages": [
@@ -1007,17 +1019,20 @@
    ],
    "what": "Japan tournament · 5th Star Alchemy Cup · Dec 27",
    "at": "2026-12-29T06:02:48+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66296,
+    66297
+   ],
    "for": [
     "20261227-x2137079815719247928-1",
     "20261227-MpyXpM-UWVHMW-ySMyUR"
    ],
    "what": "Japan tournament · 7th Chimpan Cup · Dec 27 · 38 players",
-   "at": "2026-12-29T06:02:53+08:00"
+   "at": "2026-12-29T06:02:57+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
