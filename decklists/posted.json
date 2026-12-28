@@ -203,8 +203,7 @@
      "msg": 65170,
      "matchups": true
     }
-   },
-   "next_page": 4
+   }
   },
   "2026-12-27": {
    "page": 5,
@@ -320,8 +319,7 @@
      "msg": 65678,
      "matchups": false
     }
-   },
-   "next_page": 5
+   }
   },
   "2026-12-28": {
    "page": 1,
@@ -336,8 +334,7 @@
      "msg": 65681,
      "matchups": false
     }
-   },
-   "next_page": 1
+   }
   }
  },
  "events": {
