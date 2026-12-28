@@ -1,7 +1,7 @@
 """Japanese decklists -> Telegram "Decklist Sharing" topic. Replaces the two Zapier workflows.
 
 Posts (1) City League winners from Pokekameshi, (2) 1st to top 4 lists from CS, cups and box battles
-and 7-0 lists from official Scramble Battles, queued by the 5am trawl, and (3) matchups found later, always as a reply to the deck's own post.
+and 7-0 and 6-1 lists from official Scramble Battles, queued by the 5am trawl, and (3) matchups found later, always as a reply to the deck's own post.
 
 Files in decklists/:
   matchups.json      written by the trawl: {deck code: {"date": "YYYY-MM-DD", "text": "Swiss: ...\nSource: ..."}}
@@ -40,7 +40,8 @@ REPLY_DAYS = 10       # matchup replies, and CS/cup/box battle lists: up to this
 MAX_EVENT_DECKS = 40
 ALBUM_MAX, CAPTION_MAX, TEXT_MAX = 10, 1024, 4096
 PAUSE = 4
-PLACES = ["1st", "2nd", "3rd", "4th", "Top 4", "7-0"]  # 7-0 = undefeated at an official Scramble Battle, which has no placings
+PLACES = ["1st", "2nd", "3rd", "4th", "Top 4", "7-0", "6-1"]
+RECORDS = ("7-0", "6-1")  # official Scramble Battles have no placings: the player's own record is used instead
 CODE = re.compile(r"[A-Za-z0-9]{6}-[A-Za-z0-9]{6}-[A-Za-z0-9]{6}")
 notes = []            # things a person should know
 
@@ -217,8 +218,10 @@ def city_posts(entries, day):
 
 
 def event_result(d):
-    if d["place"] == "7-0":
-        return f"7-0 individual record (team {d['team_record']})" if d["team_record"] else "7-0, undefeated"
+    if d["place"] in RECORDS:
+        if d["team"]:
+            return f"{d['place']} individual record" + (f" (team {d['team_record']})" if d["team_record"] else "")
+        return "7-0, undefeated" if d["place"] == "7-0" else d["place"]
     unit = "teams" if d["team"] else "players"
     return ("Team placing: " if d["team"] else "") + (f"{d['place']} of {d['pax']} {unit}" if d["pax"] else f"{d['place']} (pax not stated)")
 
@@ -228,7 +231,7 @@ def event_posts(decks):
     for d in decks:
         groups.setdefault((d["day"], d["event"].lower()), []).append(d)
     for g in groups.values():
-        g.sort(key=lambda d: (PLACES.index(d["place"]), d["deck"] if d["place"] == "7-0" else ""))  # Scramble: same decks side by side
+        g.sort(key=lambda d: (PLACES.index(d["place"]), d["deck"] if d["place"] in RECORDS else ""))  # Scramble: same decks side by side
         for i in range(0, len(g), ALBUM_MAX):
             items = g[i:i + ALBUM_MAX]
             pax = next((d for d in items if d["pax"]), None)
@@ -314,7 +317,7 @@ def plan_events(state, queue, today):
             d["photos"] = [f"https://www.pokemon-card.com/deck/deckView.php/deckID/{s('code')}.png"]
         elif s("img").startswith("https://pbs.twimg.com/media/"):
             d["photos"] = [s("img")]
-        bad = [n for n, ok in (("future date", day <= today), ("event", d["event"]), ("place", d["place"] in PLACES and (d["place"] == "7-0") == d["event"].startswith("Scramble Battle")),
+        bad = [n for n, ok in (("future date", day <= today), ("event", d["event"]), ("place", d["place"] in PLACES and (d["place"] in RECORDS) == d["event"].startswith("Scramble Battle")),
                                ("team_record", not d["team_record"] or re.fullmatch(r"[0-7]-[0-7]", d["team_record"])), ("deck", d["deck"]),
                                ("decklist", d["photos"]), ("source", re.fullmatch(r"https://(x|twitter)\.com/\w+/status/\d+", d["source"]))) if not ok]
         if bad:

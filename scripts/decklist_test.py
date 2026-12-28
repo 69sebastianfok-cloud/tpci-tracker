@@ -132,14 +132,16 @@ behave.clear()
 s, c, n, code = run()
 assert [x[0] for x in c] == ["sendMessage"] * len(c) and c and not s["owed_text"]
 
-# 9. Scramble Battles: only 7-0, no placing, later matchups as a reply; 7-0 is not accepted for other events
+# 9. Scramble Battles: only 7-0 and 6-1, no placing, later matchups as a reply; 7-0 is not accepted for other events
 sb = {f"{K(2)}-{C[0]}": event("7-0", C[0], event="Scramble Battle Kagawa (Solo)", pax=None),
       f"{K(1)}-{C[1]}": event("7-0", C[1], event="Scramble Battle Kagawa (Trio)", team=True, team_record="5-2", pax=None),
+      f"{K(1)}-{C[4]}": event("6-1", C[4], event="Scramble Battle Kagawa (Trio)", team=True, team_record="", pax=None),
+      f"{K(1)}-{C[5]}": event("5-2", C[5], event="Scramble Battle Kagawa (Trio)", team=True),
       f"{K(1)}-{C[2]}": event("1st", C[2], event="Scramble Battle Kagawa (Trio)"), f"{K(1)}-{C[3]}": event("7-0", C[3])}
 s, c, n, code = run(posted={**base, "cityleague": {}}, matchups={}, events_queue=sb)
-assert len(s["events"]) == 2 and len(n) == 2 and all("place" in x for x in n), n
-caps = " ".join(x[1].get("caption", "") for x in c)
-assert "Result: 7-0, undefeated, player p" in caps and "Result: 7-0 individual record (team 5-2), player p" in caps and "pax" not in caps
+assert len(s["events"]) == 3 and len(n) == 3 and all("place" in x for x in n), n
+caps = " ".join(x[1].get("caption") or json.loads(x[1]["media"])[0]["caption"] for x in c)  # an album carries its caption in "media"
+assert "Result: 7-0, undefeated, player p" in caps and "Result: 7-0 individual record (team 5-2), player p" in caps and "2. Deck: Slowking\nResult: 6-1 individual record, player p" in caps and "pax" not in caps
 sb[f"{K(2)}-{C[0]}"]["matchups"] = "All rounds: X ✅"
 s, c, n, code = run(events_queue=sb)
 assert len(c) == 1 and "reply_parameters" in c[0][1]

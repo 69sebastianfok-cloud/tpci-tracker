@@ -17,6 +17,6 @@ First draft. The dry run still needs to confirm the Limitless page structure bef
 
 ## Japanese decklists
 
-`decklists.yml` + `scripts/decklist_post.py` post City League winners, CS / cup / box battle top 4 lists, 7-0 lists from official Scramble Battles, and later matchup
+`decklists.yml` + `scripts/decklist_post.py` post City League winners, CS / cup / box battle top 4 lists, 7-0 and 6-1 lists from official Scramble Battles, and later matchup
 replies to the Decklist Sharing topic at 6:00am Singapore time. Posts as @JapanTCG_Bot (secret `JAPAN_BOT_TOKEN`).
 A deck is marked as posted in `decklists/posted.json` only after Telegram returns its message ID. Nothing posts unless `decklists/LIVE` exists.
