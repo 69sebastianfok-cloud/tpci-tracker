@@ -23,7 +23,7 @@ ap.add_argument("--log", required=True)
 ap.add_argument("--out", required=True)
 ap.add_argument("--label", required=True)
 ap.add_argument("--min-lists", type=int, default=140)
-ap.add_argument("--sort", choices=["lists", "blue"], default="lists", help="blue = most winning matchups (shown as 51% or more) first")
+ap.add_argument("--sort", choices=["lists", "blue"], default="blue", help="blue = most winning matchups (shown as 51% or more) first")
 ap.add_argument("--majors", help="meta_majors log to pool in (optional)")
 a = ap.parse_args()
 txt = re.sub(r"^\d{4}-\d\d-\d\dT[\d:.]+Z ", "", Path(a.log).read_text(encoding="utf-8"), flags=re.M)
@@ -34,7 +34,7 @@ for l in txt.splitlines():
     if f[0] == "DECK" and len(f) >= 8:
         D[f[1]] = dict(lists=int(f[2]), games=int(f[3]), wr=float(f[7]))
     elif f[0] == "MU" and len(f) >= 9:
-        M[(f[1], f[2])] = dict(n=int(f[3]), wr=float(f[7]), z=float(f[8]))
+        M[(f[1], f[2])] = dict(n=int(f[3]), wr=(int(f[4]) + int(f[6]) / 3) / int(f[3]) * 100, z=float(f[8]))  # exact, not the rounded log value
 ON = {k: dict(v) for k, v in M.items()}
 EV, MJ = [], {}
 if a.majors:
@@ -149,3 +149,7 @@ fig.text(0.03, 0.012, "Read across a row: blue = row deck wins, red = it loses. 
 fig.savefig(a.out, facecolor=BG)
 Path(a.out + ".check.txt").write_text("\n".join(check) + "\n", encoding="utf-8")
 print(f"{K} decks, {sum(1 for l in check if l.count('|') >= 4 and 'OVERALL' not in l and not l.startswith('row deck'))} cells -> {a.out}")
+if a.sort == "blue":  # weekly runs: put this in images_caption.html and the TL;DR, with the "in theory" caveat
+    f = lambda ds: ", ".join(f"{SHORT.get(d, d)} ({BL[d][0]} of {BL[d][1]})" for d in ds)
+    print("FOR THE CAPTION AND TL;DR - better matchup spreads: " + f(decks[:3]) + " | worse: " + f(decks[::-1][:4])
+          + " | say 'in theory': every blue box counts the same, whether 51% or 90%, popular deck or rare")
