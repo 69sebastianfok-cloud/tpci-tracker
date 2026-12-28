@@ -100,7 +100,7 @@ for eid, label, end in want:
             rec = next((c for c in cells if re.fullmatch(r"\d+ - \d+ - \d+", c)), None)
             if not cells or rec is None:
                 continue
-            opp = cells[0]
+            opp = next((c for c in cells if c and not re.fullmatch(r"[\d.,% -]+", c)), "")
             if not opp or opp.lower().startswith(("byes", "unknown")):
                 continue
             w, l, ti = (int(x) for x in rec.split(" - "))
@@ -109,9 +109,6 @@ for eid, label, end in want:
                 continue
             print(f"MAJ\t{eid}\t{deck}\t{opp}\t{n}\t{w}\t{l}\t{ti}\t{(w + ti / 3) / n * 100:.1f}")
             rows_found += 1
-        if rows_found == 0 and not globals().get("_dbg"):
-            globals()["_dbg"] = 1
-            print("DEBUG no rows parsed for", sl, "; first rows raw:")
-            for row in rows[:3]:
-                print("DEBUG", repr(row[:1500]))
+        if rows_found == 0:
+            print("WARN no matchup rows parsed for", eid, sl)
         time.sleep(0.6)
