@@ -302,6 +302,9 @@ def plan_events(state, queue, today):
             continue
         e = queue[key]
         s = lambda k: e.get(k).strip() if isinstance(e.get(k), str) else ""
+        if s("event").startswith("Scramble Battle") and (DIR / "HOLD_SCRAMBLE").exists():
+            note(f"Scramble Battle list {key} is on hold until Sebastian says which to post")
+            continue
         try:
             day = dt.datetime.strptime(key[:8], "%Y%m%d").date()
         except ValueError:
