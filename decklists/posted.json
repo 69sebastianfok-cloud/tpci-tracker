@@ -345,6 +345,18 @@
    "name": "Slowking\n2nd (pax not stated), 1st Gunbado Cup, Dec 19, player いぶ",
    "msg": 65682,
    "matchups": true
+  },
+  "20261219-Myp2yy-ZSXVDu-pSpRSy": {
+   "day": "2026-12-19",
+   "name": "Hydrapple\n1st (pax not stated), EMBERZ CUP vol.2, Dec 19, player けんぼー",
+   "msg": 65683,
+   "matchups": false
+  },
+  "20261219-D4Gcc8-lrmkzu-cxx8a8": {
+   "day": "2026-12-19",
+   "name": "Zoroark\n2nd (pax not stated), EMBERZ CUP vol.2, Dec 19, player こーせー",
+   "msg": 65684,
+   "matchups": false
   }
  },
  "messages": [
@@ -395,17 +407,20 @@
    ],
    "what": "Japan tournament · 1st Gunbado Cup · Dec 19",
    "at": "2026-12-28T18:09:10+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    65683,
+    65684
+   ],
    "for": [
     "20261219-Myp2yy-ZSXVDu-pSpRSy",
     "20261219-D4Gcc8-lrmkzu-cxx8a8"
    ],
    "what": "Japan tournament · EMBERZ CUP vol.2 · Dec 19",
-   "at": "2026-12-28T18:09:17+08:00"
+   "at": "2026-12-28T18:09:21+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
