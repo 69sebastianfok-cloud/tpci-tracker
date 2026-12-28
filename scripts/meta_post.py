@@ -54,6 +54,13 @@ if images:
         print(f"----- caption ({len(caption)} chars) -----\n{caption}\n")
     else:
         import json
+        if len(images) == 1:  # an album needs 2-10 items, so a single image goes as a photo
+            im = images[0]
+            r = requests.post(f"{API}/sendPhoto", timeout=120, files={"photo": (im.name, im.read_bytes(), "image/png")}, data={
+                "chat_id": CHAT_ID, "message_thread_id": THREAD_ID, "caption": caption, "parse_mode": "HTML"})
+            res = r.json()
+            print("images", r.status_code, res.get("ok"), [res.get("result", {}).get("message_id")], res.get("description", ""))
+            sys.exit(0 if r.ok else 1)
         media, files = [], {}
         for i, im in enumerate(images):
             item = {"type": "photo", "media": f"attach://img{i}"}

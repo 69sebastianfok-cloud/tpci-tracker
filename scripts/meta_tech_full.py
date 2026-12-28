@@ -10,9 +10,14 @@ Output lines are tab-separated so they can be parsed:
          (target's win rate vs that opponent archetype when the OPPONENT's list has the card vs not; min 15 games a side)
   POOL   target  card  effect  weight  se  z  matchups
          (weighted average of CTRL rows with >= 25 games a side; weight = sum of min(n_with, n_without))
+  OWN    deck  card  with%  n_with  without%  n_without  diff  z
+         (the deck's overall win rate when ITS OWN list has the card vs not; min 40 games a side; NOT matchup-controlled)
+Every card in data/tech_cards.json "tech" is always tested, even outside the candidate filters.
 z = diff / standard error (|z| >= 2 is unlikely to be noise; |z| < 1.5 is mostly noise).
 """
 import collections
+import json
+from pathlib import Path
 import datetime as dt
 import math
 import time
@@ -96,7 +101,7 @@ for t in events:
             continue
         for me, opp, r in ((info[a], info[b], ra), (info[b], info[a], rb)):
             if me[0] != opp[0] and opp[1] is not None:
-                games.append((me[0], opp[0], opp[1], r))
+                games.append((me[0], me[1], opp[0], opp[1], r))
     time.sleep(1.2)
 
 big = {d for d, n in deck_lists.items() if n >= 30 and d not in ("Other", "Unknown")}
@@ -109,12 +114,20 @@ for c, n in card_lists.items():
     if len(spread) >= 2:
         cands.append(c)
 cands.sort(key=lambda c: -card_lists[c])
+tf = Path("data/tech_cards.json")
+listed = json.loads(tf.read_text(encoding="utf-8"))["tech"] if tf.exists() else []
+for c in listed:
+    if c in card_lists and c not in cands:
+        cands.append(c)
 cset = set(cands)
 
 ctl = collections.defaultdict(lambda: [[0, 0, 0], [0, 0, 0]])
-for me, od, oc, r in games:
+own = collections.defaultdict(lambda: [[0, 0, 0], [0, 0, 0]])
+for me, mc, od, oc, r in games:
     for c in cset:
         ctl[(me, od, c)][0 if c in oc else 1][r] += 1
+        if mc is not None:
+            own[(me, c)][0 if c in mc else 1][r] += 1
 
 
 def wr(x):
@@ -149,3 +162,12 @@ for (d, c), (s, w, v, k) in sorted(pool.items(), key=lambda kv: kv[1][0] / kv[1]
     eff = s / w
     se = math.sqrt(v) / w
     print(f"POOL\t{d}\t{c}\t{eff:+.1f}\t{w}\t{se:.1f}\t{eff / se:+.2f}\t{k}")
+
+print("\n== OWN ==")
+for (d, c), (wi, wo) in sorted(own.items()):
+    p1, n1 = wr(wi)
+    p0, n0 = wr(wo)
+    if n1 >= 40 and n0 >= 40 and d in big:
+        diff = p1 - p0
+        se = 50 * math.sqrt(1 / n1 + 1 / n0)
+        print(f"OWN\t{d}\t{c}\t{p1:.1f}\t{n1}\t{p0:.1f}\t{n0}\t{diff:+.1f}\t{diff / se:+.2f}")

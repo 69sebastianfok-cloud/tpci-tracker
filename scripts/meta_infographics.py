@@ -262,58 +262,93 @@ foot(fig, "Read across a row: blue = row deck wins, red = it loses, grey ≈ eve
           "Faded = under 40 games. Ties count as 1/3 of a win.", 0.03)
 fig.savefig(OUT / "2_head_to_head.png", facecolor=BG); plt.close(fig)
 
-# ---------------- 3. tech impact (CONTROLLED + POOLED sections only)
+# ---------------- 3. tech impact
+# Reads the full scan (meta_tech_full: TSV lines CTRL/POOL with z) or, for old logs, meta_tech's CONTROLLED/POOLED.
+# Guardrails (data/tech_cards.json): only listed tech cards, never a deck the card's text can't affect, and
+# only solid effects: pooled |z| >= 2 over 2+ matchups or 80+ games; a single matchup only as ["early"] with |z| >= 2.
 ctrl, pooled = [], []
-ctl_blk = tech.split("== CONTROLLED")[1].split("== POOLED")[0]
-for m in re.finditer(r"^\s+(.+?)\s+vs (.+?)\s+with (.+?)\s+([\d.]+)% \(n=(\d+)\) \| without ([\d.]+)% \(n=(\d+)\) \| ([+-][\d.]+)\s*$",
-                     ctl_blk, re.M):
-    ctrl.append(dict(target=m.group(1).strip(), opp=m.group(2).strip(), card=m.group(3).strip(), w=float(m.group(4)),
-                     nw=int(m.group(5)), wo=float(m.group(6)), nwo=int(m.group(7)), d=float(m.group(8)), line=m.group(0).strip()))
-pool_blk = tech.split("== POOLED")[1].split("== SPECIFIC")[0]
-for m in re.finditer(r"^\s+(.+?)\s+(?:hurt by opp|vs opp) (.+?)\s+([+-][\d.]+) pts \(weight (\d+)\)", pool_blk, re.M):
-    pooled.append(dict(target=m.group(1).strip(), card=m.group(2).strip(), d=float(m.group(3)), wgt=int(m.group(4)),
-                       line=m.group(0).strip()))
+TSV = "\nPOOL\t" in "\n" + tech
+if TSV:
+    for line in tech.splitlines():
+        f = line.split("\t")
+        if f[0] == "CTRL" and len(f) >= 10:
+            ctrl.append(dict(target=f[1], opp=f[2], card=f[3], w=float(f[4]), nw=int(f[5]), wo=float(f[6]), nwo=int(f[7]),
+                             d=float(f[8]), z=float(f[9]), line=line.strip()))
+        elif f[0] == "POOL" and len(f) >= 8:
+            pooled.append(dict(target=f[1], card=f[2], d=float(f[3]), wgt=int(f[4]), z=float(f[6]), k=int(f[7]), line=line.strip()))
+else:
+    ctl_blk = tech.split("== CONTROLLED")[1].split("== POOLED")[0]
+    for m in re.finditer(r"^\s+(.+?)\s+vs (.+?)\s+with (.+?)\s+([\d.]+)% \(n=(\d+)\) \| without ([\d.]+)% \(n=(\d+)\) \| ([+-][\d.]+)\s*$",
+                         ctl_blk, re.M):
+        ctrl.append(dict(target=m.group(1).strip(), opp=m.group(2).strip(), card=m.group(3).strip(), w=float(m.group(4)),
+                         nw=int(m.group(5)), wo=float(m.group(6)), nwo=int(m.group(7)), d=float(m.group(8)), z=None, line=m.group(0).strip()))
+    pool_blk = tech.split("== POOLED")[1].split("== SPECIFIC")[0]
+    for m in re.finditer(r"^\s+(.+?)\s+(?:hurt by opp|vs opp) (.+?)\s+([+-][\d.]+) pts \(weight (\d+)\)", pool_blk, re.M):
+        pooled.append(dict(target=m.group(1).strip(), card=m.group(2).strip(), d=float(m.group(3)), wgt=int(m.group(4)), z=None, k=None,
+                           line=m.group(0).strip()))
+TC = json.loads((Path(__file__).resolve().parent.parent / "data" / "tech_cards.json").read_text(encoding="utf-8"))
 pre = lambda full_, trunc: full_.startswith(trunc) or trunc.startswith(full_)
 items = []
-check.append("\n== 3_tech_impact: card -> deck | effect | source line")
+check.append("\n== 3_tech_impact: card -> deck | effect | z | source line")
 for spec in cfg.get("tech", []):
+    early = spec[-1] == "early"
+    spec = [x for x in spec if x != "early"]
     cardn, target = spec[0], spec[1]
+    if cardn in TC["not_tech"] or cardn not in TC["tech"]:
+        sys.exit(f"{cardn} is not on the tech list (data/tech_cards.json): {TC['not_tech'].get(cardn, 'not listed')}")
+    if target in TC["no_effect_on"].get(cardn, []):
+        sys.exit(f"{cardn}'s text can't affect {target} (data/tech_cards.json no_effect_on); a measured effect there is confounded")
     if len(spec) == 2:
         hit = [p for p in pooled if p["target"] == target and pre(cardn, p["card"])]
         if len(hit) != 1:
             sys.exit(f"pooled effect not found (or ambiguous) for {spec}: {len(hit)} matches")
         p = hit[0]
-        items.append((cardn, target, p["d"], "pooled across matchups"))
-        check.append(f"{cardn} -> {target} | {p['d']:+.1f} pooled | {p['line']}")
+        if p["z"] is not None and not (abs(p["z"]) >= 2 and (p["k"] >= 2 or p["wgt"] >= 80)):
+            sys.exit(f"{spec}: pooled z={p['z']:+.2f} over {p['k']} matchups / {p['wgt']} games is too weak to post")
+        tag = "strong" if p["z"] is not None and abs(p["z"]) >= 3 else "likely"
+        parts = [c for c in ctrl if c["target"] == target and pre(cardn, c["card"]) and min(c["nw"], c["nwo"]) >= 25]
+        note = f"pooled · {tag}"
+        if 0 < len(parts) <= 2:
+            note += " · " + ", ".join(f"vs {SHORT.get(c['opp'], c['opp'])} {rnd(c['wo'])}→{rnd(c['w'])}%" for c in sorted(parts, key=lambda c: c["d"]))
+        elif parts:
+            note += f" · {len(parts)} matchups"
+        items.append((cardn, target, p["d"], note))
+        check.append(f"{cardn} -> {target} | {p['d']:+.1f} pooled | z={p['z']} k={p['k']} w={p['wgt']} | {p['line']}")
     else:
         opp = spec[2]
         hit = [c for c in ctrl if pre(target, c["target"]) and pre(opp, c["opp"]) and pre(cardn, c["card"])]
         if len(hit) != 1:
             sys.exit(f"controlled effect not found (or ambiguous) for {spec}: {len(hit)} matches")
         c = hit[0]
-        small = min(c["nw"], c["nwo"]) < 25
-        note = f"vs {SHORT.get(opp, opp)} lists · {rnd(c['wo'])}% → {rnd(c['w'])}%" + (" · small sample" if small else "")
-        items.append((cardn, target, float(rnd(c["w"]) - rnd(c["wo"])), note))
-        check.append(f"{cardn} -> {target} vs {opp} | {c['d']:+.1f} ({c['wo']}% n={c['nwo']} -> {c['w']}% n={c['nw']}) | {c['line']}")
+        if min(c["nw"], c["nwo"]) < 25:
+            sys.exit(f"{spec}: under 25 games a side")
+        if c["z"] is not None and (not early or abs(c["z"]) < 2):
+            sys.exit(f"{spec}: a single matchup (z={c['z']:+.2f}) may only be shown flagged as ['early'] and with |z| >= 2")
+        note = f"single matchup · vs {SHORT.get(opp, opp)} lists {rnd(c['wo'])}% → {rnd(c['w'])}%" + (" · early sign" if early else "")
+        items.append((cardn, target, c["d"], note))
+        check.append(f"{cardn} -> {target} vs {opp} | {c['d']:+.1f} ({c['wo']}% n={c['nwo']} -> {c['w']}% n={c['nw']}) | z={c['z']} | {c['line']}")
 bad = [i for i in items if i[2] >= 0]
 if bad:
     sys.exit(f"tech chart shows only harmful effects; these are not negative: {bad}")
 items = sorted(items, key=lambda i: i[2])[::-1]  # biggest effect on top
-fig = plt.figure(figsize=(10, 2.6 + 0.47 * len(items)), dpi=200, facecolor=BG)
+fig = plt.figure(figsize=(10, 2.6 + 0.62 * len(items)), dpi=200, facecolor=BG)
 H = fig.get_size_inches()[1]
 hh = 0.82 / H
-header(fig, "TECH CARDS — who they hurt", "TPCi Standard · last 14 days · same matchup, opponent list with the card vs without it", h=hh)
+header(fig, cfg.get("tech_title", "TECH CARDS — who they hurt"), cfg.get("tech_subtitle", "TPCi Standard · last 14 days · same matchup, opponent list with the card vs without it"), h=hh)
 card(fig, 0.015, 0.5 / H, 0.97, 1 - hh - 0.012 - 0.62 / H)
 ax = fig.add_axes([0.47, 1.05 / H, 0.5, 1 - hh - 0.012 - 0.75 / H - 1.05 / H]); clean(ax)
 xmax = max(-v for _, _, v, _ in items)
-xl = max(30, xmax) * 1.55
+xl = max(30, xmax) * 1.75
 for i, (c, t, v, note) in enumerate(items):
     if i % 2 == 1:
         ax.axhspan(i - .5, i + .5, color="#f3f5fa", zorder=0)
-    ax.add_patch(FancyBboxPatch((0, i - .27), -v, .54, boxstyle="round,pad=0,rounding_size=.27", facecolor=RED,
+    ax.add_patch(FancyBboxPatch((0, i - .22), -v, .44, boxstyle="round,pad=0,rounding_size=.27", facecolor=RED,
                                 edgecolor="none", mutation_aspect=.06, zorder=2))
-    ax.text(-v + xl * .012, i + .08, f"−{rnd(abs(v))}", va="center", fontsize=11, fontweight="bold", zorder=3)
-    ax.text(-v + xl * .012, i - .27, note, va="center", fontsize=7.6, color=TXT2, zorder=3)
+    ax.text(-v + xl * .012, i + .14, f"−{rnd(abs(v))}", va="center", fontsize=11, fontweight="bold", zorder=3)
+    first, _, rest = note.partition(" · vs ")
+    ax.text(-v + xl * .012, i - .14, first, va="center", fontsize=7.6, color=TXT2, zorder=3)
+    if rest:
+        ax.text(-v + xl * .012, i - .36, "vs " + rest, va="center", fontsize=7.6, color=TXT2, zorder=3)
 ax.set_xlim(0, xl); ax.set_ylim(-.6, len(items) - .4); ax.set_yticks([])
 tk = list(range(0, int(xmax) + 11, 10))
 ax.set_xticks(tk); ax.set_xticklabels(["0"] + [f"−{t}" for t in tk[1:]])
@@ -329,8 +364,8 @@ for i, (c, t, v, note) in enumerate(items):
     fig.text(0.04, yf, c, fontsize=10.5, va="center", fontweight="bold", color=NAVY)
     fig.text(0.225, yf, "→", fontsize=11, va="center", color=TXT2)
     badge(fig, 0.267, yf, t, r=0.014); fig.text(0.288, yf, SHORT.get(t, t), fontsize=10.5, va="center")
-foot(fig, "Pooled = weighted average over the matchups with enough games. Single-matchup rows have 25+ games per side unless "
-          "marked; small samples can swing.", 0.18 / H)
+foot(fig, "Only effects that are statistically solid and explained by the card's text. Early sign = one matchup only.\n"
+          "Pooled = weighted average over matchups with 25+ games a side; strong = z ≥ 3, likely = z ≥ 2.", 0.12 / H)
 fig.savefig(OUT / "3_tech_impact.png", facecolor=BG); plt.close(fig)
 
 if unknown:

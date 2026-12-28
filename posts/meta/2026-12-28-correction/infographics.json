@@ -1,0 +1,32 @@
+{
+  "week_label": "21–27 Dec 2026",
+  "prev_label": "7–13 Dec",
+  "h2h_label": "14–27 Dec 2026",
+  "status": {
+    "Dragapult Blaziken": "rising",
+    "Mega Venusaur": "rising",
+    "Mega Greninja": "rising",
+    "Lucario Hariyama": "rising",
+    "Alakazam Dudunsparce": "rising",
+    "Basic Box": "steady",
+    "Rocket's Honchkrow": "steady",
+    "Slowking": "steady",
+    "Dragapult": "falling",
+    "Mega Excadrill": "falling",
+    "N's Zoroark": "falling",
+    "Mega Rayquaza": "falling",
+    "Ogerpon Meganium Hydrapple": "falling"
+  },
+  "tech": [
+    [
+      "Moltres",
+      "Mega Excadrill"
+    ],
+    [
+      "Shaymin",
+      "Slowking"
+    ]
+  ],
+  "tech_title": "TECH CARDS — corrected",
+  "tech_subtitle": "TPCi Standard · 14–27 Dec 2026 · replaces this morning's tech chart · same matchup, opponent list with the card vs without"
+}

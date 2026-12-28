@@ -1,0 +1,100 @@
+{
+ "_doc": "Tech-card list for the weekly meta post. 'tech' = cards treated as tech cards. 'not_tech' = never call these techs. 'no_effect_on' = decks the card's text cannot affect (an effect measured there is confounded and must not be posted). Maintained with Sebastian's corrections.",
+ "tech": [
+  "Air Balloon",
+  "Battle Cage",
+  "Bloodmoon Ursaluna ex",
+  "Blowtorch",
+  "Budew",
+  "Celebi",
+  "Chi-Yu",
+  "Chien-Pao",
+  "Crushing Hammer",
+  "Dudunsparce ex",
+  "Enhanced Hammer",
+  "Froslass",
+  "Genesect",
+  "Genesect ex",
+  "Gravity Mountain",
+  "Handheld Fan",
+  "Iron Leaves ex",
+  "Iron Thorns ex",
+  "Jamming Tower",
+  "Kyurem",
+  "Legendary Pyroduct",
+  "Lillie's Clefairy ex",
+  "Lucky Helmet",
+  "Lumiose City",
+  "Maximum Belt",
+  "Mew ex",
+  "Mist Energy",
+  "Moltres",
+  "Munkidori",
+  "Nighttime Mine",
+  "Passimian",
+  "Pawmot",
+  "Prism Tower",
+  "Psyduck",
+  "Regigigas",
+  "Risky Ruins",
+  "Shaymin",
+  "Spiky Energy",
+  "Spiritomb",
+  "Tapu Bulu",
+  "Tapu Koko ex",
+  "Tatsugiri",
+  "Team Rocket's Watchtower",
+  "Tool Scrapper",
+  "Toucannon",
+  "Wellspring Mask Ogerpon ex",
+  "Xerosic's Machinations",
+  "Yveltal"
+ ],
+ "not_tech": {
+  "Unfair Stamp": "staple ACE SPEC (hand reset after a Knock Out), played by about a quarter of all decks",
+  "Special Red Card": "staple disruption",
+  "Judge": "staple disruption",
+  "Hero's Cape": "ACE SPEC choice",
+  "Zeraora": "attacker, not played as a counter",
+  "Brave Bangle": "Tool for non-Rule-Box attackers, not a counter",
+  "Prime Catcher": "not a tech",
+  "Team Rocket's Factory": "not a tech",
+  "Kieran": "not a tech",
+  "Lana's Aid": "not a tech",
+  "Wondrous Patch": "not a tech",
+  "Fan Rotom": "not a tech",
+  "Tera Orb": "not a tech",
+  "Lillie's Pearl": "not a tech"
+ },
+ "verified_text": {
+  "Moltres": "Phantasmal Flames 14 (the print decks play): Basic Fire, 120 HP. Its attack does 90 more damage if the opponent's Active Pokemon is a Pokemon ex.",
+  "Shaymin": "Prevents all damage from the opponent's attacks to your Benched Pokemon that don't have a Rule Box.",
+  "Gravity Mountain": "Stadium: each Stage 2 Pokemon in play (both sides) gets -30 HP. No effect on Basic or Stage 1 Pokemon.",
+  "Jamming Tower": "Stadium: Pokemon Tools attached to every Pokemon (both sides) have no effect.",
+  "Team Rocket's Watchtower": "Stadium that turns off Abilities of Pokemon in play, both sides (check whether it is limited to Colorless Pokemon before describing it).",
+  "Dudunsparce ex": "Stage 1, 270 HP. Attack: 60 damage for each of the opponent's Pokemon ex in play.",
+  "Lillie's Clefairy ex": "Ability: the opponent's Dragon Pokemon in play have their Weakness changed to Psychic.",
+  "Enhanced Hammer": "Item: discard a Special Energy from 1 of the opponent's Pokemon.",
+  "Legendary Pyroduct": "Stadium: Evolution Pokemon in play (both sides) have no Abilities. Two different Legendary Pyroduct are played together as one Stadium."
+ },
+ "no_effect_on": {
+  "Gravity Mountain": [
+   "Mega Rayquaza",
+   "Mega Excadrill",
+   "Slowking",
+   "Basic Box"
+  ],
+  "Lillie's Clefairy ex": [
+   "Mega Rayquaza"
+  ],
+  "Legendary Pyroduct": [
+   "Basic Box",
+   "Mega Rayquaza"
+  ]
+ },
+ "notes": {
+  "Dudunsparce ex": "Sebastian: very good against Basic Box and Mega Rayquaza decks; not really good against Mega Greninja ex. Treat a Greninja effect from one matchup as noise.",
+  "Gravity Mountain": "Mega Rayquaza ex is a Basic and Mega Excadrill ex is Stage 1, so it can't affect them.",
+  "Moltres": "Mega Excadrill ex is a Metal Pokemon ex weak to Fire, so Moltres is a real counter to it."
+ }
+}
