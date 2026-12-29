@@ -1333,6 +1333,16 @@
    "at": "2026-12-30T06:01:12+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261229-x2137841745107017783-1",
+    "20261229-x2137841745107017783-2",
+    "20261229-x2137856922695111168-1"
+   ],
+   "what": "Japan tournament · Mori no Noroi Cup Year-End Tournament (2-player teams) · Dec 29",
+   "at": "2026-12-30T06:01:18+08:00"
+  }
+ ],
  "owed_text": []
 }
