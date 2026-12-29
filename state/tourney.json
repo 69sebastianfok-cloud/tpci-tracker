@@ -62,21 +62,21 @@
     },
     "pokemon-san-antonio-2027": {
       "status": "See RK9",
-      "reg_opens": null,
-      "reg_closes": null,
-      "fees": null,
-      "capacity": null,
-      "list_closes": null,
+      "reg_opens": "",
+      "reg_closes": "February 24, 2027 11:59 PM CST",
+      "fees": "Junior $40.00 · Senior $40.00 · Masters $80.00",
+      "capacity": "",
+      "list_closes": "February 27, 2027 7:30 AM CST",
       "note": "Registration opens December 30 at 7:00 pm CST",
       "start": "2027-02-26"
     },
     "pokemon-santiago-2027": {
       "status": "See RK9",
-      "reg_opens": null,
-      "reg_closes": null,
-      "fees": null,
-      "capacity": null,
-      "list_closes": null,
+      "reg_opens": "",
+      "reg_closes": "February 24, 2027 23:59 -03",
+      "fees": "Junior US$45.00 · Senior US$45.00 · Masters US$55.00",
+      "capacity": "",
+      "list_closes": "February 27, 2027 07:30 -03",
       "note": "Registration opens December 30 at 7:00 pm CLST",
       "start": "2027-02-27"
     }
