@@ -22,9 +22,11 @@ TOKEN = os.environ.get("BOT_TOKEN", "")
 CHAT_ID = os.environ.get("CHAT_ID", "-1002721945854")
 THREAD_ID = os.environ.get("THREAD_ID", "11374")
 DRY = os.environ.get("DRY_RUN", "1") != "0" or not TOKEN
-QUEUE = Path("state/expanded_queue.json")
-POSTED = Path("state/expanded_queue_posted.json")
-MAX_AGE_DAYS, KEEP_DAYS, MAX_PER_RUN = 14, 45, 30
+QUEUE = Path(os.environ.get("QUEUE_FILE", "state/expanded_queue.json"))
+POSTED = Path(os.environ.get("POSTED_FILE", "state/expanded_queue_posted.json"))
+FORMATS = set(os.environ.get("QUEUE_FORMATS", "Expanded,GLC").split(","))
+PER_LIST = os.environ.get("PER_LIST") == "1"  # one post per list (League Cups: every list is its own event)
+MAX_AGE_DAYS, KEEP_DAYS, MAX_PER_RUN = int(os.environ.get("MAX_AGE_DAYS") or 14), 90, 30
 CODE_RE = re.compile(r"^[A-Za-z0-9]{6}-[A-Za-z0-9]{6}-[A-Za-z0-9]{6}$")
 IMG_OK = ("https://pbs.twimg.com/media/", "https://pokecabook.com/", "https://www.pokemon-card.com/", "https://limitlesstcg")
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -74,6 +76,16 @@ def block(n, d):
 
 def build(decks):
     """One album per archetype per event (up to 10 photos); single lists of an event share one album."""
+    if PER_LIST:
+        out = []
+        for d in sorted(decks, key=lambda d: (d["archetype"], d["bucket"])):
+            body = block(1, d)[3:]
+            cap = (f"🏆 {d['event']} · {when(d)}" + (f" · {d['region']}" if d["region"] else "")
+                   + f"\nFormat: {d['format']}\n{body}\n{d['source']}")
+            fits = len(cap) <= 1024
+            out.append({"photos": [(d["photo"], d["backup"])], "caption": cap if fits else cap.split("\nMatchups:")[0],
+                        "text": "" if fits else cap[:4096]})
+        return out
     events = {}
     for d in decks:
         events.setdefault((d["bucket"], d["event"].lower()), []).append(d)
@@ -127,7 +139,7 @@ def main():
              "source": s(e.get("source")), "matchups_source": s(e.get("matchups_source")),
              "archetype": s(e.get("archetype")) or s(e.get("deck")), "date_note": s(e.get("date_note")), "backup": backup}
         missing = [n for n, bad in (("future date", b > today), ("event", not d["event"]), ("deck", not d["deck"]),
-                                    ("decklist", not d["photo"]), ("format", d["format"] not in ("Expanded", "GLC")),
+                                    ("decklist", not d["photo"]), ("format", d["format"] not in FORMATS),
                                     ("source", not d["source"].startswith("https://"))) if bad]
         if missing:
             rejected.append(f"{id_}: {', '.join(missing)}")

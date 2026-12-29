@@ -1,0 +1,50 @@
+name: league-cup-decklists
+
+# English League Cup and large in-person Standard winners to the TPCi topic (23449) via @TPCiCircuit_Bot.
+# The 5am trawl (Claude scheduled task) fills state/cups_queue.json; this posts it at 6:00am SGT.
+on:
+  schedule:
+    - cron: "30 21 * * *"   # 5:30am Singapore, waits until 6:00
+  workflow_dispatch:
+    inputs:
+      run_mode:
+        type: choice
+        options: [dry-run, post]
+        default: dry-run
+      max_age_days:
+        default: "14"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: league-cup-decklists
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      BOT_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
+      THREAD_ID: "23449"
+      QUEUE_FILE: state/cups_queue.json
+      POSTED_FILE: state/cups_posted.json
+      QUEUE_FORMATS: Standard
+      PER_LIST: "1"
+      MAX_AGE_DAYS: ${{ github.event.inputs.max_age_days || '14' }}
+      DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'schedule') && '0' || '1' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Wait until 6:00am SGT
+        if: github.event_name == 'schedule'
+        run: |
+          now=$(TZ=Asia/Singapore date +%s); t=$(TZ=Asia/Singapore date -d "06:00" +%s)
+          if [ $t -gt $now ] && [ $((t-now)) -lt 7200 ]; then sleep $((t-now)); fi
+          git pull -q --rebase origin main
+      - name: Post queue
+        run: python scripts/expanded_queue_post.py
