@@ -789,6 +789,12 @@
    "name": "Crushing Hammer Dragapult\n7-0, undefeated, Scramble Battle Kagawa (Solo), Dec 26, player 人参太郎",
    "msg": 66358,
    "matchups": true
+  },
+  "20261227-x2137131383969698036-1": {
+   "day": "2026-12-27",
+   "name": "Slop Box (Legendary Pyroduct)\nTop 4 of 60 players, Shimokitazawa CS, Dec 27, player とげきす",
+   "msg": 66789,
+   "matchups": true
   }
  },
  "messages": [
@@ -1283,16 +1289,18 @@
    ],
    "what": "Other winning decks · 1 winning list · City League Dec 27",
    "at": "2026-12-30T06:00:44+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66789
+   ],
    "for": [
     "20261227-x2137131383969698036-1"
    ],
    "what": "Japan tournament · Shimokitazawa CS · Dec 27 · 60 players",
-   "at": "2026-12-30T06:00:50+08:00"
+   "at": "2026-12-30T06:00:53+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
