@@ -748,6 +748,12 @@
    "name": "Archaludon\n1st of 60 players, Shimokitazawa CS, Dec 27, player ぶらき",
    "msg": 66310,
    "matchups": true
+  },
+  "20261226-RySMyM-jA77Yd-RySpU2": {
+   "day": "2026-12-26",
+   "name": "Crushing Hammer Dragapult\n7-0, undefeated, Scramble Battle Kagawa (Solo), Dec 26, player 人参太郎",
+   "msg": 66358,
+   "matchups": true
   }
  },
  "messages": [
@@ -1194,16 +1200,18 @@
    ],
    "what": "matchup reply for Crustle",
    "at": "2026-12-29T06:04:00+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66358
+   ],
    "for": [
     "20261226-RySMyM-jA77Yd-RySpU2"
    ],
    "what": "Japan tournament · Scramble Battle Kagawa (Solo) · Dec 26",
-   "at": "2026-12-29T11:21:15+08:00"
+   "at": "2026-12-29T11:21:19+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
