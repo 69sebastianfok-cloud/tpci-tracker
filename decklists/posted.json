@@ -801,6 +801,12 @@
    "name": "Hide n Sneak\n1st (pax not stated), Planet Saijo Chuo Championship 2026, Dec 29, player マツ",
    "msg": 66790,
    "matchups": true
+  },
+  "20261229-x2137778388635115925-1": {
+   "day": "2026-12-29",
+   "name": "Cynthia's Garchomp\n1st of 7 players, BULK UP 30th Celebration Box Battle, Dec 29, player やくしさま",
+   "msg": 66791,
+   "matchups": false
   }
  },
  "messages": [
@@ -1315,16 +1321,18 @@
    ],
    "what": "Japan tournament · Planet Saijo Chuo Championship 2026 · Dec 29",
    "at": "2026-12-30T06:01:02+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66791
+   ],
    "for": [
     "20261229-x2137778388635115925-1"
    ],
    "what": "Japan tournament · BULK UP 30th Celebration Box Battle · Dec 29 · 7 players",
-   "at": "2026-12-30T06:01:08+08:00"
+   "at": "2026-12-30T06:01:12+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
