@@ -692,7 +692,8 @@
    "day": "2026-12-27",
    "name": "Mega Lucario Z\n3rd (pax not stated), 5th Star Alchemy Cup, Dec 27, player わをん",
    "msg": 66295,
-   "matchups": false
+   "matchups": true,
+   "reply": 66800
   },
   "20261227-x2137079815719247928-1": {
    "day": "2026-12-27",
@@ -1430,16 +1431,18 @@
    ],
    "what": "matchup reply for Alakazam",
    "at": "2026-12-30T06:01:58+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66800
+   ],
    "for": [
     "reply:20261227-x2137139230690455717-3"
    ],
    "what": "matchup reply for Mega Lucario Z",
-   "at": "2026-12-30T06:02:04+08:00"
+   "at": "2026-12-30T06:02:06+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
