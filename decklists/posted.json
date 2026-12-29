@@ -446,7 +446,8 @@
    "day": "2026-12-27",
    "name": "Blaziken Dragapult\n1st of 62 players, 3rd Kuroneko Cup, Dec 27, player わさ",
    "msg": 65693,
-   "matchups": false
+   "matchups": true,
+   "reply": 66801
   },
   "20261227-x2137191301846360372-1": {
    "day": "2026-12-27",
@@ -1441,16 +1442,18 @@
    ],
    "what": "matchup reply for Mega Lucario Z",
    "at": "2026-12-30T06:02:06+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66801
+   ],
    "for": [
     "reply:20261227-x2137191290081247513-1"
    ],
    "what": "matchup reply for Blaziken Dragapult",
-   "at": "2026-12-30T06:02:11+08:00"
+   "at": "2026-12-30T06:02:15+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
