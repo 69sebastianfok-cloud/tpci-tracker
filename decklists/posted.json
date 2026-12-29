@@ -1381,6 +1381,15 @@
    "at": "2026-12-30T06:01:31+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261229-yMyMpy-pGl6nu-Xp3SRy",
+    "20261229-x2137907000147423284-1"
+   ],
+   "what": "Japan tournament · 12th P-1 Grand Prix · Dec 29 · 137 players",
+   "at": "2026-12-30T06:01:39+08:00"
+  }
+ ],
  "owed_text": []
 }
