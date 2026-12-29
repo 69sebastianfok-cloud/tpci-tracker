@@ -807,6 +807,24 @@
    "name": "Cynthia's Garchomp\n1st of 7 players, BULK UP 30th Celebration Box Battle, Dec 29, player やくしさま",
    "msg": 66791,
    "matchups": false
+  },
+  "20261229-x2137841745107017783-1": {
+   "day": "2026-12-29",
+   "name": "Hide n Sneak\nTeam placing: 1st (pax not stated), Mori no Noroi Cup Year-End Tournament (2-player teams), Dec 29, player ベアーズ",
+   "msg": 66792,
+   "matchups": true
+  },
+  "20261229-x2137841745107017783-2": {
+   "day": "2026-12-29",
+   "name": "Mega Sharpedo\nTeam placing: 1st (pax not stated), Mori no Noroi Cup Year-End Tournament (2-player teams), Dec 29, player kgjp",
+   "msg": 66793,
+   "matchups": true
+  },
+  "20261229-x2137856922695111168-1": {
+   "day": "2026-12-29",
+   "name": "Crushing Hammer Dragapult\nTeam placing: 2nd (pax not stated), Mori no Noroi Cup Year-End Tournament (2-player teams), Dec 29, player TG",
+   "msg": 66794,
+   "matchups": false
   }
  },
  "messages": [
@@ -1331,18 +1349,22 @@
    ],
    "what": "Japan tournament · BULK UP 30th Celebration Box Battle · Dec 29 · 7 players",
    "at": "2026-12-30T06:01:12+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66792,
+    66793,
+    66794
+   ],
    "for": [
     "20261229-x2137841745107017783-1",
     "20261229-x2137841745107017783-2",
     "20261229-x2137856922695111168-1"
    ],
    "what": "Japan tournament · Mori no Noroi Cup Year-End Tournament (2-player teams) · Dec 29",
-   "at": "2026-12-30T06:01:18+08:00"
+   "at": "2026-12-30T06:01:22+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
