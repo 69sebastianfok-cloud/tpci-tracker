@@ -470,5 +470,50 @@
   "matchups": "",
   "source": "https://x.com/cardshopONIGIRI/status/2136054168192524446",
   "matchups_source": ""
+ },
+ "20261226-x2136778875254521895-1": {
+  "event": "Extra Battle Day (shop events, Japan)",
+  "format": "Expanded",
+  "region": "Japan",
+  "place": "1st",
+  "code": "",
+  "matchups": "",
+  "matchups_source": "",
+  "pax": 2,
+  "player": "メガライチュウYamamoto · Card Shop Saisai Kokubu, Dec 26",
+  "deck": "Regidrago VSTAR",
+  "archetype": "Regidrago VSTAR",
+  "img": "https://pbs.twimg.com/media/HaddD13akAADV7i?format=jpg&name=large",
+  "source": "https://x.com/saisaikokubu/status/2136778875254521895"
+ },
+ "20261226-x2136751588819841499-1": {
+  "event": "Toynity Nagaoka BOX Battle (Expanded)",
+  "format": "Expanded",
+  "region": "Japan",
+  "place": "1st",
+  "code": "",
+  "matchups": "",
+  "matchups_source": "",
+  "pax": null,
+  "player": "ちゃがま",
+  "deck": "Reshiram Regidrago VSTAR",
+  "archetype": "Regidrago VSTAR",
+  "img": "https://pbs.twimg.com/media/HadEPnHbsAAvv-c?format=jpg&name=large",
+  "source": "https://x.com/toynity3/status/2136751588819841499"
+ },
+ "20261229-x2137805107622470092-1": {
+  "event": "Extra Battle Day (shop events, Japan)",
+  "format": "Expanded",
+  "region": "Japan",
+  "place": "1st",
+  "code": "",
+  "matchups": "",
+  "matchups_source": "",
+  "pax": null,
+  "player": "KKR · TSUTAYA Arashiyama, Dec 29",
+  "deck": "Puni-Puni Circle (ぷにぷにサークル)",
+  "archetype": "Puni-Puni Circle (ぷにぷにサークル)",
+  "img": "https://pbs.twimg.com/media/HasCablakAARYP_?format=jpg&name=large",
+  "source": "https://x.com/TSUTAYA1462/status/2137805107622470092"
  }
 }
