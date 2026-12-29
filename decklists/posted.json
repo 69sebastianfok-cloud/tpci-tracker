@@ -1285,6 +1285,14 @@
    "at": "2026-12-30T06:00:44+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261227-x2137131383969698036-1"
+   ],
+   "what": "Japan tournament · Shimokitazawa CS · Dec 27 · 60 players",
+   "at": "2026-12-30T06:00:50+08:00"
+  }
+ ],
  "owed_text": []
 }
