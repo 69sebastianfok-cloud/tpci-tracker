@@ -318,6 +318,11 @@
      "name": "Blaziken Dragapult\n1st place, City League Takarajima Nagakute, Aichi, Dec 27, player KP",
      "msg": 65678,
      "matchups": false
+    },
+    "KcJD88-YC4y18-x8xGG8": {
+     "name": "Sharpedo\n1st place, City League TC Batoloco Kawagoe Ekimae, Saitama, Dec 27, player トク",
+     "msg": 66788,
+     "matchups": false
     }
    },
    "next_page": 5
@@ -1268,16 +1273,18 @@
    ],
    "what": "details for Other winning decks · 5 winning lists · City League Dec 29",
    "at": "2026-12-30T06:00:36+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66788
+   ],
    "for": [
     "KcJD88-YC4y18-x8xGG8"
    ],
    "what": "Other winning decks · 1 winning list · City League Dec 27",
-   "at": "2026-12-30T06:00:41+08:00"
+   "at": "2026-12-30T06:00:44+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
