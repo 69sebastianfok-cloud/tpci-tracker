@@ -1432,6 +1432,14 @@
    "at": "2026-12-30T06:01:58+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "reply:20261227-x2137139230690455717-3"
+   ],
+   "what": "matchup reply for Mega Lucario Z",
+   "at": "2026-12-30T06:02:04+08:00"
+  }
+ ],
  "owed_text": []
 }
