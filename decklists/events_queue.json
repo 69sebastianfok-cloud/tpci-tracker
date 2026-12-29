@@ -620,7 +620,7 @@
   "deck": "Mega Lucario Z",
   "code": "",
   "img": "https://pbs.twimg.com/media/HaikyCZaMAENmFr?format=jpg&name=large",
-  "matchups": "",
+  "matchups": "All rounds: Alakazam ✅, Tera Box ❌, Meowth Box ✅, Tera Box ✅, Meowth Box ✅, Dragapult ✅, Blaziken Dragapult ✅, Dragapult ❌, Blaziken Dragapult ✅\nMatchups from: https://x.com/laurel0484/status/2137140528043250079",
   "source": "https://x.com/StarAlchemy_hai/status/2137139230690455717"
  },
  "20261227-x2137079815719247928-1": {
@@ -882,5 +882,83 @@
   "img": "https://pbs.twimg.com/media/HadJJfoagAERT3_?format=jpg&name=large",
   "matchups": "",
   "source": "https://x.com/ptcgsenet/status/2136756996976308548"
+ },
+ "20261229-x2137852662297342099-1": {
+  "event": "12th Awa Kizuna Cup",
+  "place": "2nd",
+  "team": true,
+  "team_record": "",
+  "pax": null,
+  "player": "ウェルダー",
+  "deck": "Slowking",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HatZfTTaYAAhDly?format=jpg&name=large",
+  "matchups": "All rounds: Blaziken Dragapult ✅, Blaziken Dragapult ❌, Metang Box ✅, Mega Abomasnow ✅, N's Zoroark ✅, Archaludon ✅, Crustle ✅, Absol (Legendary Pyroduct) ✅, Crushing Hammer Dragapult ✅",
+  "source": "https://x.com/weldarshell/status/2137852662297342099"
+ },
+ "20261229-x2137841745107017783-1": {
+  "event": "Mori no Noroi Cup Year-End Tournament (2-player teams)",
+  "place": "1st",
+  "team": true,
+  "team_record": "",
+  "pax": null,
+  "player": "プラコロ兄弟 (leader)",
+  "deck": "Hide n Sneak",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HasjkWWaQAAwyI8?format=jpg&name=large",
+  "matchups": "",
+  "source": "https://x.com/ibuki2002_24/status/2137841745107017783"
+ },
+ "20261229-x2137841745107017783-2": {
+  "event": "Mori no Noroi Cup Year-End Tournament (2-player teams)",
+  "place": "1st",
+  "team": true,
+  "team_record": "",
+  "pax": null,
+  "player": "プラコロ兄弟 (member)",
+  "deck": "Mega Sharpedo",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HasjkWFaQAAmnWX?format=jpg&name=large",
+  "matchups": "",
+  "source": "https://x.com/ibuki2002_24/status/2137841745107017783"
+ },
+ "20261229-x2137856922695111168-1": {
+  "event": "Mori no Noroi Cup Year-End Tournament (2-player teams)",
+  "place": "2nd",
+  "team": true,
+  "team_record": "",
+  "pax": null,
+  "player": "TG",
+  "deck": "Crushing Hammer Dragapult",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HasxidwacAA63ZN?format=jpg&name=large",
+  "matchups": "",
+  "source": "https://x.com/TGtihaya/status/2137856922695111168"
+ },
+ "20261229-x2137778388635115925-1": {
+  "event": "BULK UP 30th Celebration Box Battle",
+  "place": "1st",
+  "team": false,
+  "team_record": "",
+  "pax": 7,
+  "player": "やくしさま",
+  "deck": "Cynthia's Garchomp",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HarqHG0bQAAOT6h?format=jpg&name=large",
+  "matchups": "",
+  "source": "https://x.com/mtg_udon35/status/2137778388635115925"
+ },
+ "20261229-x2137771147987243421-1": {
+  "event": "Planet Saijo Chuo Championship 2026",
+  "place": "1st",
+  "team": false,
+  "team_record": "",
+  "pax": null,
+  "player": "マツ",
+  "deck": "Hide n Sneak",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HargwEcbAAEKDVG?format=jpg&name=large",
+  "matchups": "All rounds: Dragapult ✅, Blaziken Dragapult ✅, Excadrill ✅, Hide n Sneak ✅",
+  "source": "https://x.com/smatsu0813/status/2137771147987243421"
  }
 }
