@@ -39,6 +39,10 @@ jobs:
           now=$(date -u +%s); six=$(date -u -d "22:00" +%s)
           if [ $((six - now)) -gt 0 ] && [ $((six - now)) -lt 9000 ]; then sleep $((six - now)); fi
       - uses: actions/checkout@v4
+        with:
+          # Newest commit of the branch, not the one from when the run was queued: a run that waited
+          # behind another must see what that one already sent, or replies go out twice.
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
