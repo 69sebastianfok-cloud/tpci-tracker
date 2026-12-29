@@ -831,6 +831,18 @@
    "name": "Slowking\nTeam placing: 2nd of 55 teams, 12th Awa Kizuna Cup, Dec 29, player ウェルダー",
    "msg": 66795,
    "matchups": true
+  },
+  "20261229-yMyMpy-pGl6nu-Xp3SRy": {
+   "day": "2026-12-29",
+   "name": "Alakazam\n2nd of 137 players, 12th P-1 Grand Prix, Dec 29, player koki",
+   "msg": 66796,
+   "matchups": true
+  },
+  "20261229-x2137907000147423284-1": {
+   "day": "2026-12-29",
+   "name": "Blaziken Dragapult\n4th of 137 players, 12th P-1 Grand Prix, Dec 29, player しょ",
+   "msg": 66797,
+   "matchups": true
   }
  },
  "messages": [
@@ -1379,17 +1391,20 @@
    ],
    "what": "Japan tournament · 12th Awa Kizuna Cup · Dec 29 · 55 teams",
    "at": "2026-12-30T06:01:31+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66796,
+    66797
+   ],
    "for": [
     "20261229-yMyMpy-pGl6nu-Xp3SRy",
     "20261229-x2137907000147423284-1"
    ],
    "what": "Japan tournament · 12th P-1 Grand Prix · Dec 29 · 137 players",
-   "at": "2026-12-30T06:01:39+08:00"
+   "at": "2026-12-30T06:01:42+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
