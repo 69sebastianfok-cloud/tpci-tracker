@@ -203,7 +203,8 @@
      "msg": 65170,
      "matchups": true
     }
-   }
+   },
+   "next_page": 4
   },
   "2026-12-27": {
    "page": 5,
@@ -319,7 +320,8 @@
      "msg": 65678,
      "matchups": false
     }
-   }
+   },
+   "next_page": 5
   },
   "2026-12-28": {
    "page": 1,
@@ -334,7 +336,8 @@
      "msg": 65681,
      "matchups": false
     }
-   }
+   },
+   "next_page": 1
   }
  },
  "events": {
@@ -1193,6 +1196,14 @@
    "at": "2026-12-29T06:04:00+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261226-RySMyM-jA77Yd-RySpU2"
+   ],
+   "what": "Japan tournament · Scramble Battle Kagawa (Solo) · Dec 26",
+   "at": "2026-12-29T11:21:15+08:00"
+  }
+ ],
  "owed_text": []
 }
