@@ -795,6 +795,12 @@
    "name": "Slop Box (Legendary Pyroduct)\nTop 4 of 60 players, Shimokitazawa CS, Dec 27, player とげきす",
    "msg": 66789,
    "matchups": true
+  },
+  "20261229-x2137771147987243421-1": {
+   "day": "2026-12-29",
+   "name": "Hide n Sneak\n1st (pax not stated), Planet Saijo Chuo Championship 2026, Dec 29, player マツ",
+   "msg": 66790,
+   "matchups": true
   }
  },
  "messages": [
@@ -1299,16 +1305,18 @@
    ],
    "what": "Japan tournament · Shimokitazawa CS · Dec 27 · 60 players",
    "at": "2026-12-30T06:00:53+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66790
+   ],
    "for": [
     "20261229-x2137771147987243421-1"
    ],
    "what": "Japan tournament · Planet Saijo Chuo Championship 2026 · Dec 29",
-   "at": "2026-12-30T06:00:59+08:00"
+   "at": "2026-12-30T06:01:02+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
