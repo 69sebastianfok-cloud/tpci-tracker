@@ -1365,6 +1365,14 @@
    "at": "2026-12-30T06:01:22+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261229-x2137852662297342099-1"
+   ],
+   "what": "Japan tournament · 12th Awa Kizuna Cup · Dec 29 · 55 teams",
+   "at": "2026-12-30T06:01:28+08:00"
+  }
+ ],
  "owed_text": []
 }
