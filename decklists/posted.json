@@ -1443,6 +1443,14 @@
    "at": "2026-12-30T06:02:06+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "reply:20261227-x2137191290081247513-1"
+   ],
+   "what": "matchup reply for Blaziken Dragapult",
+   "at": "2026-12-30T06:02:11+08:00"
+  }
+ ],
  "owed_text": []
 }
