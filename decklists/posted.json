@@ -324,8 +324,7 @@
      "msg": 66788,
      "matchups": false
     }
-   },
-   "next_page": 5
+   }
   },
   "2026-12-28": {
    "page": 1,
@@ -340,11 +339,10 @@
      "msg": 65681,
      "matchups": false
     }
-   },
-   "next_page": 1
+   }
   },
   "2026-12-29": {
-   "page": 0,
+   "page": 1,
    "decks": {
     "Pn9nNn-CjYzJe-inLLH6": {
      "name": "Alakazam\n1st place, City League BOOKOFF SUPER BAZAAR Seiyu Omori, Tokyo, Dec 29, player ゆっきー",
@@ -371,8 +369,7 @@
      "msg": 66786,
      "matchups": false
     }
-   },
-   "next_page": 1
+   }
   }
  },
  "events": {
