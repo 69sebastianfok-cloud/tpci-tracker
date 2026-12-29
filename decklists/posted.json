@@ -825,6 +825,12 @@
    "name": "Crushing Hammer Dragapult\nTeam placing: 2nd (pax not stated), Mori no Noroi Cup Year-End Tournament (2-player teams), Dec 29, player TG",
    "msg": 66794,
    "matchups": false
+  },
+  "20261229-x2137852662297342099-1": {
+   "day": "2026-12-29",
+   "name": "Slowking\nTeam placing: 2nd of 55 teams, 12th Awa Kizuna Cup, Dec 29, player ウェルダー",
+   "msg": 66795,
+   "matchups": true
   }
  },
  "messages": [
@@ -1363,16 +1369,18 @@
    ],
    "what": "Japan tournament · Mori no Noroi Cup Year-End Tournament (2-player teams) · Dec 29",
    "at": "2026-12-30T06:01:22+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66795
+   ],
    "for": [
     "20261229-x2137852662297342099-1"
    ],
    "what": "Japan tournament · 12th Awa Kizuna Cup · Dec 29 · 55 teams",
-   "at": "2026-12-30T06:01:28+08:00"
+   "at": "2026-12-30T06:01:31+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
