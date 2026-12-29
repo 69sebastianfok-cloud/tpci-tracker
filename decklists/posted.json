@@ -843,6 +843,12 @@
    "name": "Blaziken Dragapult\n4th of 137 players, 12th P-1 Grand Prix, Dec 29, player しょ",
    "msg": 66797,
    "matchups": true
+  },
+  "20261229-x2137912593620808187-1": {
+   "day": "2026-12-29",
+   "name": "Blaziken Dragapult\n1st (pax not stated), BALL Kumamoto Year-End Box Battle, Dec 29, player ツルノ タクミ",
+   "msg": 66798,
+   "matchups": false
   }
  },
  "messages": [
@@ -1403,16 +1409,18 @@
    ],
    "what": "Japan tournament · 12th P-1 Grand Prix · Dec 29 · 137 players",
    "at": "2026-12-30T06:01:42+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    66798
+   ],
    "for": [
     "20261229-x2137912593620808187-1"
    ],
    "what": "Japan tournament · BALL Kumamoto Year-End Box Battle · Dec 29",
-   "at": "2026-12-30T06:01:48+08:00"
+   "at": "2026-12-30T06:01:51+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
