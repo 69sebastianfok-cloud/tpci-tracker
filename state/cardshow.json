@@ -234,6 +234,19 @@
    "firstSeen": "2026-12-27",
    "changedAt": ""
   },
+  "the-sunday-card-show-by-collectfun-2027-01-31": {
+   "id": "the-sunday-card-show-by-collectfun-2027-01-31",
+   "name": "THE SUNDAY CARD SHOW by CollectFUN!",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "hours": "1pm–10pm",
+   "venue": "Grantral Mall",
+   "admission": "",
+   "url": "https://www.zayntcg.com/trade-shows",
+   "region": "Central",
+   "firstSeen": "2026-12-30",
+   "changedAt": ""
+  },
   "award-x-tcg-tradeshow-2027-02-08": {
    "id": "award-x-tcg-tradeshow-2027-02-08",
    "name": "Award X TCG Tradeshow",
@@ -427,6 +440,19 @@
    "url": "https://www.zayntcg.com/trade-shows",
    "region": "Central",
    "firstSeen": "2026-12-26",
+   "changedAt": ""
+  },
+  "award-x-tcg-tradeshow-2027-03-10": {
+   "id": "award-x-tcg-tradeshow-2027-03-10",
+   "name": "Award X TCG Tradeshow",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "hours": "11am–8pm",
+   "venue": "Tan Boon Liat Building",
+   "admission": "",
+   "url": "https://www.zayntcg.com/trade-shows",
+   "region": "Central",
+   "firstSeen": "2026-12-30",
    "changedAt": ""
   }
  },
