@@ -13,6 +13,19 @@
    "firstSeen": "2026-12-22",
    "changedAt": ""
   },
+  "tcg-card-culture-by-up-our-sleeves-2026-12-30": {
+   "id": "tcg-card-culture-by-up-our-sleeves-2026-12-30",
+   "name": "TCG | Card & Culture by Up Our Sleeves",
+   "start": "2026-12-30",
+   "end": "2026-12-31",
+   "hours": "11am–6pm",
+   "venue": "Hanoi Story Bar, 302 Beach Road, #01-03 The Concourse",
+   "admission": "Free entry",
+   "url": "https://tcgtalk.com/guides/singapore-pokemon-tradeshows-2026",
+   "region": "Central",
+   "firstSeen": "2026-12-31",
+   "changedAt": ""
+  },
   "award-x-tcg-tradeshow-2027-01-01": {
    "id": "award-x-tcg-tradeshow-2027-01-01",
    "name": "Award X TCG Tradeshow",
@@ -141,6 +154,19 @@
    "url": "https://www.zayntcg.com/trade-shows",
    "region": "Central",
    "firstSeen": "2026-12-22",
+   "changedAt": ""
+  },
+  "cardex-card-show-2027-01-16": {
+   "id": "cardex-card-show-2027-01-16",
+   "name": "CardEx Card Show",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "hours": "10am–8pm",
+   "venue": "Paya Lebar Kovan Community Club",
+   "admission": "",
+   "url": "https://www.zayntcg.com/trade-shows",
+   "region": "East",
+   "firstSeen": "2026-12-31",
    "changedAt": ""
   },
   "the-sunday-card-show-by-collectfun-2027-01-17": {
