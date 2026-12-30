@@ -339,8 +339,7 @@
      "msg": 65681,
      "matchups": false
     }
-   },
-   "next_page": 1
+   }
   },
   "2026-12-29": {
    "page": 1,
@@ -370,11 +369,10 @@
      "msg": 66786,
      "matchups": false
     }
-   },
-   "next_page": 1
+   }
   },
   "2026-12-30": {
-   "page": 0,
+   "page": 1,
    "decks": {
     "X2pMyp-BT2vxI-RXUSyE": {
      "name": "Crustle\n1st place, City League Dragon Star Nipponbashi 2, Osaka, Dec 30, player やぁすぅぅぅ",
@@ -401,8 +399,7 @@
      "msg": 67398,
      "matchups": true
     }
-   },
-   "next_page": 1
+   }
   }
  },
  "events": {
