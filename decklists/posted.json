@@ -906,6 +906,18 @@
    "name": "Slowking\n3rd (pax not stated), Ako Pokeca Club Year-End Box Battle, Dec 30, player YOU",
    "msg": 67405,
    "matchups": true
+  },
+  "20261230-x2138210319352893619-1": {
+   "day": "2026-12-30",
+   "name": "Mega Lucario\n1st of 32 players, 1st Saku Cup, Dec 30, player おおくぼ",
+   "msg": 67406,
+   "matchups": true
+  },
+  "20261230-x2138213990358745512-2": {
+   "day": "2026-12-30",
+   "name": "Hydrapple\n2nd of 32 players, 1st Saku Cup, Dec 30, player 太郎",
+   "msg": 67407,
+   "matchups": true
   }
  },
  "messages": [
@@ -1574,17 +1586,20 @@
    ],
    "what": "Japan tournament · Ako Pokeca Club Year-End Box Battle · Dec 30",
    "at": "2026-12-31T06:01:01+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67406,
+    67407
+   ],
    "for": [
     "20261230-x2138210319352893619-1",
     "20261230-x2138213990358745512-2"
    ],
    "what": "Japan tournament · 1st Saku Cup · Dec 30 · 32 players",
-   "at": "2026-12-31T06:01:07+08:00"
+   "at": "2026-12-31T06:01:09+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
