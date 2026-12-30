@@ -1600,6 +1600,14 @@
    "at": "2026-12-31T06:01:09+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261230-x2138222459623252168-1"
+   ],
+   "what": "Japan tournament · Toredan CS 2026 Championship · Dec 30 · 30 players",
+   "at": "2026-12-31T06:01:15+08:00"
+  }
+ ],
  "owed_text": []
 }
