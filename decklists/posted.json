@@ -948,6 +948,12 @@
    "name": "Hide n Sneak\n1st of 8 players, Card Shop Mangaku Year-End Box Battle, Dec 30, player エイヤミ",
    "msg": 67412,
    "matchups": false
+  },
+  "20261230-x2138288089605009539-1": {
+   "day": "2026-12-30",
+   "name": "Tera Toucannon\nTeam placing: 1st (pax not stated), Manpuku Cup 2026 (random teams of 3), Dec 30, player 森本（hicello）",
+   "msg": 67413,
+   "matchups": true
   }
  },
  "messages": [
@@ -1670,16 +1676,18 @@
    ],
    "what": "Japan tournament · Card Shop Mangaku Year-End Box Battle · Dec 30 · 8 players",
    "at": "2026-12-31T06:01:43+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67413
+   ],
    "for": [
     "20261230-x2138288089605009539-1"
    ],
    "what": "Japan tournament · Manpuku Cup 2026 (random teams of 3) · Dec 30",
-   "at": "2026-12-31T06:01:48+08:00"
+   "at": "2026-12-31T06:01:51+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
