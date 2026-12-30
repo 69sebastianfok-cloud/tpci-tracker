@@ -924,6 +924,18 @@
    "name": "Zoroark\n3rd of 30 players, Toredan CS 2026 Championship, Dec 30, player あきひろ",
    "msg": 67408,
    "matchups": true
+  },
+  "20261230-x2138238801734689161-1": {
+   "day": "2026-12-30",
+   "name": "Dragapult\n2nd of 120 players, 15th Misawa Cup, Dec 30, player Eight",
+   "msg": 67409,
+   "matchups": true
+  },
+  "20261230-x2138257523019071885-1": {
+   "day": "2026-12-30",
+   "name": "Crushing Hammer Dragapult\n3rd of 120 players, 15th Misawa Cup, Dec 30, player あっくん",
+   "msg": 67410,
+   "matchups": true
   }
  },
  "messages": [
@@ -1614,17 +1626,20 @@
    ],
    "what": "Japan tournament · Toredan CS 2026 Championship · Dec 30 · 30 players",
    "at": "2026-12-31T06:01:17+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67409,
+    67410
+   ],
    "for": [
     "20261230-x2138238801734689161-1",
     "20261230-x2138257523019071885-1"
    ],
    "what": "Japan tournament · 15th Misawa Cup · Dec 30 · 120 players",
-   "at": "2026-12-31T06:01:23+08:00"
+   "at": "2026-12-31T06:01:26+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
