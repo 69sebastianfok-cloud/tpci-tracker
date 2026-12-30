@@ -1,21 +1,38 @@
 name: merch-alerts
+
+# Pokemon physical merch alerts to topic 12590 (secret MERCH_BOT_TOKEN).
+# Posts as soon as the trawl saves something new to state/merch_queue.json.
 on:
+  # Switched on at go-live:
+  # push:
+  #   branches: [main]
+  #   paths: ["state/merch_queue.json"]
   workflow_dispatch:
     inputs:
       run_mode:
         type: choice
-        options: [probe, dry-run, post, seed]
-        default: probe
+        options: [dry-run, post]
+        default: dry-run
+
 permissions:
   contents: write
-  models: read
+
+concurrency:
+  group: merch-alerts
+  cancel-in-progress: false
+
 jobs:
-  run:
+  post:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests
-      - run: python scripts/merch_probe.py
-        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+      - name: Post merch alerts
+        env:
+          BOT_TOKEN: ${{ secrets.MERCH_BOT_TOKEN }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'push') && '0' || '1' }}
+        run: python scripts/merch_post.py
