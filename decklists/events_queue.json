@@ -1103,5 +1103,57 @@
   "img": "https://pbs.twimg.com/media/Hay5reGbwAA54sz?format=jpg&name=large",
   "matchups": "All rounds: Bomb Dragapult ✅, Festival Lead ✅, Mega Lucario Z ✅, Slop Box ✅, Mega Lucario Z ✅, Mega Excadrill ✅, Grimmsnarl ❌",
   "source": "https://x.com/hicello2/status/2138288089605009539"
+ },
+ "20261229-FFf5k5-Ul7Cr8-5wkVvb": {
+  "event": "5th Midori-ku Cup",
+  "place": "1st",
+  "team": false,
+  "team_record": "",
+  "pax": null,
+  "player": "ネギトロ",
+  "deck": "Mega Lucario Z Mega Excadrill",
+  "code": "FFf5k5-Ul7Cr8-5wkVvb",
+  "img": "",
+  "matchups": "",
+  "source": "https://x.com/yamamoripokemon/status/2137809379302986104"
+ },
+ "20261227-kV1FkV-L8XB9h-bFwvbk": {
+  "event": "Scramble Battle Kagawa (Trio)",
+  "place": "6-1",
+  "team": true,
+  "team_record": "",
+  "pax": null,
+  "player": "のあ",
+  "deck": "Alakazam Mega Absol Z",
+  "code": "kV1FkV-L8XB9h-bFwvbk",
+  "img": "",
+  "matchups": "All rounds: (opponent not named) ❌, Dragapult ✅, Slowking ✅, Mew Box ✅, Dudunsparce Dragapult ✅, Festival Lead ✅, Hydrapple ✅",
+  "source": "https://x.com/nnnxxxkkkk/status/2137145382274830822"
+ },
+ "20261226-1kvFVv-56uV5C-vkbkdV": {
+  "event": "Scramble Battle Kagawa (Solo)",
+  "place": "6-1",
+  "team": false,
+  "team_record": "",
+  "pax": null,
+  "player": "コサイトウ",
+  "deck": "Slowking",
+  "code": "1kvFVv-56uV5C-vkbkdV",
+  "img": "",
+  "matchups": "",
+  "source": "https://x.com/kosaitou09/status/2136765824639856662"
+ },
+ "20261230-x2138273382823342530-1": {
+  "event": "Card Shop Mangaku Year-End Box Battle",
+  "place": "1st",
+  "team": false,
+  "team_record": "",
+  "pax": 8,
+  "player": "エイヤミ",
+  "deck": "Hide n Sneak",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HaysTSKasAA9i39?format=jpg&name=large",
+  "matchups": "",
+  "source": "https://x.com/TCGmangaku/status/2138273382823342530"
  }
 }
