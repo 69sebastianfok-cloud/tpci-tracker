@@ -16,7 +16,7 @@ on:
         default: dry-run
       kind:
         type: choice
-        options: [alerts, weekly]
+        options: [alerts, weekly, list-images]
         default: alerts
       week_of:
         description: "Weekly preview: any date in the week (YYYY-MM-DD)"
@@ -44,7 +44,11 @@ jobs:
         run: |
           left=$(( $(date -u -d "22:00" +%s) - $(date -u +%s) ))
           if [ $left -gt 0 ] && [ $left -le 1800 ]; then sleep $left; fi
+      - name: List photos found on the linked pages
+        if: github.event.inputs.kind == 'list-images'
+        run: python scripts/merch_images.py
       - name: Post merch alerts
+        if: github.event.inputs.kind != 'list-images'
         env:
           BOT_TOKEN: ${{ secrets.MERCH_BOT_TOKEN }}
           DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name != 'workflow_dispatch') && '0' || '1' }}
