@@ -1528,6 +1528,14 @@
    "at": "2026-12-31T06:00:36+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261230-x2138208379688636579-1"
+   ],
+   "what": "Japan tournament · Harun Cup Akita · Dec 30 · 94 players",
+   "at": "2026-12-31T06:00:42+08:00"
+  }
+ ],
  "owed_text": []
 }
