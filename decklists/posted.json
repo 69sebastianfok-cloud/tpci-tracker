@@ -918,6 +918,12 @@
    "name": "Hydrapple\n2nd of 32 players, 1st Saku Cup, Dec 30, player 太郎",
    "msg": 67407,
    "matchups": true
+  },
+  "20261230-x2138222459623252168-1": {
+   "day": "2026-12-30",
+   "name": "Zoroark\n3rd of 30 players, Toredan CS 2026 Championship, Dec 30, player あきひろ",
+   "msg": 67408,
+   "matchups": true
   }
  },
  "messages": [
@@ -1598,16 +1604,18 @@
    ],
    "what": "Japan tournament · 1st Saku Cup · Dec 30 · 32 players",
    "at": "2026-12-31T06:01:09+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67408
+   ],
    "for": [
     "20261230-x2138222459623252168-1"
    ],
    "what": "Japan tournament · Toredan CS 2026 Championship · Dec 30 · 30 players",
-   "at": "2026-12-31T06:01:15+08:00"
+   "at": "2026-12-31T06:01:17+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
