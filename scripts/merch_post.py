@@ -2,7 +2,8 @@
 
 The trawl (a Claude scheduled task) writes state/merch_queue.json: {id: entry}
   entry = {"region": "JP" (Pokemon Center Japan) | "SG" | "OTHER" (other shops and countries),
-           "also": true for a Singapore item that is not from Pokemon Center Singapore itself, "kind": "NEW"|"RESTOCK"|"LOTTERY"|"LOTTERY RESTOCK"|"PREORDER"|"SINGAPORE"|"UPDATE", "title": str, "shop": str,
+           "tcg": true for any trading card product or card accessory (then "pokemon_center": true is required:
+           Sebastian only wants TCG products sold by official Pokemon Center stores), "also": true for a Singapore item that is not from Pokemon Center Singapore itself, "kind": "NEW"|"RESTOCK"|"LOTTERY"|"LOTTERY RESTOCK"|"PREORDER"|"SINGAPORE"|"UPDATE", "title": str, "shop": str,
            "items": [{"name": str, "price": number|null, "cur": "JPY"|"SGD"|"USD"|...}],
            "times": [{"label": str, "at": "YYYY-MM-DDTHH:MM" or "YYYY-MM-DD", "to": same or "", "tz": "JST"|"SGT"}],
            "images": [https photo url, or a file saved in state/merch_img/], product photos only,
@@ -109,6 +110,10 @@ def problems(id_, e):
         bad.append("link")
     if e.get("region") not in ("JP", "SG", "OTHER"):
         bad.append("region")
+    if not isinstance(e.get("tcg"), bool):
+        bad.append("tcg true/false")
+    elif e["tcg"] and e.get("pokemon_center") is not True:
+        bad.append("TCG product not sold by an official Pokemon Center")
     if e.get("kind") not in ICON:
         bad.append("kind value")
     return bad
@@ -252,7 +257,9 @@ def post(text, images, preview=None):
         media = [{"type": "photo", "media": f"attach://p{i}", **(cap if i == 0 else {})} for i in range(len(pics))]
         r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMediaGroup", data={**data, "media": json.dumps(media)},
                           files={f"p{i}": (f"p{i}.jpg", b) for i, b in enumerate(pics)}, timeout=180).json()
-    print("album sent", r.get("ok"), len(pics), r.get("description", ""))
+    got = r.get("result") or []
+    ids = [m.get("message_id") for m in (got if isinstance(got, list) else [got])]
+    print("album sent", r.get("ok"), len(pics), ids, r.get("description", ""))
     time.sleep(5)
     if not r.get("ok") or not fits:
         return send(text, None if r.get("ok") else preview)
