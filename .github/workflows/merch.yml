@@ -7,12 +7,21 @@ on:
   # push:
   #   branches: [main]
   #   paths: ["state/merch_queue.json"]
+  # schedule:
+  #   - cron: "30 21 * * 0"   # Monday 5:30am SGT, held until 6:00am: the week's list
   workflow_dispatch:
     inputs:
       run_mode:
         type: choice
         options: [dry-run, post]
         default: dry-run
+      kind:
+        type: choice
+        options: [alerts, weekly]
+        default: alerts
+      week_of:
+        description: "Weekly preview: any date in the week (YYYY-MM-DD)"
+        default: ""
 
 permissions:
   contents: write
@@ -24,15 +33,22 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests
+      - name: Hold until 6am Singapore
+        if: github.event_name == 'schedule'
+        run: |
+          left=$(( $(date -u -d "22:00" +%s) - $(date -u +%s) ))
+          if [ $left -gt 0 ] && [ $left -le 1800 ]; then sleep $left; fi
       - name: Post merch alerts
         env:
           BOT_TOKEN: ${{ secrets.MERCH_BOT_TOKEN }}
-          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name == 'push') && '0' || '1' }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name != 'workflow_dispatch') && '0' || '1' }}
+          MODE: ${{ (github.event.inputs.kind == 'weekly' || github.event_name == 'schedule') && 'weekly' || 'alerts' }}
+          WEEK_OF: ${{ github.event.inputs.week_of }}
         run: python scripts/merch_post.py

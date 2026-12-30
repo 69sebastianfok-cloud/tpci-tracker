@@ -6,7 +6,8 @@ The trawl (a Claude scheduled task) writes state/merch_queue.json: {id: entry}
            "times": [{"label": str, "at": "YYYY-MM-DDTHH:MM" or "YYYY-MM-DD", "to": same or "", "tz": "JST"|"SGT"}],
            "closes": ISO like "at" or "", "needs": [str], "links": [{"label": str, "url": str}], "source": url}
 Times are converted to Singapore time and prices to S$ here, never by hand. Items whose "closes" has passed are skipped.
-Env: BOT_TOKEN, DRY_RUN=1 prints only. Writes only state/merch_posted.json, saved before each send.
+MODE=alerts posts each new entry once; MODE=weekly posts Monday's list of what is dated in that week.
+Env: BOT_TOKEN, DRY_RUN=1 prints only, WEEK_OF=YYYY-MM-DD (weekly preview for the week holding that date). Writes only state/merch_posted.json, saved before each send.
 """
 import datetime as dt
 import html
@@ -117,6 +118,78 @@ def save(posted, msg):
     sys.exit("could not save posted state; stopping so nothing posts twice")
 
 
+def weekly(queue, fx, monday):
+    """Everything dated Mon-Sun, by day, then what is dated in the three weeks after."""
+    sunday, later_end = monday + dt.timedelta(days=6), monday + dt.timedelta(days=27)
+    days, running, later = {}, [], []
+    for e in queue.values():
+        tz_items = e.get("items") or []
+        ps = {price(i, fx) for i in tz_items if i.get("price")}
+        cost = f" · {ps.pop()}" + (" each" if len(tz_items) > 1 else "") if len(ps) == 1 else (" · various prices" if ps else "")
+        url = next(l["url"] for l in e["links"] if l["url"].startswith("https://"))
+        name = f'<a href="{html.escape(url)}">{esc(e["title"])}</a>'
+        future = []
+        for t in e.get("times") or []:
+            tz = t.get("tz", "JST")
+            d, timed = parse(t["at"], tz)
+            when = f", {clock(d)} SGT" if timed else ""
+            until = f" (until {show(t['to'], tz)})" if t.get("to") else ""
+            if monday <= d.date() <= sunday:
+                days.setdefault(d.date(), []).append((not timed, d, f"• {name}\n   {esc(t['label'])}{when}{until}{cost}\n   {esc(e['shop'])}"))
+            elif d.date() < monday and t.get("to") and parse(t["to"], tz)[0].date() >= monday:
+                running.append(f"• {name}\n   {esc(t['label'])}, still on until {show(t['to'], tz)}{cost}")
+            elif sunday < d.date() <= later_end:
+                future.append(d)
+        dated = any(parse(t["at"], t.get("tz", "JST"))[0].date() <= sunday for t in e.get("times") or [])
+        if future and not dated:
+            later.append((min(future), f"• {min(future):%a} {min(future).day} {min(future):%b}: {name}{cost}"))
+        if e.get("closes") and not any(t.get("to") == e["closes"] for t in e.get("times") or []):
+            d, timed = parse(e["closes"], e.get("closes_tz", "JST"))
+            if monday <= d.date() <= sunday:
+                days.setdefault(d.date(), []).append((not timed, d, f"• ⏰ {name}: closes{', ' + clock(d) + ' SGT' if timed else ' today'}"))
+    head = f"🗓 <b>Pokémon merch this week: {monday.day} {monday:%b} to {sunday.day} {sunday:%b}</b>"
+    blocks = [head]
+    if not days and not running:
+        blocks.append("Nothing dated for this week so far. New drops and restocks will be posted here as they are announced.")
+    for d in sorted(days):
+        blocks.append(f"<b>{d:%A} {d.day} {d:%b}</b>\n" + "\n".join(x[2] for x in sorted(days[d], key=lambda x: x[:2])))
+    if running:
+        blocks.append("<b>Still open</b>\n" + "\n".join(running))
+    if later:
+        blocks.append("<b>Coming up</b>\n" + "\n".join(x[1] for x in sorted(later)))
+    blocks.append("<i>S$ is approximate at today's rate, before shipping, GST or proxy fees. Tap a name for its page.</i>")
+    msgs = [""]
+    for b in blocks:
+        if msgs[-1] and len(msgs[-1]) + len(b) > 3900:
+            msgs.append("")
+        msgs[-1] = (msgs[-1] + "\n\n" + b).strip()
+    return msgs
+
+
+def send(text, preview=None):
+    r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage", timeout=60, json={
+        "chat_id": CHAT_ID, "message_thread_id": int(THREAD_ID), "text": text[:4096], "parse_mode": "HTML",
+        "link_preview_options": {"url": preview, "prefer_large_media": True} if preview else {"is_disabled": True}}).json()
+    print("sent", r.get("ok"), (r.get("result") or {}).get("message_id"), r.get("description", ""))
+    time.sleep(4)
+
+
+def main_weekly():
+    queue = {k: e for k, e in load(QUEUE).items() if not problems(k, e)}
+    day = dt.date.fromisoformat(os.environ["WEEK_OF"]) if os.environ.get("WEEK_OF") else dt.datetime.now(SGT).date()
+    monday = day - dt.timedelta(days=day.weekday())
+    fx = rates({i.get("cur", "JPY") for e in queue.values() for i in e.get("items") or []})
+    msgs, posted, key = weekly(queue, fx, monday), load(POSTED), f"weekly-{monday}"
+    if DRY:
+        return print("\n=====\n".join(["--- DRY weekly to post;"] + msgs))
+    if key in posted or not TOKEN:
+        return print("weekly already sent" if key in posted else "MERCH_BOT_TOKEN is not set yet; nothing sent")
+    posted[key] = dt.datetime.now(SGT).date().isoformat()
+    save(posted, "Merch weekly list sent")
+    for m in msgs:
+        send(m)
+
+
 def main():
     queue, posted, now = load(QUEUE), load(POSTED), dt.datetime.now(SGT)
     todo = []
@@ -146,12 +219,9 @@ def main():
         posted[id_] = now.date().isoformat()
         save(posted, "Merch alert sent")
         first = next(l["url"] for l in e["links"] if l["url"].startswith("https://"))
-        r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage", timeout=60, json={
-            "chat_id": CHAT_ID, "message_thread_id": int(THREAD_ID), "text": text[:4096], "parse_mode": "HTML",
-            "link_preview_options": {"url": first, "prefer_large_media": True}}).json()
-        print("sent", id_, r.get("ok"), (r.get("result") or {}).get("message_id"), r.get("description", ""))
-        time.sleep(4)
+        print(id_, end=" ")
+        send(text, first)
 
 
 if __name__ == "__main__":
-    main()
+    main_weekly() if os.environ.get("MODE") == "weekly" else main()
