@@ -882,6 +882,12 @@
    "name": "Blaziken Dragapult\n1st (pax not stated), BALL Kumamoto Year-End Box Battle, Dec 29, player ツルノ タクミ",
    "msg": 66798,
    "matchups": false
+  },
+  "20261229-FFf5k5-Ul7Cr8-5wkVvb": {
+   "day": "2026-12-29",
+   "name": "Mega Lucario Z Mega Excadrill\n1st (pax not stated), 5th Midori-ku Cup, Dec 29, player ネギトロ",
+   "msg": 67402,
+   "matchups": false
   }
  },
  "messages": [
@@ -1510,16 +1516,18 @@
    ],
    "what": "details for Other winning decks · 5 winning lists · City League Dec 30",
    "at": "2026-12-31T06:00:27+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67402
+   ],
    "for": [
     "20261229-FFf5k5-Ul7Cr8-5wkVvb"
    ],
    "what": "Japan tournament · 5th Midori-ku Cup · Dec 29",
-   "at": "2026-12-31T06:00:34+08:00"
+   "at": "2026-12-31T06:00:36+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
