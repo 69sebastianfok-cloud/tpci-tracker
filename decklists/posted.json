@@ -900,6 +900,12 @@
    "name": "Prism Box\n2nd (pax not stated), 69th Moochii Cup, Dec 30, player ありぽけ",
    "msg": 67404,
    "matchups": true
+  },
+  "20261230-x2138208956413853809-1": {
+   "day": "2026-12-30",
+   "name": "Slowking\n3rd (pax not stated), Ako Pokeca Club Year-End Box Battle, Dec 30, player YOU",
+   "msg": 67405,
+   "matchups": true
   }
  },
  "messages": [
@@ -1558,16 +1564,18 @@
    ],
    "what": "Japan tournament · 69th Moochii Cup · Dec 30",
    "at": "2026-12-31T06:00:53+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67405
+   ],
    "for": [
     "20261230-x2138208956413853809-1"
    ],
    "what": "Japan tournament · Ako Pokeca Club Year-End Box Battle · Dec 30",
-   "at": "2026-12-31T06:00:58+08:00"
+   "at": "2026-12-31T06:01:01+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
