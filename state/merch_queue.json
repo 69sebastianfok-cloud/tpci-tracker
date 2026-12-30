@@ -359,5 +359,44 @@
    "https://media.nownews.com/nn_media/thumbnail/2026/12/1798437118604-ba93f81b63dc48dcb02acbd6f251326f-800x800.webp",
    "https://media.nownews.com/nn_media/thumbnail/2026/12/1798437186158-9561753acc95499b8188529cf7fddbf5-800x800.webp"
   ]
+ },
+ "20261226-sanei-pokopia-mascots": {
+  "region": "OTHER",
+  "tcg": false,
+  "kind": "NEW",
+  "title": "Pokémon Pokopia mascot plush: 5 Ditto designs and a pale Pikachu (San-ei Boeki)",
+  "shop": "Japanese online shops (Amazon Japan, Rakuten and others)",
+  "items": [
+   {
+    "name": "Mascot plush, 6 designs, each",
+    "price": 2200,
+    "cur": "JPY"
+   }
+  ],
+  "times": [
+   {
+    "label": "Release date",
+    "at": "2026-12-26",
+    "to": "",
+    "tz": "JST"
+   }
+  ],
+  "closes": "",
+  "needs": [
+   "Ditto as a human (hat or cap), as Lapras, as Dragonite, and with Drifloon",
+   "About 10 to 18 cm tall"
+  ],
+  "links": [
+   {
+    "label": "Line-up and photos (GAME Watch, Japanese)",
+    "url": "https://game.watch.impress.co.jp/docs/news/2163585.html"
+   },
+   {
+    "label": "Sizes and photos (Nijimen, Japanese)",
+    "url": "https://nijimen.kusuguru.co.jp/articles/693188"
+   }
+  ],
+  "source": "https://game.watch.impress.co.jp/docs/news/2163585.html",
+  "images": []
  }
 }
