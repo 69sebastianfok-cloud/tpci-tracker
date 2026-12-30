@@ -1544,6 +1544,14 @@
    "at": "2026-12-31T06:00:45+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261230-x2138208807490834884-1"
+   ],
+   "what": "Japan tournament · 69th Moochii Cup · Dec 30",
+   "at": "2026-12-31T06:00:50+08:00"
+  }
+ ],
  "owed_text": []
 }
