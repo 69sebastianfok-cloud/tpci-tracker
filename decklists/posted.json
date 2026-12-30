@@ -942,6 +942,12 @@
    "name": "Archaludon\n2nd of 88 players, 9th Mitapoke Cup, Dec 30, player もーりー",
    "msg": 67411,
    "matchups": true
+  },
+  "20261230-x2138273382823342530-1": {
+   "day": "2026-12-30",
+   "name": "Hide n Sneak\n1st of 8 players, Card Shop Mangaku Year-End Box Battle, Dec 30, player エイヤミ",
+   "msg": 67412,
+   "matchups": false
   }
  },
  "messages": [
@@ -1654,16 +1660,18 @@
    ],
    "what": "Japan tournament · 9th Mitapoke Cup · Dec 30 · 88 players",
    "at": "2026-12-31T06:01:34+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67412
+   ],
    "for": [
     "20261230-x2138273382823342530-1"
    ],
    "what": "Japan tournament · Card Shop Mangaku Year-End Box Battle · Dec 30 · 8 players",
-   "at": "2026-12-31T06:01:39+08:00"
+   "at": "2026-12-31T06:01:43+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
