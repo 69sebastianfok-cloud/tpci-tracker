@@ -1,7 +1,7 @@
 {
   "events": {
     "pokemon-atlanta-2027": {
-      "status": "Open",
+      "status": "See RK9",
       "reg_opens": "",
       "reg_closes": "January 13, 2027 11:59 PM EST",
       "fees": "Junior $40.00 · Senior $40.00 · Masters $80.00",
@@ -11,7 +11,7 @@
       "start": "2027-01-15"
     },
     "pokemon-sydney-2027": {
-      "status": "Open",
+      "status": "See RK9",
       "reg_opens": "",
       "reg_closes": "January 13, 2027 11:59 PM AEDT",
       "fees": "Junior A$45.00 · Senior A$45.00 · Masters A$55.00",
@@ -71,7 +71,7 @@
       "start": "2027-02-26"
     },
     "pokemon-santiago-2027": {
-      "status": "See RK9",
+      "status": "Open",
       "reg_opens": "",
       "reg_closes": "February 24, 2027 23:59 -03",
       "fees": "Junior US$45.00 · Senior US$45.00 · Masters US$55.00",
