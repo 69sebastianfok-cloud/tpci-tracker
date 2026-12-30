@@ -936,6 +936,12 @@
    "name": "Crushing Hammer Dragapult\n3rd of 120 players, 15th Misawa Cup, Dec 30, player あっくん",
    "msg": 67410,
    "matchups": true
+  },
+  "20261230-x2138251440846237966-1": {
+   "day": "2026-12-30",
+   "name": "Archaludon\n2nd of 88 players, 9th Mitapoke Cup, Dec 30, player もーりー",
+   "msg": 67411,
+   "matchups": true
   }
  },
  "messages": [
@@ -1638,16 +1644,18 @@
    ],
    "what": "Japan tournament · 15th Misawa Cup · Dec 30 · 120 players",
    "at": "2026-12-31T06:01:26+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67411
+   ],
    "for": [
     "20261230-x2138251440846237966-1"
    ],
    "what": "Japan tournament · 9th Mitapoke Cup · Dec 30 · 88 players",
-   "at": "2026-12-31T06:01:31+08:00"
+   "at": "2026-12-31T06:01:34+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
