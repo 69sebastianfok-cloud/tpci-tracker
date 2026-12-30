@@ -515,5 +515,35 @@
   "archetype": "Puni-Puni Circle (ぷにぷにサークル)",
   "img": "https://pbs.twimg.com/media/HasCablakAARYP_?format=jpg&name=large",
   "source": "https://x.com/TSUTAYA1462/status/2137805107622470092"
+ },
+ "20261230-x2138163464283811982-1": {
+  "event": "Extra Battle Day (shop events, Japan)",
+  "format": "Expanded",
+  "region": "Japan",
+  "place": "1st",
+  "pax": 11,
+  "player": "poyonight · TSUTAYA Linoas Yao, Dec 30",
+  "deck": "Regidrago VSTAR",
+  "archetype": "Regidrago VSTAR",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HaxIVXHasAAP-s6?format=jpg&name=large",
+  "matchups": "",
+  "source": "https://x.com/tsutayalinoas/status/2138163464283811982",
+  "matchups_source": ""
+ },
+ "20261228-x2137754934384775314-1": {
+  "event": "Sully's GLC",
+  "format": "GLC",
+  "region": "Sully's (location not stated)",
+  "place": "1st",
+  "pax": null,
+  "player": "Aaron M (@mutantnoise)",
+  "deck": "Fighting type (Drill Mill)",
+  "archetype": "Fighting type",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HarUpWGWwAA8yRz?format=jpg&name=large",
+  "matchups": "All rounds: Toucannon ✅, Electivire ✅, Zoroark/Garbodor ✅",
+  "source": "https://x.com/mutantnoise/status/2137754934384775314",
+  "matchups_source": "https://x.com/mutantnoise/status/2137754934384775314"
  }
 }
