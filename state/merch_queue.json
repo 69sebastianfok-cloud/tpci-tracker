@@ -50,7 +50,12 @@
    }
   ],
   "source": "https://www.pokemon.co.jp/goods/2026/12/261225_to01.html",
-  "region": "JP"
+  "region": "JP",
+  "images": [
+   "https://www.pokemon.co.jp/PostImages/102f7335c1afd077108fed9842519a3310ae44e6.jpg",
+   "https://www.pokemon.co.jp/PostImages/e0b5bc489c635e17b3b173d281549bd75c51bd5e.jpg",
+   "https://www.pokemon.co.jp/PostImages/1e34133c4950cab656594c0a8d7f785b38e75acf.jpg"
+  ]
  },
  "20270105-joshin-30th-celebration": {
   "kind": "LOTTERY RESTOCK",
@@ -89,7 +94,10 @@
    }
   ],
   "source": "https://x.com/pokecamatomeru/status/2138129859327222222",
-  "region": "OTHER"
+  "region": "OTHER",
+  "images": [
+   "state/merch_img/20270105-joshin-30th-celebration.jpg"
+  ]
  },
  "20270116-pco-fragment-yarn-shop": {
   "kind": "NEW",
@@ -126,7 +134,10 @@
    }
   ],
   "source": "https://x.com/pokemoncenterPR/status/2136386516951724248",
-  "region": "JP"
+  "region": "JP",
+  "images": [
+   "https://i.ytimg.com/vi/xvCVrlNYJ6I/hqdefault.jpg"
+  ]
  },
  "20261203-pco-timeless-adventure-stickers": {
   "region": "JP",
@@ -174,7 +185,10 @@
     "url": "https://isshoniholiday.pokemon.co.jp/"
    }
   ],
-  "source": "https://isshoniholiday.pokemon.co.jp/"
+  "source": "https://isshoniholiday.pokemon.co.jp/",
+  "images": [
+   "https://isshoniholiday.pokemon.co.jp/images/vol02_pta_bonus.jpg"
+  ]
  },
  "20270107-jewel-30th-plush-collection": {
   "region": "SG",
@@ -212,7 +226,10 @@
    }
   ],
   "source": "https://www.jewelchangiairport.com/en/promotion/Jewel-Celebrates-Pokemon30-Anniversary.html",
-  "also": true
+  "also": true,
+  "images": [
+   "https://www.jewelchangiairport.com/content/dam/jca-project/promotions/pokemon%20pwp.png"
+  ]
  },
  "20261228-bandai-pokemon-kids-30th": {
   "region": "OTHER",
@@ -244,7 +261,10 @@
     "url": "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html"
    }
   ],
-  "source": "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html"
+  "source": "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html",
+  "images": [
+   "https://www.bandai.co.jp/candy/published/bnc_files/product/rmR/0000004996301eGFMOthgn2VmXyasKEOX0bd5y4dxtT2CrmR.jpg"
+  ]
  },
  "20261226-bandai-change-zygarde": {
   "region": "OTHER",
@@ -274,7 +294,10 @@
     "url": "https://toy.bandai.co.jp/ja/series/pokemonchange/"
    }
   ],
-  "source": "https://toy.bandai.co.jp/ja/series/pokemonchange/"
+  "source": "https://toy.bandai.co.jp/ja/series/pokemonchange/",
+  "images": [
+   "https://toy.bandai.co.jp/ja/series/pokemonchange/images/img_item_thumb07.png"
+  ]
  },
  "20270104-korea-wooloo-playmat": {
   "region": "OTHER",
@@ -309,7 +332,10 @@
     "url": "https://x.com/pokecamatomeru/status/2138076862790406436"
    }
   ],
-  "source": "https://x.com/pokecamatomeru/status/2138076862790406436"
+  "source": "https://x.com/pokecamatomeru/status/2138076862790406436",
+  "images": [
+   "state/merch_img/20270104-korea-wooloo-playmat.jpg"
+  ]
  },
  "20270115-us-valentines-box": {
   "region": "OTHER",

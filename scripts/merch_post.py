@@ -5,6 +5,7 @@ The trawl (a Claude scheduled task) writes state/merch_queue.json: {id: entry}
            "also": true for a Singapore item that is not from Pokemon Center Singapore itself, "kind": "NEW"|"RESTOCK"|"LOTTERY"|"LOTTERY RESTOCK"|"PREORDER"|"SINGAPORE"|"UPDATE", "title": str, "shop": str,
            "items": [{"name": str, "price": number|null, "cur": "JPY"|"SGD"|"USD"|...}],
            "times": [{"label": str, "at": "YYYY-MM-DDTHH:MM" or "YYYY-MM-DD", "to": same or "", "tz": "JST"|"SGT"}],
+           "images": [https photo url, or a file saved in state/merch_img/], product photos only,
            "closes": ISO like "at" or "", "needs": [str], "links": [{"label": str, "url": str}], "source": url}
 Times are converted to Singapore time and prices to S$ here, never by hand. Items whose "closes" has passed are skipped.
 MODE=alerts posts each new entry once; MODE=weekly posts Monday's list of what is dated in that week.
@@ -12,14 +13,17 @@ Env: BOT_TOKEN, DRY_RUN=1 prints only, WEEK_OF=YYYY-MM-DD (weekly preview for th
 """
 import datetime as dt
 import html
+import io
 import json
 import os
+import re
 import subprocess
 import sys
 import time
 from pathlib import Path
 
 import requests
+from PIL import Image
 
 TOKEN = os.environ.get("BOT_TOKEN", "")
 CHAT_ID, THREAD_ID = "-1002721945854", os.environ.get("THREAD_ID", "12590")
@@ -170,34 +174,89 @@ def card(e, fx, monday):
     return "\n".join(out)
 
 
+def seen_len(text):
+    """Length as Telegram counts it: after the formatting tags are read, in UTF-16 units."""
+    return len(html.unescape(re.sub(r"<[^>]+>", "", text)).encode("utf-16-le")) // 2
+
+
 def weekly(queue, fx, monday):
-    sunday = monday + dt.timedelta(days=6)
-    blocks = [f"🗓 <b>Weekly Pokémon merch update: {monday.day} {monday:%b} to {sunday.day} {sunday:%b}</b>"]
+    """[(caption, photos)]: at least one post per part; a long part is split so photos stay beside their text."""
+    sunday, posts = monday + dt.timedelta(days=6), []
+    title = f"🗓 <b>Weekly Pokémon merch update: {monday.day} {monday:%b} to {sunday.day} {sunday:%b}</b>"
+    foot = "<i>S$ is approximate at today's rate, before shipping, GST or proxy fees. Tap a name for its page.</i>"
     for code, head in REGIONS:
-        got = {"week": [], "later": []}
-        own = False
+        got, own = {"week": [], "later": []}, False
         for id_, e in queue.items():
             where, when = place(e, monday)
             if e.get("region", "OTHER") == code and where:
-                got[where].append((when, id_, card(e, fx, monday)))
+                got[where].append((when, id_, card(e, fx, monday), e.get("images") or []))
                 own = own or not e.get("also")
-        blocks.append(f"<b>{head}</b>")
+        text, pics = (title + "\n\n" if code == "JP" else "") + f"<b>{head}</b>", []
         if not own:
-            blocks[-1] += "\nNo news this week."
-        for key, label in (("week", "This week" if own else "Also in Singapore this week"), ("later", "Coming up")):
-            rows = [x[2] for x in sorted(got[key])]
-            if rows:
-                rows[0] = f"<u>{label}</u>\n" + rows[0]
-                blocks += rows
-            elif own and key == "week":
-                blocks.append("<u>This week</u>\nNo news.")
-    blocks.append("<i>S$ is approximate at today's rate, before shipping, GST or proxy fees. Tap a name for its page.</i>")
-    msgs = [""]
-    for b in blocks:
-        if msgs[-1] and len(msgs[-1]) + len(b) > 3900:
-            msgs.append("")
-        msgs[-1] = (msgs[-1] + "\n\n" + b).strip()
-    return msgs
+            text += "\nNo news this week."
+        for key, label in (("week", "This week" if own else "Also in Singapore this week"),
+                           ("later", "Coming up" if own else "Also in Singapore, coming up")):
+            rows = sorted(got[key], key=lambda x: x[:2])
+            if not rows and own and key == "week":
+                text += "\n\n<u>This week</u>\nNo news."
+            for n, (_, _, body, imgs) in enumerate(rows):
+                add = (f"<u>{label}</u>\n" if n == 0 else "") + body
+                if pics and (seen_len(text + add) > 960 - (seen_len(foot) if code == "OTHER" else 0) or len(pics) + len(imgs) > 10):
+                    posts.append((text, pics))
+                    text, pics = f"<b>{head}</b> (continued)", []
+                    add = f"<u>{label}</u>\n" + body
+                text, pics = text + "\n\n" + add, pics + imgs[:4]
+        posts.append((text, pics))
+    posts[-1] = (posts[-1][0] + "\n\n" + foot, posts[-1][1])
+    return posts
+
+
+def photo(src):
+    """JPEG bytes of a product photo, or None."""
+    try:
+        if src.startswith("https://"):
+            r = requests.get(src, timeout=40, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) Chrome/126 Safari/537.36"})
+            r.raise_for_status()
+            raw = r.content
+        else:
+            path = (Path("state/merch_img") / Path(src).name)
+            raw = path.read_bytes()
+        im = Image.open(io.BytesIO(raw)).convert("RGBA")
+        if min(im.size) < 150:
+            raise ValueError(f"too small {im.size}")
+        flat = Image.new("RGB", im.size, "white")
+        flat.paste(im, mask=im.getchannel("A"))
+        flat.thumbnail((1600, 1600))
+        out = io.BytesIO()
+        flat.save(out, "JPEG", quality=90)
+        print("photo ok", flat.size, src[-70:])
+        return out.getvalue()
+    except Exception as e:  # noqa: BLE001
+        print("photo skipped", src[-90:], type(e).__name__, str(e)[:100])
+        return None
+
+
+def post(text, images, preview=None):
+    """An album with the text as its caption; plain text if there are no usable photos."""
+    pics = [p for p in (photo(i) for i in images[:10]) if p]
+    if DRY:
+        return print(f"--- DRY {len(pics)} photos, {seen_len(text)} characters\n{text}\n")
+    if not pics:
+        return send(text, preview)
+    fits = seen_len(text) <= 1024
+    cap = {"caption": text if fits else text.split("\n\n")[0], "parse_mode": "HTML"}
+    data = {"chat_id": CHAT_ID, "message_thread_id": THREAD_ID}
+    if len(pics) == 1:
+        r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendPhoto", data={**data, **cap}, files={"photo": ("p.jpg", pics[0])}, timeout=120).json()
+    else:
+        media = [{"type": "photo", "media": f"attach://p{i}", **(cap if i == 0 else {})} for i in range(len(pics))]
+        r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMediaGroup", data={**data, "media": json.dumps(media)},
+                          files={f"p{i}": (f"p{i}.jpg", b) for i, b in enumerate(pics)}, timeout=180).json()
+    print("album sent", r.get("ok"), len(pics), r.get("description", ""))
+    time.sleep(5)
+    if not r.get("ok") or not fits:
+        return send(text, None if r.get("ok") else preview)
+    return True
 
 
 def send(text, preview=None):
@@ -206,6 +265,7 @@ def send(text, preview=None):
         "link_preview_options": {"url": preview, "prefer_large_media": True} if preview else {"is_disabled": True}}).json()
     print("sent", r.get("ok"), (r.get("result") or {}).get("message_id"), r.get("description", ""))
     time.sleep(4)
+    return bool(r.get("ok"))
 
 
 def main_weekly():
@@ -214,14 +274,18 @@ def main_weekly():
     monday = day - dt.timedelta(days=day.weekday())
     fx = rates({i.get("cur", "JPY") for e in queue.values() for i in e.get("items") or []})
     msgs, posted, key = weekly(queue, fx, monday), load(POSTED), f"weekly-{monday}"
+    old = os.environ.get("REPLACE", "")
     if DRY:
-        return print("\n=====\n".join(["--- DRY weekly to post;"] + msgs))
-    if key in posted or not TOKEN:
+        for text, imgs in msgs:
+            post(text, imgs)
+        return
+    if (key in posted and not old) or not TOKEN:
         return print("weekly already sent" if key in posted else "MERCH_BOT_TOKEN is not set yet; nothing sent")
-    posted[key] = dt.datetime.now(SGT).date().isoformat()
+    posted[key] = dt.datetime.now(SGT).isoformat(timespec='minutes')
     save(posted, "Merch weekly list sent")
-    for m in msgs:
-        send(m)
+    if all([post(text, imgs) for text, imgs in msgs]) and old.isdigit():
+        r = requests.post(f"https://api.telegram.org/bot{TOKEN}/deleteMessage", json={"chat_id": CHAT_ID, "message_id": int(old)}, timeout=60).json()
+        print("old post removed", r.get("ok"), r.get("description", ""))
 
 
 def main():
@@ -248,13 +312,14 @@ def main():
     for id_, e in todo[:MAX_PER_RUN]:
         text = render(e, fx)
         if DRY:
-            print(f"--- DRY {id_} ({len(text)} chars)\n{text}\n")
+            print("--- DRY", id_)
+            post(text, e.get("images") or [])
             continue
         posted[id_] = now.date().isoformat()
         save(posted, "Merch alert sent")
         first = next(l["url"] for l in e["links"] if l["url"].startswith("https://"))
         print(id_, end=" ")
-        send(text, first)
+        post(text, e.get("images") or [], first)
 
 
 if __name__ == "__main__":

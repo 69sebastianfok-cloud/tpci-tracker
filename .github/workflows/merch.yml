@@ -22,6 +22,10 @@ on:
         description: "Weekly preview: any date in the week (YYYY-MM-DD)"
         default: ""
 
+      replace:
+        description: "Weekly only: message id of our own post to remove once the new one is out"
+        default: ""
+
 permissions:
   contents: write
 
@@ -38,7 +42,7 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install requests
+      - run: pip install requests pillow
       - name: Hold until 6am Singapore
         if: github.event_name == 'schedule'
         run: |
@@ -53,5 +57,6 @@ jobs:
           BOT_TOKEN: ${{ secrets.MERCH_BOT_TOKEN }}
           DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name != 'workflow_dispatch') && '0' || '1' }}
           MODE: ${{ (github.event.inputs.kind == 'weekly' || github.event_name == 'schedule') && 'weekly' || 'alerts' }}
+          REPLACE: ${{ github.event.inputs.replace }}
           WEEK_OF: ${{ github.event.inputs.week_of }}
         run: python scripts/merch_post.py
