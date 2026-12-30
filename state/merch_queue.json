@@ -262,5 +262,102 @@
    "https://toy.bandai.co.jp/ja/series/pokemonchange/images/img_item_thumb07.png"
   ],
   "tcg": false
+ },
+ "20270101-pokemon-center-china-whispering-hatchlings": {
+  "region": "OTHER",
+  "tcg": false,
+  "pokemon_center": true,
+  "kind": "NEW",
+  "title": "“Whispering Hatchlings” bird Pokémon series: Natu, Rowlet, Hoothoot, Squawkabilly, Pidgey",
+  "shop": "Pokémon Center China",
+  "items": [
+   {
+    "name": "Cushions, pouches and mascots",
+    "price": null,
+    "cur": "CNY"
+   }
+  ],
+  "times": [
+   {
+    "label": "On sale",
+    "at": "2027-01-01",
+    "to": "",
+    "tz": "CST"
+   }
+  ],
+  "closes": "",
+  "needs": [
+   "Sold in China: buying from Singapore needs a proxy or agent"
+  ],
+  "links": [
+   {
+    "label": "Announcement (@kinokos_shop)",
+    "url": "https://x.com/kinokos_shop/status/2138184709113094169"
+   }
+  ],
+  "source": "https://x.com/kinokos_shop/status/2138184709113094169",
+  "images": [
+   "state/merch_img/20270101-pokemon-center-china-whispering-hatchlings.jpg"
+  ]
+ },
+ "20270101-pokemon-center-taipei-papercraft": {
+  "region": "OTHER",
+  "tcg": false,
+  "pokemon_center": true,
+  "kind": "NEW",
+  "title": "Papercraft series: framed town maps, route music boxes and paper models of all 9 regions",
+  "shop": "Pokémon Center TAIPEI and PChome 24h Pokémon Store (Taiwan)",
+  "items": [
+   {
+    "name": "Framed town map",
+    "price": 3400,
+    "cur": "TWD"
+   },
+   {
+    "name": "Route music box",
+    "price": 2580,
+    "cur": "TWD"
+   },
+   {
+    "name": "Paper model, Gen 1 to 4",
+    "price": 690,
+    "cur": "TWD"
+   },
+   {
+    "name": "Paper model, Gen 5 to 9",
+    "price": 940,
+    "cur": "TWD"
+   }
+  ],
+  "times": [
+   {
+    "label": "In store (Taipei)",
+    "at": "2027-01-01",
+    "to": "",
+    "tz": "CST"
+   },
+   {
+    "label": "Online (PChome)",
+    "at": "2027-01-01T16:00",
+    "to": "",
+    "tz": "CST"
+   }
+  ],
+  "closes": "",
+  "needs": [
+   "In store: entry tickets given out 10am to 10.45am on 1, 2 and 3 Jan"
+  ],
+  "links": [
+   {
+    "label": "Full product and price list (NOWnews, Chinese)",
+    "url": "https://www.nownews.com/news/6904238"
+   }
+  ],
+  "source": "https://www.nownews.com/news/6904238",
+  "images": [
+   "https://media.nownews.com/nn_media/thumbnail/2026/12/1798436952602-0e96ed28f4a94dd1bc328e5027941625-1080x1080.webp",
+   "https://media.nownews.com/nn_media/thumbnail/2026/12/1798437118604-ba93f81b63dc48dcb02acbd6f251326f-800x800.webp",
+   "https://media.nownews.com/nn_media/thumbnail/2026/12/1798437186158-9561753acc95499b8188529cf7fddbf5-800x800.webp"
+  ]
  }
 }

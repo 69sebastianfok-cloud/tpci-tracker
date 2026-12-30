@@ -5,7 +5,7 @@ The trawl (a Claude scheduled task) writes state/merch_queue.json: {id: entry}
            "tcg": true for any trading card product or card accessory (then "pokemon_center": true is required:
            Sebastian only wants TCG products sold by official Pokemon Center stores), "also": true for a Singapore item that is not from Pokemon Center Singapore itself, "kind": "NEW"|"RESTOCK"|"LOTTERY"|"LOTTERY RESTOCK"|"PREORDER"|"SINGAPORE"|"UPDATE", "title": str, "shop": str,
            "items": [{"name": str, "price": number|null, "cur": "JPY"|"SGD"|"USD"|...}],
-           "times": [{"label": str, "at": "YYYY-MM-DDTHH:MM" or "YYYY-MM-DD", "to": same or "", "tz": "JST"|"SGT"}],
+           "times": [{"label": str, "at": "YYYY-MM-DDTHH:MM" or "YYYY-MM-DD", "to": same or "", "tz": a key of OFFSET}],
            "images": [https photo url, or a file saved in state/merch_img/], product photos only,
            "closes": ISO like "at" or "", "needs": [str], "links": [{"label": str, "url": str}], "source": url}
 Times are converted to Singapore time and prices to S$ here, never by hand. Items whose "closes" has passed are skipped.
@@ -30,7 +30,8 @@ TOKEN = os.environ.get("BOT_TOKEN", "")
 CHAT_ID, THREAD_ID = "-1002721945854", os.environ.get("THREAD_ID", "12590")
 DRY = os.environ.get("DRY_RUN", "1") != "0"
 QUEUE, POSTED = Path("state/merch_queue.json"), Path("state/merch_posted.json")
-OFFSET = {"JST": 9, "SGT": 8}
+OFFSET = {"JST": 9, "KST": 9, "SGT": 8, "CST": 8, "ICT": 7}  # CST = China and Taiwan, ICT = Thailand
+SYMBOL = {"JPY": "¥", "KRW": "₩", "USD": "US$", "TWD": "NT$", "CNY": "RMB ", "THB": "฿", "GBP": "£"}
 SGT = dt.timezone(dt.timedelta(hours=8))
 ICON = {"NEW": "🆕 NEW RELEASE", "RESTOCK": "🔁 RESTOCK", "LOTTERY": "🎟 LOTTERY", "LOTTERY RESTOCK": "🎟 LOTTERY (RESTOCK)",
         "PREORDER": "📝 PRE-ORDER", "SINGAPORE": "🇸🇬 SINGAPORE", "UPDATE": "📢 UPDATE"}
@@ -77,7 +78,7 @@ def price(it, fx):
         return "price not announced"
     if c == "SGD":
         return f"S${p:,.2f}"
-    raw = f"¥{p:,.0f}" if c == "JPY" else f"₩{p:,.0f}" if c == "KRW" else f"US${p:,.2f}" if c == "USD" else f"{c} {p:,.2f}"
+    raw = SYMBOL.get(c, c + " ") + (f"{p:,.0f}" if p == int(p) else f"{p:,.2f}")
     sgd = p * fx.get(c, 0)
     return raw + ((f" (~S${sgd:,.0f})" if sgd >= 10 else f" (~S${sgd:,.2f})") if sgd else "")
 
@@ -201,7 +202,8 @@ def weekly(queue, fx, monday):
             text += "\nNo news this week."
         for key, label in (("week", "This week" if own else "Also in Singapore this week"),
                            ("later", "Coming up" if own else "Also in Singapore, coming up")):
-            rows = sorted(got[key], key=lambda x: x[:2])
+            # Overseas Pokemon Centers come before other shops and makers.
+            rows = sorted(got[key], key=lambda x: (queue[x[1]].get("pokemon_center") is not True, x[0], x[1]))
             if not rows and own and key == "week":
                 text += "\n\n<u>This week</u>\nNo news."
             for n, (_, _, body, imgs) in enumerate(rows):
