@@ -894,6 +894,12 @@
    "name": "Mega Lucario Z\n1st of 94 players, Harun Cup Akita, Dec 30, player あしゅ",
    "msg": 67403,
    "matchups": true
+  },
+  "20261230-x2138208807490834884-1": {
+   "day": "2026-12-30",
+   "name": "Prism Box\n2nd (pax not stated), 69th Moochii Cup, Dec 30, player ありぽけ",
+   "msg": 67404,
+   "matchups": true
   }
  },
  "messages": [
@@ -1542,16 +1548,18 @@
    ],
    "what": "Japan tournament · Harun Cup Akita · Dec 30 · 94 players",
    "at": "2026-12-31T06:00:45+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67404
+   ],
    "for": [
     "20261230-x2138208807490834884-1"
    ],
    "what": "Japan tournament · 69th Moochii Cup · Dec 30",
-   "at": "2026-12-31T06:00:50+08:00"
+   "at": "2026-12-31T06:00:53+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
