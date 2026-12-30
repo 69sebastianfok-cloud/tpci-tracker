@@ -1,7 +1,8 @@
 """Pokemon physical merch alerts (plush, toys, TCG products, other goods) to topic 12590.
 
 The trawl (a Claude scheduled task) writes state/merch_queue.json: {id: entry}
-  entry = {"kind": "NEW"|"RESTOCK"|"LOTTERY"|"LOTTERY RESTOCK"|"PREORDER"|"SINGAPORE"|"UPDATE", "title": str, "shop": str,
+  entry = {"region": "JP" (Pokemon Center Japan) | "SG" | "OTHER" (other shops and countries),
+           "also": true for a Singapore item that is not from Pokemon Center Singapore itself, "kind": "NEW"|"RESTOCK"|"LOTTERY"|"LOTTERY RESTOCK"|"PREORDER"|"SINGAPORE"|"UPDATE", "title": str, "shop": str,
            "items": [{"name": str, "price": number|null, "cur": "JPY"|"SGD"|"USD"|...}],
            "times": [{"label": str, "at": "YYYY-MM-DDTHH:MM" or "YYYY-MM-DD", "to": same or "", "tz": "JST"|"SGT"}],
            "closes": ISO like "at" or "", "needs": [str], "links": [{"label": str, "url": str}], "source": url}
@@ -61,7 +62,7 @@ def clock(d):
 
 def show(s, tz):
     d, timed = parse(s, tz)
-    day = f"{d:%a} {d.day} {d:%b}" + (f" {d.year}" if d.year != dt.datetime.now(SGT).year else "")
+    day = f"{d:%a} {d.day} {d:%b}" + (f" {d.year}" if abs((d - dt.datetime.now(SGT)).days) > 200 else "")
     return f"{day}, {clock(d)} SGT" if timed else day
 
 
@@ -71,8 +72,9 @@ def price(it, fx):
         return "price not announced"
     if c == "SGD":
         return f"S${p:,.2f}"
-    raw = f"¥{p:,.0f}" if c == "JPY" else f"{c} {p:,.2f}"
-    return raw + (f" (~S${p * fx[c]:,.0f})" if c in fx else "")
+    raw = f"¥{p:,.0f}" if c == "JPY" else f"₩{p:,.0f}" if c == "KRW" else f"US${p:,.2f}" if c == "USD" else f"{c} {p:,.2f}"
+    sgd = p * fx.get(c, 0)
+    return raw + ((f" (~S${sgd:,.0f})" if sgd >= 10 else f" (~S${sgd:,.2f})") if sgd else "")
 
 
 def render(e, fx):
@@ -101,6 +103,8 @@ def problems(id_, e):
     bad = [k for k in ("kind", "title", "shop") if not e.get(k)]
     if not [l for l in e.get("links") or [] if str(l.get("url", "")).startswith("https://")]:
         bad.append("link")
+    if e.get("region") not in ("JP", "SG", "OTHER"):
+        bad.append("region")
     if e.get("kind") not in ICON:
         bad.append("kind value")
     return bad
@@ -118,45 +122,75 @@ def save(posted, msg):
     sys.exit("could not save posted state; stopping so nothing posts twice")
 
 
+REGIONS = [("JP", "1️⃣ 🇯🇵 Pokémon Center Japan"), ("SG", "2️⃣ 🇸🇬 Pokémon Center Singapore"),
+           ("OTHER", "3️⃣ 🌏 Other overseas merchandise")]
+
+
+def place(e, monday):
+    """'week', 'later' or None, plus the date to sort by."""
+    sunday, spans = monday + dt.timedelta(days=6), []
+    for t in e.get("times") or []:
+        tz = t.get("tz", "JST")
+        a = parse(t["at"], tz)[0].date()
+        spans.append((a, parse(t["to"], tz)[0].date() if t.get("to") else a))
+    if e.get("closes"):
+        c = parse(e["closes"], e.get("closes_tz", "JST"))[0].date()
+        spans.append((c, c))
+    # A one-day launch stays listed for three days, so weekend launches reach Monday's list.
+    live = [a for a, z in spans if a <= sunday and max(z, a + dt.timedelta(days=3)) >= monday]
+    if live:
+        return "week", min(live)
+    ahead = [a for a, _ in spans if sunday < a <= monday + dt.timedelta(days=34)]
+    return ("later", min(ahead)) if ahead else (None, None)
+
+
+def card(e, fx, monday):
+    url = next(l["url"] for l in e["links"] if l["url"].startswith("https://"))
+    out = [f'• <a href="{html.escape(url)}"><b>{esc(e["title"])}</b></a>', f"   🏬 {esc(e['shop'])}"]
+    items = e.get("items") or []
+    if items and all(not i.get("price") for i in items):
+        out.append("   💰 Price not announced")
+    elif len(items) > 1 and len({(i.get("price"), i.get("cur", "JPY")) for i in items}) == 1:
+        out.append(f"   💰 {price(items[0], fx)} each")
+    elif len(items) == 1:
+        out.append(f"   💰 {price(items[0], fx)}")
+    else:
+        out += [f"   💰 {esc(i['name'])}: {price(i, fx)}" for i in items]
+    ends = set()
+    for t in e.get("times") or []:
+        tz = t.get("tz", "JST")
+        end = parse(t.get("to") or t["at"], tz)[0].date()
+        if end < monday - dt.timedelta(days=3):
+            continue
+        ends.add(t.get("to"))
+        out.append(f"   🗓 {esc(t['label'])}: {show(t['at'], tz)}" + (f" to {show(t['to'], tz)}" if t.get("to") else ""))
+    if e.get("closes") and e["closes"] not in ends:
+        out.append(f"   ⏰ Cut-off: {show(e['closes'], e.get('closes_tz', 'JST'))}")
+    out += [f"   ✅ {esc(n)}" for n in e.get("needs") or []]
+    return "\n".join(out)
+
+
 def weekly(queue, fx, monday):
-    """Everything dated Mon-Sun, by day, then what is dated in the three weeks after."""
-    sunday, later_end = monday + dt.timedelta(days=6), monday + dt.timedelta(days=27)
-    days, running, later = {}, [], []
-    for e in queue.values():
-        tz_items = e.get("items") or []
-        ps = {price(i, fx) for i in tz_items if i.get("price")}
-        cost = f" · {ps.pop()}" + (" each" if len(tz_items) > 1 else "") if len(ps) == 1 else (" · various prices" if ps else "")
-        url = next(l["url"] for l in e["links"] if l["url"].startswith("https://"))
-        name = f'<a href="{html.escape(url)}">{esc(e["title"])}</a>'
-        future = []
-        for t in e.get("times") or []:
-            tz = t.get("tz", "JST")
-            d, timed = parse(t["at"], tz)
-            when = f", {clock(d)} SGT" if timed else ""
-            until = f" (until {show(t['to'], tz)})" if t.get("to") else ""
-            if monday <= d.date() <= sunday:
-                days.setdefault(d.date(), []).append((not timed, d, f"• {name}\n   {esc(t['label'])}{when}{until}{cost}\n   {esc(e['shop'])}"))
-            elif d.date() < monday and t.get("to") and parse(t["to"], tz)[0].date() >= monday:
-                running.append(f"• {name}\n   {esc(t['label'])}, still on until {show(t['to'], tz)}{cost}")
-            elif sunday < d.date() <= later_end:
-                future.append(d)
-        dated = any(parse(t["at"], t.get("tz", "JST"))[0].date() <= sunday for t in e.get("times") or [])
-        if future and not dated:
-            later.append((min(future), f"• {min(future):%a} {min(future).day} {min(future):%b}: {name}{cost}"))
-        if e.get("closes") and not any(t.get("to") == e["closes"] for t in e.get("times") or []):
-            d, timed = parse(e["closes"], e.get("closes_tz", "JST"))
-            if monday <= d.date() <= sunday:
-                days.setdefault(d.date(), []).append((not timed, d, f"• ⏰ {name}: closes{', ' + clock(d) + ' SGT' if timed else ' today'}"))
-    head = f"🗓 <b>Pokémon merch this week: {monday.day} {monday:%b} to {sunday.day} {sunday:%b}</b>"
-    blocks = [head]
-    if not days and not running:
-        blocks.append("Nothing dated for this week so far. New drops and restocks will be posted here as they are announced.")
-    for d in sorted(days):
-        blocks.append(f"<b>{d:%A} {d.day} {d:%b}</b>\n" + "\n".join(x[2] for x in sorted(days[d], key=lambda x: x[:2])))
-    if running:
-        blocks.append("<b>Still open</b>\n" + "\n".join(running))
-    if later:
-        blocks.append("<b>Coming up</b>\n" + "\n".join(x[1] for x in sorted(later)))
+    sunday = monday + dt.timedelta(days=6)
+    blocks = [f"🗓 <b>Weekly Pokémon merch update: {monday.day} {monday:%b} to {sunday.day} {sunday:%b}</b>"]
+    for code, head in REGIONS:
+        got = {"week": [], "later": []}
+        own = False
+        for id_, e in queue.items():
+            where, when = place(e, monday)
+            if e.get("region", "OTHER") == code and where:
+                got[where].append((when, id_, card(e, fx, monday)))
+                own = own or not e.get("also")
+        blocks.append(f"<b>{head}</b>")
+        if not own:
+            blocks[-1] += "\nNo news this week."
+        for key, label in (("week", "This week" if own else "Also in Singapore this week"), ("later", "Coming up")):
+            rows = [x[2] for x in sorted(got[key])]
+            if rows:
+                rows[0] = f"<u>{label}</u>\n" + rows[0]
+                blocks += rows
+            elif own and key == "week":
+                blocks.append("<u>This week</u>\nNo news.")
     blocks.append("<i>S$ is approximate at today's rate, before shipping, GST or proxy fees. Tap a name for its page.</i>")
     msgs = [""]
     for b in blocks:

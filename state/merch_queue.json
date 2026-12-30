@@ -36,7 +36,7 @@
   ],
   "closes": "",
   "needs": [
-   "Pokémon Center Online (Japan) ships to Japan addresses only, so you need a forwarder or proxy",
+   "Japan delivery only: needs a forwarder or proxy",
    "Limited stock; a purchase limit may apply"
   ],
   "links": [
@@ -49,7 +49,8 @@
     "url": "https://www.pokemoncenter-online.com/"
    }
   ],
-  "source": "https://www.pokemon.co.jp/goods/2026/12/261225_to01.html"
+  "source": "https://www.pokemon.co.jp/goods/2026/12/261225_to01.html",
+  "region": "JP"
  },
  "20270105-joshin-30th-celebration": {
   "kind": "LOTTERY RESTOCK",
@@ -87,7 +88,8 @@
     "url": "https://x.com/pokecamatomeru/status/2138129859327222222"
    }
   ],
-  "source": "https://x.com/pokecamatomeru/status/2138129859327222222"
+  "source": "https://x.com/pokecamatomeru/status/2138129859327222222",
+  "region": "OTHER"
  },
  "20270116-pco-fragment-yarn-shop": {
   "kind": "NEW",
@@ -110,7 +112,8 @@
   ],
   "closes": "",
   "needs": [
-   "Pokémon Center Online (Japan) ships to Japan addresses only, so you need a forwarder or proxy"
+   "Japan delivery only: needs a forwarder or proxy",
+   "Line-up not revealed yet"
   ],
   "links": [
    {
@@ -122,6 +125,276 @@
     "url": "https://www.youtube.com/watch?v=xvCVrlNYJ6I"
    }
   ],
-  "source": "https://x.com/pokemoncenterPR/status/2136386516951724248"
+  "source": "https://x.com/pokemoncenterPR/status/2136386516951724248",
+  "region": "JP"
+ },
+ "20261203-pco-timeless-adventure-stickers": {
+  "region": "JP",
+  "kind": "NEW",
+  "title": "Pokémon Timeless Adventure 30th goods: free sticker sheet",
+  "shop": "Pokémon Center Online (Japan)",
+  "items": [
+   {
+    "name": "Clear file",
+    "price": 550,
+    "cur": "JPY"
+   },
+   {
+    "name": "Sticker set",
+    "price": 990,
+    "cur": "JPY"
+   },
+   {
+    "name": "Acrylic keychain",
+    "price": 1320,
+    "cur": "JPY"
+   },
+   {
+    "name": "Multi pouch",
+    "price": 3300,
+    "cur": "JPY"
+   }
+  ],
+  "times": [
+   {
+    "label": "Sticker gift",
+    "at": "2026-12-03T10:00",
+    "to": "2027-01-11T23:59",
+    "tz": "JST"
+   }
+  ],
+  "closes": "",
+  "needs": [
+   "Spend ¥3,000 or more on the series in one checkout, while stocks last",
+   "Japan delivery only: needs a forwarder or proxy"
+  ],
+  "links": [
+   {
+    "label": "Campaign page",
+    "url": "https://isshoniholiday.pokemon.co.jp/"
+   }
+  ],
+  "source": "https://isshoniholiday.pokemon.co.jp/"
+ },
+ "20270107-jewel-30th-plush-collection": {
+  "region": "SG",
+  "kind": "SINGAPORE",
+  "title": "30th Anniversary Pikachu and Eevee plush: pre-order collection",
+  "shop": "Jewel Changi Airport (mall promotion)",
+  "items": [
+   {
+    "name": "Pikachu",
+    "price": 18.9,
+    "cur": "SGD"
+   },
+   {
+    "name": "Eevee",
+    "price": 18.9,
+    "cur": "SGD"
+   }
+  ],
+  "times": [
+   {
+    "label": "Expected collection",
+    "at": "2027-01-07",
+    "to": "2027-01-10",
+    "tz": "SGT"
+   }
+  ],
+  "closes": "",
+  "needs": [
+   "Sold out: only for those who already pre-ordered; details come by email"
+  ],
+  "links": [
+   {
+    "label": "Jewel promotion page",
+    "url": "https://www.jewelchangiairport.com/en/promotion/Jewel-Celebrates-Pokemon30-Anniversary.html"
+   }
+  ],
+  "source": "https://www.jewelchangiairport.com/en/promotion/Jewel-Celebrates-Pokemon30-Anniversary.html",
+  "also": true
+ },
+ "20261228-bandai-pokemon-kids-30th": {
+  "region": "OTHER",
+  "kind": "NEW",
+  "title": "Pokémon Kids figures, 30th Anniversary Edition (Bandai)",
+  "shop": "Sweets sections of large stores in Japan",
+  "items": [
+   {
+    "name": "Figure, card and gum",
+    "price": 275,
+    "cur": "JPY"
+   }
+  ],
+  "times": [
+   {
+    "label": "Out now, from",
+    "at": "2026-12-28",
+    "to": "",
+    "tz": "JST"
+   }
+  ],
+  "closes": "",
+  "needs": [
+   "11 figures, including Charizard, Gengar, Mew and a clear Pikachu"
+  ],
+  "links": [
+   {
+    "label": "Bandai product page",
+    "url": "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html"
+   }
+  ],
+  "source": "https://www.bandai.co.jp/candy/products/2026/4570117935251000.html"
+ },
+ "20261226-bandai-change-zygarde": {
+  "region": "OTHER",
+  "kind": "NEW",
+  "title": "Pokémon Change Zygarde transforming figure (Bandai)",
+  "shop": "Japan toy release",
+  "items": [
+   {
+    "name": "50% / Perfect Forme",
+    "price": 3850,
+    "cur": "JPY"
+   }
+  ],
+  "times": [
+   {
+    "label": "Out now, from",
+    "at": "2026-12-26",
+    "to": "",
+    "tz": "JST"
+   }
+  ],
+  "closes": "",
+  "needs": [],
+  "links": [
+   {
+    "label": "Bandai series page",
+    "url": "https://toy.bandai.co.jp/ja/series/pokemonchange/"
+   }
+  ],
+  "source": "https://toy.bandai.co.jp/ja/series/pokemonchange/"
+ },
+ "20270104-korea-wooloo-playmat": {
+  "region": "OTHER",
+  "kind": "NEW",
+  "title": "Wooloo MORNING SUN playmat and double deck case",
+  "shop": "Korea",
+  "items": [
+   {
+    "name": "Playmat",
+    "price": 20000,
+    "cur": "KRW"
+   },
+   {
+    "name": "Double deck case",
+    "price": 10000,
+    "cur": "KRW"
+   }
+  ],
+  "times": [
+   {
+    "label": "On sale",
+    "at": "2027-01-04",
+    "to": "",
+    "tz": "SGT"
+   }
+  ],
+  "closes": "",
+  "needs": [],
+  "links": [
+   {
+    "label": "Announcement (@pokecamatomeru)",
+    "url": "https://x.com/pokecamatomeru/status/2138076862790406436"
+   }
+  ],
+  "source": "https://x.com/pokecamatomeru/status/2138076862790406436"
+ },
+ "20270115-us-valentines-box": {
+  "region": "OTHER",
+  "kind": "NEW",
+  "title": "TCG Valentine's Box",
+  "shop": "US retailers",
+  "items": [
+   {
+    "name": "Box",
+    "price": null,
+    "cur": "USD"
+   }
+  ],
+  "times": [
+   {
+    "label": "On sale",
+    "at": "2027-01-15",
+    "to": "",
+    "tz": "SGT"
+   }
+  ],
+  "closes": "",
+  "needs": [],
+  "links": [
+   {
+    "label": "Release calendar (ICv2)",
+    "url": "https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar"
+   }
+  ],
+  "source": "https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar"
+ },
+ "20270129-us-pokemon-day-collection": {
+  "region": "OTHER",
+  "kind": "NEW",
+  "title": "TCG Pokémon Day 2027 Collection",
+  "shop": "US retailers",
+  "items": [
+   {
+    "name": "Box",
+    "price": 14.99,
+    "cur": "USD"
+   }
+  ],
+  "times": [
+   {
+    "label": "On sale",
+    "at": "2027-01-29",
+    "to": "",
+    "tz": "SGT"
+   }
+  ],
+  "closes": "",
+  "needs": [
+   "Stamped Pikachu promo, coin and 3 booster packs"
+  ],
+  "links": [
+   {
+    "label": "ICv2 report",
+    "url": "https://icv2.com/articles/news/view/63870/pokemon-day-2027-collection-hits-preorder"
+   }
+  ],
+  "source": "https://icv2.com/articles/news/view/63870/pokemon-day-2027-collection-hits-preorder"
+ },
+ "20270206-flowing-fists": {
+  "region": "OTHER",
+  "kind": "NEW",
+  "title": "TCG Mega Evolution: Flowing Fists (English set)",
+  "shop": "Participating retailers worldwide",
+  "items": [],
+  "times": [
+   {
+    "label": "On sale",
+    "at": "2027-02-06",
+    "to": "",
+    "tz": "SGT"
+   }
+  ],
+  "closes": "",
+  "needs": [],
+  "links": [
+   {
+    "label": "Release calendar (ICv2)",
+    "url": "https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar"
+   }
+  ],
+  "source": "https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar"
  }
 }

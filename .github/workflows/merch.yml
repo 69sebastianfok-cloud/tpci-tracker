@@ -3,12 +3,11 @@ name: merch-alerts
 # Pokemon physical merch alerts to topic 12590 (secret MERCH_BOT_TOKEN).
 # Posts as soon as the trawl saves something new to state/merch_queue.json.
 on:
-  # Switched on at go-live:
-  # push:
-  #   branches: [main]
-  #   paths: ["state/merch_queue.json"]
-  # schedule:
-  #   - cron: "30 21 * * 0"   # Monday 5:30am SGT, held until 6:00am: the week's list
+  push:
+    branches: [main]
+    paths: ["state/merch_queue.json"]
+  schedule:
+    - cron: "30 21 * * 0"   # Monday 5:30am SGT, held until 6:00am: the week's list
   workflow_dispatch:
     inputs:
       run_mode:
