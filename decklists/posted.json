@@ -1656,6 +1656,14 @@
    "at": "2026-12-31T06:01:34+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261230-x2138273382823342530-1"
+   ],
+   "what": "Japan tournament · Card Shop Mangaku Year-End Box Battle · Dec 30 · 8 players",
+   "at": "2026-12-31T06:01:39+08:00"
+  }
+ ],
  "owed_text": []
 }
