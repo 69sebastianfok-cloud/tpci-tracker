@@ -1672,6 +1672,14 @@
    "at": "2026-12-31T06:01:43+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261230-x2138288089605009539-1"
+   ],
+   "what": "Japan tournament · Manpuku Cup 2026 (random teams of 3) · Dec 30",
+   "at": "2026-12-31T06:01:48+08:00"
+  }
+ ],
  "owed_text": []
 }
