@@ -997,6 +997,12 @@
    "name": "Cynthia's Garchomp\nTeam placing: 2nd (pax not stated), 5th Nori-chan Cup (2-player teams), Dec 30, player まぜ",
    "msg": 67895,
    "matchups": true
+  },
+  "20261230-xG8DcK-RgymBP-8xcGYD": {
+   "day": "2026-12-30",
+   "name": "Hydrapple\n1st (pax not stated), Fukutsu no Kokoro Gunslinger, Dec 30, player 出汁",
+   "msg": 67896,
+   "matchups": true
   }
  },
  "messages": [
@@ -1783,16 +1789,18 @@
    ],
    "what": "Japan tournament · 5th Nori-chan Cup (2-player teams) · Dec 30",
    "at": "2027-01-01T06:00:51+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67896
+   ],
    "for": [
     "20261230-xG8DcK-RgymBP-8xcGYD"
    ],
    "what": "Japan tournament · Fukutsu no Kokoro Gunslinger · Dec 30",
-   "at": "2027-01-01T06:00:59+08:00"
+   "at": "2027-01-01T06:01:02+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
