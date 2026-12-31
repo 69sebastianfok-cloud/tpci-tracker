@@ -1841,6 +1841,14 @@
    "at": "2027-01-01T06:01:21+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261231-x2138563742053155036-1"
+   ],
+   "what": "Japan tournament · KaBoS Ninomiya Year-End Box Battle · Dec 31 · 16 players",
+   "at": "2027-01-01T06:01:26+08:00"
+  }
+ ],
  "owed_text": []
 }
