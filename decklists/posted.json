@@ -1753,6 +1753,14 @@
    "at": "2027-01-01T06:00:35+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261230-x2138190445276758088-1"
+   ],
+   "what": "Japan tournament · Cherumo CS · Dec 30",
+   "at": "2027-01-01T06:00:41+08:00"
+  }
+ ],
  "owed_text": []
 }
