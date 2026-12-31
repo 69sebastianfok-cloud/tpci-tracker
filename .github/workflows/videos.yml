@@ -1,27 +1,57 @@
 name: deck-videos
 
-# New deck videos from chosen YouTube channels to topic 11691.
-# English channels post as @TPCiCircuit_Bot, Japanese ones as @JapanTCG_Bot.
+# New deck videos from chosen YouTube channels (state/video_channels.json) to topic 11691.
+# English channels post as @TPCiCircuit_Bot (TPCI_BOT_TOKEN), Japanese ones as @JapanTCG_Bot (JAPAN_BOT_TOKEN).
 on:
+  push:
+    branches: [main]
+    paths: ["state/videos_queue.json"]
   workflow_dispatch:
     inputs:
+      run_mode:
+        description: "list = recent uploads; find = look up a channel; dry-run / post = saved videos"
+        type: choice
+        options: [list, find, dry-run, post]
+        default: list
+      hours:
+        description: "list only: how far back to look"
+        default: "26"
       targets:
-        description: "Look up channels: handles, watch links or ?search words, separated by |"
+        description: "find only: handles, watch links or ?search words, separated by |"
         default: ""
 
 permissions:
   contents: write
 
+concurrency:
+  group: deck-videos-${{ github.event.inputs.run_mode || 'post' }}
+  cancel-in-progress: false
+
 jobs:
-  probe:
+  videos:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install requests
-      - env:
+      - run: pip install requests pillow
+      - name: Find channels
+        if: github.event.inputs.run_mode == 'find'
+        env:
           RAW: ${{ github.event.inputs.targets }}
         run: TARGETS="$(echo "$RAW" | tr '|' '\n')" python scripts/video_probe.py
+      - name: List uploads
+        if: github.event.inputs.run_mode == 'list'
+        env:
+          MODE: list
+          HOURS: ${{ github.event.inputs.hours }}
+        run: python scripts/video_post.py
+      - name: Post videos
+        if: github.event_name == 'push' || github.event.inputs.run_mode == 'post' || github.event.inputs.run_mode == 'dry-run'
+        env:
+          TPCI_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
+          JAPAN_TOKEN: ${{ secrets.JAPAN_BOT_TOKEN }}
+          DRY_RUN: ${{ github.event.inputs.run_mode == 'dry-run' && '1' || '0' }}
+        run: python scripts/video_post.py
