@@ -38,6 +38,20 @@
     "name": "Seventh day of Xmas basic no rulebox (£100)",
     "start": "2026-12-31T22:00:00+08:00",
     "msg": 67443,
+    "closing": true,
+    "closed": false
+  },
+  "6b36549805a20e29943a002d": {
+    "name": "SEASAC League Cup #1 (SEASON 7) [150 CODES]",
+    "start": "2027-01-01T19:30:00+08:00",
+    "msg": 67835,
+    "closing": false,
+    "closed": false
+  },
+  "6b364c0705a20e299439ffe4": {
+    "name": "SEASAC League Challenge #23 (SEASON 7) [50 CODES]",
+    "start": "2027-01-04T19:30:00+08:00",
+    "msg": 67836,
     "closing": false,
     "closed": false
   }
