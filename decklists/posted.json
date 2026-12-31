@@ -1713,6 +1713,14 @@
    "at": "2027-01-01T06:00:18+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261229-x2137853212959084809-1"
+   ],
+   "what": "Japan tournament · 5th Mashumaro Cup (2-player teams) · Dec 29 · 54 teams",
+   "at": "2027-01-01T06:00:23+08:00"
+  }
+ ],
  "owed_text": []
 }
