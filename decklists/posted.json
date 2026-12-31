@@ -1021,6 +1021,12 @@
    "name": "Honchkrow\n2nd (pax not stated), Batoloco Year-End Box Battle, Dec 31, player koki",
    "msg": 67899,
    "matchups": true
+  },
+  "20261231-x2138563742053155036-1": {
+   "day": "2026-12-31",
+   "name": "Mega Greninja Dudunsparce\n1st of 16 players, KaBoS Ninomiya Year-End Box Battle, Dec 31, player おさゆ。",
+   "msg": 67900,
+   "matchups": false
   }
  },
  "messages": [
@@ -1839,16 +1845,18 @@
    ],
    "what": "Japan tournament · Batoloco Year-End Box Battle · Dec 31",
    "at": "2027-01-01T06:01:21+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67900
+   ],
    "for": [
     "20261231-x2138563742053155036-1"
    ],
    "what": "Japan tournament · KaBoS Ninomiya Year-End Box Battle · Dec 31 · 16 players",
-   "at": "2027-01-01T06:01:26+08:00"
+   "at": "2027-01-01T06:01:29+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
