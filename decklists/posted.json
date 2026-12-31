@@ -399,6 +399,16 @@
      "name": "Slop Box (Raging Bolt)\n1st place, City League CARDBOX Tamashima, Okayama, Dec 30, player かめ",
      "msg": 67398,
      "matchups": true
+    },
+    "4GcD8x-VDJUSo-x88cGD": {
+     "name": "Mega Lucario Z\n1st place, City League Takarajima Kozoji A, Aichi, Dec 30, player クリゥ",
+     "msg": 67889,
+     "matchups": true
+    },
+    "FVFvkF-bQH5U3-5Vkbfk": {
+     "name": "Mega Lucario Z\n1st place, City League Takarajima Kozoji B, Aichi, Dec 30, player ゆう",
+     "msg": 67890,
+     "matchups": true
     }
    },
    "next_page": 2
@@ -1689,17 +1699,20 @@
    ],
    "what": "Japan tournament · Manpuku Cup 2026 (random teams of 3) · Dec 30",
    "at": "2026-12-31T06:01:51+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67889,
+    67890
+   ],
    "for": [
     "4GcD8x-VDJUSo-x88cGD",
     "FVFvkF-bQH5U3-5Vkbfk"
    ],
    "what": "Mega Lucario Z · 2 winning lists · City League Dec 30",
-   "at": "2027-01-01T06:00:13+08:00"
+   "at": "2027-01-01T06:00:18+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
