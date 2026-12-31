@@ -1,0 +1,27 @@
+name: deck-videos
+
+# New deck videos from chosen YouTube channels to topic 11691.
+# English channels post as @TPCiCircuit_Bot, Japanese ones as @JapanTCG_Bot.
+on:
+  workflow_dispatch:
+    inputs:
+      targets:
+        description: "Look up channels: handles, watch links or ?search words, separated by |"
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - env:
+          RAW: ${{ github.event.inputs.targets }}
+        run: TARGETS="$(echo "$RAW" | tr '|' '\n')" python scripts/video_probe.py
