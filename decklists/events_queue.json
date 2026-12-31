@@ -1272,5 +1272,70 @@
   "img": "https://pbs.twimg.com/media/Haxg4FobgAEuScS?format=jpg&name=large",
   "matchups": "Swiss: Excadrill ✅, Dragapult ✅, Metal Lucario ❌, Fighting Lucario ✅ (5th seed)\nTop cut: Metagross Lucario ✅, Blaziken Dragapult ✅, Excadrill ❌",
   "source": "https://x.com/54zlyxi6kh11867/status/2138190445276758088"
+ },
+ "20261231-x2138560746003059011-1": {
+  "event": "Batoloco Year-End Box Battle",
+  "place": "2nd",
+  "team": false,
+  "team_record": "",
+  "pax": null,
+  "player": "koki",
+  "deck": "Honchkrow",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/Ha2xp6HaIAErnoU?format=jpg&name=large",
+  "matchups": "All rounds: Mega Charizard Talonflame ✅, Garchomp ✅, Slop Box ✅, Slop Box ✅",
+  "source": "https://x.com/koki_ptcg/status/2138560746003059011"
+ },
+ "20261229-x2137853212959084809-1": {
+  "event": "5th Mashumaro Cup (2-player teams)",
+  "place": "1st",
+  "team": true,
+  "team_record": "",
+  "pax": 54,
+  "player": "まよえび",
+  "deck": "Grimmsnarl",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HaspWNkbAAIjCk4?format=jpg&name=large",
+  "matchups": "Swiss: Rayquaza ✅, Excadrill Lucario ❌, Hide n Sneak ✅, Garchomp ✅, Mega Lucario Z ✅ (14th seed)\nTop cut: Blaziken Dragapult ✅, Garchomp ❌, Festival Lead ✅, Crushing Hammer Dragapult ✅\nMatchups from: https://x.com/mayoebi_ib/status/2137882049264685460",
+  "source": "https://x.com/mayoebi_ib/status/2137853212959084809"
+ },
+ "20261229-x2138095390230806862-1": {
+  "event": "Hibariya Cup 2026",
+  "place": "1st",
+  "team": false,
+  "team_record": "",
+  "pax": 70,
+  "player": "ツキミヌス",
+  "deck": "Slop Box (Legendary Pyroduct)",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HawKZmfaIAALiIs?format=jpg&name=large",
+  "matchups": "",
+  "source": "https://x.com/ryo1122gp/status/2138095390230806862"
+ },
+ "20261229-x2138095390230806862-2": {
+  "event": "Hibariya Cup 2026",
+  "place": "2nd",
+  "team": false,
+  "team_record": "",
+  "pax": 70,
+  "player": "ひろろ",
+  "deck": "Alakazam",
+  "code": "",
+  "img": "https://pbs.twimg.com/media/HawKZmZaoAENc41?format=jpg&name=large",
+  "matchups": "",
+  "source": "https://x.com/ryo1122gp/status/2138095390230806862"
+ },
+ "20261227-SMMp3R-CdrWYW-MyyyXX": {
+  "event": "Scramble Battle Kagawa (Trio)",
+  "place": "6-1",
+  "team": true,
+  "team_record": "5-2",
+  "pax": null,
+  "player": "蓮池拓也",
+  "deck": "N's Zoroark",
+  "code": "SMMp3R-CdrWYW-MyyyXX",
+  "img": "",
+  "matchups": "All rounds: Mega Abomasnow ✅, Mega Lucario Z ✅, N's Zoroark ✅, Mega Greninja N's Zoroark ✅, Hydrapple ✅, Hydrapple ❌, Mega Lucario ✅",
+  "source": "https://x.com/arpGu4T4PBad8VV/status/2137183382153109567"
  }
 }
