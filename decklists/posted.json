@@ -967,6 +967,12 @@
    "name": "Tera Toucannon\nTeam placing: 1st (pax not stated), Manpuku Cup 2026 (random teams of 3), Dec 30, player 森本（hicello）",
    "msg": 67413,
    "matchups": true
+  },
+  "20261229-x2137853212959084809-1": {
+   "day": "2026-12-29",
+   "name": "Grimmsnarl\nTeam placing: 1st of 54 teams, 5th Mashumaro Cup (2-player teams), Dec 29, player まよえび",
+   "msg": 67891,
+   "matchups": true
   }
  },
  "messages": [
@@ -1711,16 +1717,18 @@
    ],
    "what": "Mega Lucario Z · 2 winning lists · City League Dec 30",
    "at": "2027-01-01T06:00:18+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67891
+   ],
    "for": [
     "20261229-x2137853212959084809-1"
    ],
    "what": "Japan tournament · 5th Mashumaro Cup (2-player teams) · Dec 29 · 54 teams",
-   "at": "2027-01-01T06:00:23+08:00"
+   "at": "2027-01-01T06:00:26+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
