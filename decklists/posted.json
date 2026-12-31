@@ -1033,6 +1033,12 @@
    "name": "Eevee Box\n1st of 62 players, Sanyodo Toyosato Year-End Box Battle, Dec 31, player ひゆう",
    "msg": 67901,
    "matchups": true
+  },
+  "20261231-x2138583100141801840-1": {
+   "day": "2026-12-31",
+   "name": "Alakazam\n1st of 25 players, Torecamp Osu Year-End Box Battle, Dec 31, player だいちゃん",
+   "msg": 67902,
+   "matchups": false
   }
  },
  "messages": [
@@ -1871,16 +1877,18 @@
    ],
    "what": "Japan tournament · Sanyodo Toyosato Year-End Box Battle · Dec 31 · 62 players",
    "at": "2027-01-01T06:01:37+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67902
+   ],
    "for": [
     "20261231-x2138583100141801840-1"
    ],
    "what": "Japan tournament · Torecamp Osu Year-End Box Battle · Dec 31 · 25 players",
-   "at": "2027-01-01T06:01:43+08:00"
+   "at": "2027-01-01T06:01:46+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
