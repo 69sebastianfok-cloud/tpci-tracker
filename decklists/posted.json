@@ -991,6 +991,12 @@
    "name": "Dudunsparce Dragapult\n4th (pax not stated), Cherumo CS, Dec 30, player ミルクティーですよー！",
    "msg": 67894,
    "matchups": true
+  },
+  "20261230-x2138204772050288932-1": {
+   "day": "2026-12-30",
+   "name": "Cynthia's Garchomp\nTeam placing: 2nd (pax not stated), 5th Nori-chan Cup (2-player teams), Dec 30, player まぜ",
+   "msg": 67895,
+   "matchups": true
   }
  },
  "messages": [
@@ -1767,16 +1773,18 @@
    ],
    "what": "Japan tournament · Cherumo CS · Dec 30",
    "at": "2027-01-01T06:00:43+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67895
+   ],
    "for": [
     "20261230-x2138204772050288932-1"
    ],
    "what": "Japan tournament · 5th Nori-chan Cup (2-player teams) · Dec 30",
-   "at": "2027-01-01T06:00:49+08:00"
+   "at": "2027-01-01T06:00:51+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
