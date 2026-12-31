@@ -461,5 +461,75 @@
    "state/merch_img/20270115-china-tcg-mega-dragonite-set-2.jpg",
    "state/merch_img/20270115-china-tcg-mega-dragonite-set-3.jpg"
   ]
+ },
+ "20270101-avail-pokemon-bags-charms-bedding": {
+  "region": "OTHER",
+  "tcg": false,
+  "pokemon_center": false,
+  "kind": "NEW",
+  "title": "Avail Pokémon goods: mascot charms, bags, wallets, cushions and bedding (Pikachu, Charizard, Venusaur, Blastoise, Snorlax and more)",
+  "shop": "Avail stores and Avail online store (Shimamura group, Japan)",
+  "items": [
+   {
+    "name": "Mascot charm",
+    "price": 1650,
+    "cur": "JPY"
+   },
+   {
+    "name": "Shopping bag (Venusaur, Charizard, Blastoise or Pikachu)",
+    "price": 1320,
+    "cur": "JPY"
+   },
+   {
+    "name": "Tote bag",
+    "price": 1980,
+    "cur": "JPY"
+   },
+   {
+    "name": "Covered pillow (Psyduck, Snorlax or Slowpoke)",
+    "price": 1980,
+    "cur": "JPY"
+   },
+   {
+    "name": "Boston bag with scarf",
+    "price": 4400,
+    "cur": "JPY"
+   }
+  ],
+  "times": [
+   {
+    "label": "In stores (Japan)",
+    "at": "2027-01-01",
+    "to": "",
+    "tz": "JST"
+   },
+   {
+    "label": "Online sale starts",
+    "at": "2027-01-04T12:00",
+    "to": "",
+    "tz": "JST"
+   }
+  ],
+  "closes": "",
+  "needs": [
+   "Limit 1 of each product per person",
+   "Sold in Japan: buying from Singapore needs a forwarder or proxy"
+  ],
+  "links": [
+   {
+    "label": "Avail online store",
+    "url": "https://www.shop-shimamura.com/?b=avail"
+   },
+   {
+    "label": "Full range, prices and photos (Nijimen, Japanese)",
+    "url": "https://nijimen.kusuguru.co.jp/articles/693585"
+   },
+   {
+    "label": "Range and sizes (Collabo Cafe, Japanese)",
+    "url": "https://collabo-cafe.com/events/collabo/pokemon-goods-avail-0101-2027"
+   }
+  ],
+  "source": "https://nijimen.kusuguru.co.jp/articles/693585",
+  "images": []
  }
 }
