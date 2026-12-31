@@ -4,6 +4,7 @@ The daily check fills state/puzzles_queue.json: {id: {"title", "difficulty", "ma
 no hints or solution), "link" (https), "image" (file in state/puzzle_img/, made by scripts/puzzle_card.py)}}.
 perfection.gg's terms do not allow scraping or copying its puzzles, so this never reads the site and never posts its boards or solutions.
 Each puzzle gets a poll as a reply (solved / still trying / need help), with names shown so members can help each other.
+Both are pinned in the topic without a notification; the bot needs the admin right "Pin messages".
 The first run posts an introduction. Env: BOT_TOKEN, DRY_RUN=1 prints only. Writes only state/puzzles_posted.json, saved before each send.
 """
 import datetime as dt
@@ -46,6 +47,21 @@ def render(e):
 POLL = ["✅ Solved it", "🧩 Still trying", "🆘 Need help or a hint"]
 
 
+def pin(msg):
+    r = requests.post(f"https://api.telegram.org/bot{m.TOKEN}/pinChatMessage", timeout=60,
+                      json={"chat_id": m.CHAT_ID, "message_id": msg, "disable_notification": True}).json()
+    print("pinned", r.get("ok"), msg, r.get("description", ""))
+
+
+def can_pin():
+    """Prints whether the bot may pin here; sends nothing."""
+    api = f"https://api.telegram.org/bot{m.TOKEN}/"
+    me = requests.get(api + "getMe", timeout=30).json().get("result", {})
+    r = requests.get(api + "getChatMember", params={"chat_id": m.CHAT_ID, "user_id": me.get("id")}, timeout=30).json()
+    got = r.get("result") or {}
+    print("bot", me.get("username"), "status", got.get("status"), "can pin", got.get("can_pin_messages"), r.get("description", ""))
+
+
 def poll(id_, e, msg, posted):
     """One poll per puzzle, replying to its post; saved first so it can never be sent twice."""
     posted.setdefault("_polls", []).append(id_)
@@ -53,10 +69,14 @@ def poll(id_, e, msg, posted):
     r = requests.post(f"https://api.telegram.org/bot{m.TOKEN}/sendPoll", timeout=60, json={
         "chat_id": m.CHAT_ID, "message_thread_id": int(m.THREAD_ID), "reply_parameters": {"message_id": msg},
         "question": f"{e['title']}: how did you do?"[:300], "options": [{"text": o} for o in POLL], "is_anonymous": False}).json()
-    print("poll sent", r.get("ok"), (r.get("result") or {}).get("message_id"), r.get("description", ""))
+    num = (r.get("result") or {}).get("message_id")
+    print("poll sent", r.get("ok"), num, r.get("description", ""))
+    return num
 
 
 def main():
+    if m.DRY and m.TOKEN:
+        can_pin()
     queue, posted = m.load(Path("state/puzzles_queue.json")), m.load(m.POSTED)
     todo = []
     for id_, e in queue.items():
@@ -97,7 +117,10 @@ def main():
         print("puzzle sent", r.get("ok"), msg, r.get("description", ""))
         if msg:
             sent[id_] = msg
-            poll(id_, e, msg, posted)
+            num = poll(id_, e, msg, posted)
+            if num:
+                pin(num)
+            pin(msg)  # last, so the puzzle shows first in the pinned bar
     for id_, e, msg in late:
         print("--- DRY poll for", id_, POLL) if m.DRY else poll(id_, e, msg, posted)
 
