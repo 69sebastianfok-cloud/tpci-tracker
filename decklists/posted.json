@@ -369,8 +369,7 @@
      "msg": 66786,
      "matchups": false
     }
-   },
-   "next_page": 1
+   }
   },
   "2026-12-30": {
    "page": 1,
@@ -410,8 +409,7 @@
      "msg": 67890,
      "matchups": true
     }
-   },
-   "next_page": 2
+   }
   },
   "2026-12-31": {
    "page": 0,
