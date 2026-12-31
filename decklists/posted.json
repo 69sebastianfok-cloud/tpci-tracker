@@ -369,7 +369,8 @@
      "msg": 66786,
      "matchups": false
     }
-   }
+   },
+   "next_page": 1
   },
   "2026-12-30": {
    "page": 1,
@@ -399,7 +400,12 @@
      "msg": 67398,
      "matchups": true
     }
-   }
+   },
+   "next_page": 2
+  },
+  "2026-12-31": {
+   "page": 0,
+   "decks": {}
   }
  },
  "events": {
@@ -1685,6 +1691,15 @@
    "at": "2026-12-31T06:01:51+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "4GcD8x-VDJUSo-x88cGD",
+    "FVFvkF-bQH5U3-5Vkbfk"
+   ],
+   "what": "Mega Lucario Z · 2 winning lists · City League Dec 30",
+   "at": "2027-01-01T06:00:13+08:00"
+  }
+ ],
  "owed_text": []
 }
