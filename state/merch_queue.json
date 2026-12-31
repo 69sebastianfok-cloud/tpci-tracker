@@ -398,5 +398,68 @@
   ],
   "source": "https://game.watch.impress.co.jp/docs/news/2163585.html",
   "images": []
+ },
+ "20270115-china-tcg-mega-dragonite-set": {
+  "region": "OTHER",
+  "tcg": true,
+  "pokemon_center": true,
+  "kind": "NEW",
+  "title": "China TCG: Mega Evolution booster 超群划空 (Dragonite pack), Gem Pack Vol. 8 and Lunar New Year gift box",
+  "shop": "Pokémon official flagship store, China (also official card gyms and partner shops)",
+  "items": [
+   {
+    "name": "Booster pack, 5 cards",
+    "price": 10,
+    "cur": "CNY"
+   },
+   {
+    "name": "Booster pack, 20 cards",
+    "price": 50,
+    "cur": "CNY"
+   },
+   {
+    "name": "Gem Pack Vol. 8, 4 cards",
+    "price": 10,
+    "cur": "CNY"
+   },
+   {
+    "name": "Lunar New Year gift box (5 packs, magnet, window stickers)",
+    "price": 99,
+    "cur": "CNY"
+   }
+  ],
+  "times": [
+   {
+    "label": "On sale",
+    "at": "2027-01-15T10:00",
+    "to": "",
+    "tz": "CST"
+   }
+  ],
+  "closes": "",
+  "needs": [
+   "Simplified Chinese cards",
+   "Sold in China: buying from Singapore needs a proxy or agent"
+  ],
+  "links": [
+   {
+    "label": "Full range and prices (Pokémon China)",
+    "url": "https://www.pokemon.cn/products_category/products"
+   },
+   {
+    "label": "New Year gift box",
+    "url": "https://www.pokemon.cn/tcg/product/25076.html"
+   },
+   {
+    "label": "Gem Pack Vol. 8",
+    "url": "https://www.pokemon.cn/tcg/product/25063.html"
+   }
+  ],
+  "source": "https://www.pokemon.cn/products_category/products",
+  "images": [
+   "state/merch_img/20270115-china-tcg-mega-dragonite-set.jpg",
+   "state/merch_img/20270115-china-tcg-mega-dragonite-set-2.jpg",
+   "state/merch_img/20270115-china-tcg-mega-dragonite-set-3.jpg"
+  ]
  }
 }
