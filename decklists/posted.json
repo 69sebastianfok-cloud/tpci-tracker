@@ -1003,6 +1003,12 @@
    "name": "Hydrapple\n1st (pax not stated), Fukutsu no Kokoro Gunslinger, Dec 30, player 出汁",
    "msg": 67896,
    "matchups": true
+  },
+  "20261230-yySppy-UILOm3-XMRpMM": {
+   "day": "2026-12-30",
+   "name": "Grimmsnarl\nTeam placing: 3rd (pax not stated), Manpuku Cup 2026 (random teams of 3), Dec 30, player さっくん",
+   "msg": 67897,
+   "matchups": true
   }
  },
  "messages": [
@@ -1799,16 +1805,18 @@
    ],
    "what": "Japan tournament · Fukutsu no Kokoro Gunslinger · Dec 30",
    "at": "2027-01-01T06:01:02+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67897
+   ],
    "for": [
     "20261230-yySppy-UILOm3-XMRpMM"
    ],
    "what": "Japan tournament · Manpuku Cup 2026 (random teams of 3) · Dec 30",
-   "at": "2027-01-01T06:01:09+08:00"
+   "at": "2027-01-01T06:01:12+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
