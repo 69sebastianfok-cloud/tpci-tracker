@@ -1009,6 +1009,18 @@
    "name": "Grimmsnarl\nTeam placing: 3rd (pax not stated), Manpuku Cup 2026 (random teams of 3), Dec 30, player さっくん",
    "msg": 67897,
    "matchups": true
+  },
+  "20261231-x2138583859277209910-1": {
+   "day": "2026-12-31",
+   "name": "Dudunsparce Dragapult\n1st (pax not stated), Batoloco Year-End Box Battle, Dec 31, player ピアット",
+   "msg": 67898,
+   "matchups": false
+  },
+  "20261231-x2138560746003059011-1": {
+   "day": "2026-12-31",
+   "name": "Honchkrow\n2nd (pax not stated), Batoloco Year-End Box Battle, Dec 31, player koki",
+   "msg": 67899,
+   "matchups": true
   }
  },
  "messages": [
@@ -1815,17 +1827,20 @@
    ],
    "what": "Japan tournament · Manpuku Cup 2026 (random teams of 3) · Dec 30",
    "at": "2027-01-01T06:01:12+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67898,
+    67899
+   ],
    "for": [
     "20261231-x2138583859277209910-1",
     "20261231-x2138560746003059011-1"
    ],
    "what": "Japan tournament · Batoloco Year-End Box Battle · Dec 31",
-   "at": "2027-01-01T06:01:17+08:00"
+   "at": "2027-01-01T06:01:21+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
