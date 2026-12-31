@@ -1857,6 +1857,14 @@
    "at": "2027-01-01T06:01:29+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261231-x2138566691961336143-1"
+   ],
+   "what": "Japan tournament · Sanyodo Toyosato Year-End Box Battle · Dec 31 · 62 players",
+   "at": "2027-01-01T06:01:35+08:00"
+  }
+ ],
  "owed_text": []
 }
