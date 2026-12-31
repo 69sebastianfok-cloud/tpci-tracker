@@ -226,7 +226,7 @@ def photo(src):
             r.raise_for_status()
             raw = r.content
         else:
-            path = (Path("state/merch_img") / Path(src).name)
+            path = Path("state/sets_img" if "sets_img" in src else "state/merch_img") / Path(src).name
             raw = path.read_bytes()
         im = Image.open(io.BytesIO(raw)).convert("RGBA")
         if min(im.size) < 150:

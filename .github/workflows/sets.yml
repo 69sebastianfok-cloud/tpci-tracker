@@ -1,0 +1,37 @@
+name: set-news
+
+# New TCG sets and cards to topic 67441, posted by @PokecenTracker_Bot (secret MERCH_BOT_TOKEN).
+# Posts as soon as the 6am trawl saves something new.
+on:
+  push:
+    branches: [main]
+    paths: ["state/sets_queue.json", "state/sets_forecast.json"]
+  workflow_dispatch:
+    inputs:
+      run_mode:
+        type: choice
+        options: [dry-run, post]
+        default: dry-run
+
+permissions:
+  contents: write
+
+concurrency:
+  group: set-news
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pillow
+      - name: Post set news
+        env:
+          BOT_TOKEN: ${{ secrets.MERCH_BOT_TOKEN }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name != 'workflow_dispatch') && '0' || '1' }}
+        run: python scripts/sets_post.py

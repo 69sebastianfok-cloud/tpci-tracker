@@ -1,0 +1,32 @@
+{
+ "sets": [
+  {
+   "name": "Mega Evolution: Flowing Fists",
+   "status": "official",
+   "japan": "Aura Seeker, out since 27 Nov 2026",
+   "english": "Sat 6 Feb 2027 (prereleases from 23 Jan)",
+   "english_date": "2027-02-06",
+   "note": "First Z Mega Evolutions, led by Mega Lucario Z ex."
+  },
+  {
+   "name": "English special set (name not known yet)",
+   "status": "reported",
+   "japan": "MEGA x MEGA Parade, Fri 19 Feb 2027",
+   "english": "Sat 3 Apr 2027",
+   "english_date": "2027-04-03",
+   "note": "May also take cards from Japan's MEGA Attack Special Set (19 Mar)."
+  },
+  {
+   "name": "First ex★ set",
+   "status": "forecast",
+   "japan": "Magma Heartbeat, Aurora Ripples and Lightning Impact, Fri 21 May 2027, plus six ex★ Battle Start Decks",
+   "english": "around July 2027 (PokeBeach's estimate)",
+   "english_date": "",
+   "note": "Stars Entei, Suicune and Raikou as Pokémon ex★."
+  }
+ ],
+ "notes": [
+  "English cards become legal on the second Friday after their release. Japanese cards can't be used in Singapore events.",
+  "The 2027 Standard rotation isn't announced yet. The last three were announced in January and started in April, and H-mark cards are next in line."
+ ]
+}
