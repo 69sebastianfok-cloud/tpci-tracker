@@ -973,6 +973,18 @@
    "name": "Grimmsnarl\nTeam placing: 1st of 54 teams, 5th Mashumaro Cup (2-player teams), Dec 29, player まよえび",
    "msg": 67891,
    "matchups": true
+  },
+  "20261229-x2138095390230806862-1": {
+   "day": "2026-12-29",
+   "name": "Slop Box (Legendary Pyroduct)\n1st of 70 players, Hibariya Cup 2026, Dec 29, player ツキミヌス",
+   "msg": 67892,
+   "matchups": false
+  },
+  "20261229-x2138095390230806862-2": {
+   "day": "2026-12-29",
+   "name": "Alakazam\n2nd of 70 players, Hibariya Cup 2026, Dec 29, player ひろろ",
+   "msg": 67893,
+   "matchups": false
   }
  },
  "messages": [
@@ -1727,17 +1739,20 @@
    ],
    "what": "Japan tournament · 5th Mashumaro Cup (2-player teams) · Dec 29 · 54 teams",
    "at": "2027-01-01T06:00:26+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67892,
+    67893
+   ],
    "for": [
     "20261229-x2138095390230806862-1",
     "20261229-x2138095390230806862-2"
    ],
    "what": "Japan tournament · Hibariya Cup 2026 · Dec 29 · 70 players",
-   "at": "2027-01-01T06:00:32+08:00"
+   "at": "2027-01-01T06:00:35+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
