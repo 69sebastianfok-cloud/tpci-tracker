@@ -1027,6 +1027,12 @@
    "name": "Mega Greninja Dudunsparce\n1st of 16 players, KaBoS Ninomiya Year-End Box Battle, Dec 31, player おさゆ。",
    "msg": 67900,
    "matchups": false
+  },
+  "20261231-x2138566691961336143-1": {
+   "day": "2026-12-31",
+   "name": "Eevee Box\n1st of 62 players, Sanyodo Toyosato Year-End Box Battle, Dec 31, player ひゆう",
+   "msg": 67901,
+   "matchups": true
   }
  },
  "messages": [
@@ -1855,16 +1861,18 @@
    ],
    "what": "Japan tournament · KaBoS Ninomiya Year-End Box Battle · Dec 31 · 16 players",
    "at": "2027-01-01T06:01:29+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    67901
+   ],
    "for": [
     "20261231-x2138566691961336143-1"
    ],
    "what": "Japan tournament · Sanyodo Toyosato Year-End Box Battle · Dec 31 · 62 players",
-   "at": "2027-01-01T06:01:35+08:00"
+   "at": "2027-01-01T06:01:37+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
