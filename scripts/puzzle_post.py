@@ -3,6 +3,7 @@
 The daily check fills state/puzzles_queue.json: {id: {"title", "difficulty", "matchup", "goal", "about" (broad description in our own words,
 no hints or solution), "link" (https), "image" (file in state/puzzle_img/, made by scripts/puzzle_card.py)}}.
 perfection.gg's terms do not allow scraping or copying its puzzles, so this never reads the site and never posts its boards or solutions.
+Each puzzle gets a poll as a reply (solved / still trying / need help), with names shown so members can help each other.
 The first run posts an introduction. Env: BOT_TOKEN, DRY_RUN=1 prints only. Writes only state/puzzles_posted.json, saved before each send.
 """
 import datetime as dt
@@ -42,6 +43,19 @@ def render(e):
             "💬 <b>How did you solve it?</b> Reply with your line and your thinking, so we can all learn from each other. Please hide answers with Spoiler formatting.")
 
 
+POLL = ["✅ Solved it", "🧩 Still trying", "🆘 Need help or a hint"]
+
+
+def poll(id_, e, msg, posted):
+    """One poll per puzzle, replying to its post; saved first so it can never be sent twice."""
+    posted.setdefault("_polls", []).append(id_)
+    m.save(posted, "Puzzle poll sent")
+    r = requests.post(f"https://api.telegram.org/bot{m.TOKEN}/sendPoll", timeout=60, json={
+        "chat_id": m.CHAT_ID, "message_thread_id": int(m.THREAD_ID), "reply_parameters": {"message_id": msg},
+        "question": f"{e['title']}: how did you do?"[:300], "options": [{"text": o} for o in POLL], "is_anonymous": False}).json()
+    print("poll sent", r.get("ok"), (r.get("result") or {}).get("message_id"), r.get("description", ""))
+
+
 def main():
     queue, posted = m.load(Path("state/puzzles_queue.json")), m.load(m.POSTED)
     todo = []
@@ -53,8 +67,10 @@ def main():
             print("rejected", id_)
             continue
         todo.append((id_, e, pic))
-    print(f"{len(todo)} to post")
-    if not todo:
+    sent = posted.setdefault("_messages", {})
+    late = [(i, queue[i], n) for i, n in sent.items() if i in queue and i not in posted.get("_polls", [])]
+    print(f"{len(todo)} to post, {len(late)} posted earlier without a poll")
+    if not todo and not late:
         return
     if not m.DRY:
         who = requests.get(f"https://api.telegram.org/bot{m.TOKEN}/getMe", timeout=30).json().get("result", {}).get("username", "")
@@ -77,7 +93,13 @@ def main():
         m.save(posted, "Puzzle post sent")
         r = requests.post(f"https://api.telegram.org/bot{m.TOKEN}/sendPhoto", timeout=120, files={"photo": ("p.jpg", pic.read_bytes())},
                           data={"chat_id": m.CHAT_ID, "message_thread_id": m.THREAD_ID, "caption": render(e), "parse_mode": "HTML"}).json()
-        print("puzzle sent", r.get("ok"), (r.get("result") or {}).get("message_id"), r.get("description", ""))
+        msg = (r.get("result") or {}).get("message_id")
+        print("puzzle sent", r.get("ok"), msg, r.get("description", ""))
+        if msg:
+            sent[id_] = msg
+            poll(id_, e, msg, posted)
+    for id_, e, msg in late:
+        print("--- DRY poll for", id_, POLL) if m.DRY else poll(id_, e, msg, posted)
 
 
 if __name__ == "__main__":
