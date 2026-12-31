@@ -4,7 +4,7 @@ English channels post as @TPCiCircuit_Bot ("TPCi Format Video"), Japanese ones a
 MODE=list prints each channel's uploads of the last HOURS hours from YouTube's public feed (no Shorts). The daily check reads that,
 keeps only videos that showcase a deck, and saves them in state/videos_queue.json:
   {video id: {"circuit": "EN"|"JP", "channel": a name from video_channels.json, "title": English title, "original": Japanese title or "",
-              "deck": str, "about": one or two sentences in our own words, "published": "YYYY-MM-DD", "note": optional caution}}
+              "deck": str, "about": one or two sentences in our own words, "published": "YYYY-MM-DD", "code": official Japanese deck code or "", "note": optional caution}}
 MODE=post sends each saved video once, with its thumbnail. Env: TPCI_TOKEN, JAPAN_TOKEN, DRY_RUN=1 prints only.
 Writes only state/videos_posted.json, saved before each send.
 """
@@ -73,6 +73,8 @@ def render(vid, e):
     d = dt.date.fromisoformat(e["published"])
     out = [f"<b>{HEAD[e['circuit']]}</b>", "", f"<b>{x['title']}</b>"] + ([f"<i>{x['original']}</i>"] if x["original"] else [])
     out += ["", f"🃏 Deck: <b>{x['deck']}</b>", f"📺 {x['channel']}, {d.day} {d:%b %Y}", "", x["about"]]
+    if re.fullmatch(r"[A-Za-z0-9]{6}-[A-Za-z0-9]{6}-[A-Za-z0-9]{6}", str(e.get("code") or "")):
+        out += ["", f'📋 <a href="https://www.pokemon-card.com/deck/result.html/deckID/{e["code"]}">Decklist</a>']
     out += ([f"⚠️ {x['note']}"] if x["note"] else []) + ["", f'▶️ <a href="https://www.youtube.com/watch?v={vid}">Watch on YouTube</a>']
     return "\n".join(out)
 
