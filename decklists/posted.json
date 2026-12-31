@@ -1785,6 +1785,14 @@
    "at": "2027-01-01T06:00:51+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261230-xG8DcK-RgymBP-8xcGYD"
+   ],
+   "what": "Japan tournament · Fukutsu no Kokoro Gunslinger · Dec 30",
+   "at": "2027-01-01T06:00:59+08:00"
+  }
+ ],
  "owed_text": []
 }
