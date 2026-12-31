@@ -1,6 +1,7 @@
 """Find product photos on the pages an alert links to. Run directly to list candidates for everything in the queue."""
 import json
 import math
+import os
 import re
 import sys
 from pathlib import Path
@@ -55,6 +56,14 @@ def candidates(url):
 
 
 if __name__ == "__main__":
+    for u in os.environ.get("URLS", "").split():
+        try:
+            got = candidates(u)
+        except Exception as ex:  # noqa: BLE001
+            got = [f"failed {type(ex).__name__} {ex}"[:200]]
+        print("##", u, len(got), *got[:60], sep="\n   ")
+    if os.environ.get("URLS"):
+        raise SystemExit
     for id_, e in json.loads(Path("state/merch_queue.json").read_text(encoding="utf-8")).items():
         print("##", id_)
         for l in e["links"]:

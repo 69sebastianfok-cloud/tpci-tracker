@@ -22,6 +22,9 @@ on:
         description: "Weekly preview: any date in the week (YYYY-MM-DD)"
         default: ""
 
+      urls:
+        description: "list-images only: page addresses to look at, separated by spaces (empty = the whole queue)"
+        default: ""
       replace:
         description: "Weekly only: message id of our own post to remove once the new one is out"
         default: ""
@@ -50,6 +53,8 @@ jobs:
           if [ $left -gt 0 ] && [ $left -le 1800 ]; then sleep $left; fi
       - name: List photos found on the linked pages
         if: github.event.inputs.kind == 'list-images'
+        env:
+          URLS: ${{ github.event.inputs.urls }}
         run: python scripts/merch_images.py
       - name: Post merch alerts
         if: github.event.inputs.kind != 'list-images'
