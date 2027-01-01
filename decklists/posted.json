@@ -1972,6 +1972,14 @@
    "at": "2027-01-02T06:00:49+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261227-x2137522145689584097-1"
+   ],
+   "what": "Japan tournament · Sakado Cup 2026 Winter · Dec 27",
+   "at": "2027-01-02T06:00:55+08:00"
+  }
+ ],
  "owed_text": []
 }
