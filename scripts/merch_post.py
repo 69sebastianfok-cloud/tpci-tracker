@@ -123,8 +123,11 @@ def problems(id_, e):
 def save(posted, msg):
     POSTED.write_text(json.dumps(posted, indent=1, sort_keys=True) + "\n")
     for c in (["git", "config", "user.name", "tpci-tracker"], ["git", "config", "user.email", "tpci-tracker@users.noreply.github.com"],
-              ["git", "add", str(POSTED)], ["git", "commit", "-qm", msg]):
+              ["git", "add", str(POSTED)]):
         subprocess.run(c, check=True)
+    if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+        return  # already saved (for example, the same forecast posted again after a new entry)
+    subprocess.run(["git", "commit", "-qm", msg], check=True)
     for _ in range(4):
         if subprocess.run("git pull -q --rebase origin main && git push -q origin main", shell=True).returncode == 0:
             return
