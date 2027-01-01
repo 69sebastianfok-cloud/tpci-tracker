@@ -11,7 +11,7 @@ on:
       run_mode:
         description: "list = recent uploads; find = look up a channel; dry-run / post = saved videos"
         type: choice
-        options: [list, find, dry-run, post, reply-lists]
+        options: [list, find, dry-run, post, reply-lists, announce]
         default: list
       hours:
         description: "list only: how far back to look"
@@ -65,6 +65,18 @@ jobs:
           DRY_RUN: "0"
           ONLY: ${{ github.event.inputs.targets }}
         run: python scripts/video_post.py
+      - name: Announce in the topic
+        if: github.event.inputs.run_mode == 'announce'
+        env:
+          TPCI_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
+          TEXT: ${{ github.event.inputs.targets }}
+        run: |
+          python - <<'PY'
+          import os, requests
+          r = requests.post(f"https://api.telegram.org/bot{os.environ['TPCI_TOKEN']}/sendMessage", timeout=60, data={
+              "chat_id": "-1002721945854", "message_thread_id": "11691", "text": os.environ["TEXT"]}).json()
+          print("announcement sent", r.get("ok"), (r.get("result") or {}).get("message_id"), r.get("description", ""))
+          PY
       - name: Keep preview pictures
         if: github.event.inputs.run_mode == 'dry-run'
         run: |
