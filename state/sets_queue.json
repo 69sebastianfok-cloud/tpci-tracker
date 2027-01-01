@@ -54,5 +54,70 @@
    "mega-parade-3.jpg"
   ],
   "source": "PokeBeach. Dates are preliminary; Pokémon has not announced either set yet."
+ },
+ "20261228-flowing-fists-prerelease-promos": {
+  "kind": "CARDS",
+  "title": "Flowing Fists prerelease promos (English)",
+  "summary": "Each Flowing Fists Build & Battle Box holds one of four foil promos: Blastoise, Machamp, Falinks or Persian. They are cards from the set with new artwork and a Flowing Fists logo stamp.",
+  "facts": [
+   {
+    "label": "Prereleases",
+    "text": "Sat 23 to Sun 31 Jan 2027"
+   },
+   {
+    "label": "Set release",
+    "text": "Sat 6 Feb 2027"
+   },
+   {
+    "label": "Build & Battle Box",
+    "text": "1 of the 4 promos, a 40-card deck and 4 Flowing Fists packs"
+   }
+  ],
+  "cards": [
+   {
+    "name": "Blastoise (MEP 121)",
+    "text": [
+     "Water, 170 HP, Stage 2",
+     "Ability, Gushing Pump: your Water Pokémon's attacks do 30 more damage to your opponent's Benched Pokémon. Does not stack.",
+     "Heavy Splash (3 Water): 140"
+    ]
+   },
+   {
+    "name": "Machamp (MEP 122)",
+    "text": [
+     "Fighting, 180 HP, Stage 2",
+     "Ability, Well-Trained Arms: damage from its attacks isn't affected by Resistance or by effects on your opponent's Active Pokémon.",
+     "Gutsy Fighting (1 Fighting + 3 Colorless): 250, and 20 damage to itself"
+    ]
+   },
+   {
+    "name": "Falinks (MEP 123)",
+    "text": [
+     "Fighting, 90 HP, Basic",
+     "Ability, United Squad: once during your turn, if it is Active, attach a Basic Fighting Energy from your deck to each of your Benched Falinks.",
+     "Strong Attack (3 Fighting): 120, then discard an Energy from it"
+    ]
+   },
+   {
+    "name": "Persian (MEP 124)",
+    "text": [
+     "Colorless, 100 HP, Stage 1",
+     "Ability, Big Coins, Little Coins: once during your turn, draw 2 cards if you have at least 2 Pokémon in play with the Pay Day attack.",
+     "Greedy Slash (Energy cost not confirmed yet): 20 for each card in your hand"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "label": "Promo pictures (PokeBeach)",
+    "url": "https://www.pokebeach.com/2026/12/flowing-fists-prerelease-promos-revealed"
+   },
+   {
+    "label": "Card details (Pikawiz)",
+    "url": "https://www.pikawiz.com/guides/pokemon-tcg-flowing-fists-prerelease-promos"
+   }
+  ],
+  "images": [],
+  "source": "PokeBeach, with card details from Pikawiz, which cites Pokémon's own prerelease announcement of 28 Dec 2026. Effects are summarised, not the exact card wording."
  }
 }
