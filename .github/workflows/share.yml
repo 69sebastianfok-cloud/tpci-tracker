@@ -1,0 +1,37 @@
+name: share-decklist
+
+# One-off decklists shared in the Japan decklist topic by @JapanTCG_Bot (secret JAPAN_BOT_TOKEN).
+# Posts when a new entry is saved.
+on:
+  push:
+    branches: [main]
+    paths: ["state/share_queue.json"]
+  workflow_dispatch:
+    inputs:
+      run_mode:
+        type: choice
+        options: [dry-run, post]
+        default: dry-run
+
+permissions:
+  contents: write
+
+concurrency:
+  group: share-decklist
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pillow
+      - name: Post shared decklists
+        env:
+          BOT_TOKEN: ${{ secrets.JAPAN_BOT_TOKEN }}
+          DRY_RUN: ${{ (github.event.inputs.run_mode == 'post' || github.event_name != 'workflow_dispatch') && '0' || '1' }}
+        run: python scripts/share_post.py
