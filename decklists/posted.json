@@ -1078,6 +1078,12 @@
    "name": "Mega Lucario\n3rd of 29 players, 4th Oji Cup, Dec 27, player じな",
    "msg": 68148,
    "matchups": true
+  },
+  "20261227-x2137522145689584097-1": {
+   "day": "2026-12-27",
+   "name": "Mega Rayquaza (Legendary Pyroduct)\n3rd (pax not stated), Sakado Cup 2026 Winter, Dec 27, player きく",
+   "msg": 68149,
+   "matchups": true
   }
  },
  "messages": [
@@ -1970,16 +1976,18 @@
    ],
    "what": "Japan tournament · 4th Oji Cup · Dec 27 · 29 players",
    "at": "2027-01-02T06:00:49+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    68149
+   ],
    "for": [
     "20261227-x2137522145689584097-1"
    ],
    "what": "Japan tournament · Sakado Cup 2026 Winter · Dec 27",
-   "at": "2027-01-02T06:00:55+08:00"
+   "at": "2027-01-02T06:00:57+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
