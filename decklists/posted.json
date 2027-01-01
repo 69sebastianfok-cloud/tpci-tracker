@@ -1114,6 +1114,24 @@
    "name": "Blaziken Dragapult\nTop 4 (pax not stated), 19th Otoko Cup, Dec 30, player ヨシユキ",
    "msg": 68154,
    "matchups": false
+  },
+  "20261230-x2138281130398986241-1": {
+   "day": "2026-12-30",
+   "name": "Crushing Hammer Dragapult\n1st of 37 players, 9th Kanmuri Cup, Dec 30, player シキ",
+   "msg": 68155,
+   "matchups": true
+  },
+  "20261230-x2138218363684057452-2": {
+   "day": "2026-12-30",
+   "name": "Festival Lead\n2nd of 37 players, 9th Kanmuri Cup, Dec 30, player ユッキー",
+   "msg": 68156,
+   "matchups": false
+  },
+  "20261230-x2138215536723161252-1": {
+   "day": "2026-12-30",
+   "name": "Mega Lucario Z Mega Excadrill\nTop 4 of 37 players, 9th Kanmuri Cup, Dec 30, player カエル",
+   "msg": 68157,
+   "matchups": true
   }
  },
  "messages": [
@@ -2042,18 +2060,22 @@
    ],
    "what": "Japan tournament · 19th Otoko Cup · Dec 30",
    "at": "2027-01-02T06:01:18+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    68155,
+    68156,
+    68157
+   ],
    "for": [
     "20261230-x2138281130398986241-1",
     "20261230-x2138218363684057452-2",
     "20261230-x2138215536723161252-1"
    ],
    "what": "Japan tournament · 9th Kanmuri Cup · Dec 30 · 37 players",
-   "at": "2027-01-02T06:01:24+08:00"
+   "at": "2027-01-02T06:01:28+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
