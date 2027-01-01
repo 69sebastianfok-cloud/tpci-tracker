@@ -1042,6 +1042,12 @@
    "name": "Alakazam\n1st of 25 players, Torecamp Osu Year-End Box Battle, Dec 31, player だいちゃん",
    "msg": 67902,
    "matchups": false
+  },
+  "20261226-x2136671282754425011-1": {
+   "day": "2026-12-26",
+   "name": "Crushing Hammer Dragapult\n1st (pax not stated), Alex Cup, Dec 26, player AT",
+   "msg": 68143,
+   "matchups": true
   }
  },
  "messages": [
@@ -1890,16 +1896,18 @@
    ],
    "what": "Japan tournament · Torecamp Osu Year-End Box Battle · Dec 31 · 25 players",
    "at": "2027-01-01T06:01:46+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    68143
+   ],
    "for": [
     "20261226-x2136671282754425011-1"
    ],
    "what": "Japan tournament · Alex Cup · Dec 26",
-   "at": "2027-01-02T06:00:14+08:00"
+   "at": "2027-01-02T06:00:19+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
