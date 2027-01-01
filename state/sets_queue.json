@@ -103,7 +103,7 @@
     "text": [
      "Colorless, 100 HP, Stage 1",
      "Ability, Big Coins, Little Coins: once during your turn, draw 2 cards if you have at least 2 Pokémon in play with the Pay Day attack.",
-     "Greedy Slash (Energy cost not confirmed yet): 20 for each card in your hand"
+     "Greedy Slash (3 Colorless): 20 for each card in your hand"
     ]
    }
   ],
@@ -119,5 +119,34 @@
   ],
   "images": [],
   "source": "PokeBeach, with card details from Pikawiz, which cites Pokémon's own prerelease announcement of 28 Dec 2026. Effects are summarised, not the exact card wording."
+ },
+ "20261228-flowing-fists-prerelease-pictures": {
+  "kind": "UPDATE",
+  "title": "Flowing Fists prerelease promos, card pictures",
+  "summary": "Here are the four promos from the post above, in order: Blastoise, Machamp, Falinks and Persian.",
+  "facts": [
+   {
+    "label": "Now confirmed",
+    "text": "Persian's Greedy Slash costs 3 Colorless Energy"
+   },
+   {
+    "label": "Prereleases",
+    "text": "from Sat 23 Jan 2027"
+   }
+  ],
+  "cards": [],
+  "links": [
+   {
+    "label": "Pokémon's prerelease page",
+    "url": "https://www.pokemon.com/us/news/play-at-a-pokemon-tcg-mega-evolution-flowing-fists-prerelease-event"
+   }
+  ],
+  "images": [
+   "https://mcdn.pokemon.com/pokemon-prod/image/upload/v1/live/pcom-cms/static-assets/cms3/us/img/cards/full/MEP/MEP_EN_121.png",
+   "https://mcdn.pokemon.com/pokemon-prod/image/upload/v1/live/pcom-cms/static-assets/cms3/us/img/cards/full/MEP/MEP_EN_122.png",
+   "https://mcdn.pokemon.com/pokemon-prod/image/upload/v1/live/pcom-cms/static-assets/cms3/us/img/cards/full/MEP/MEP_EN_123.png",
+   "https://mcdn.pokemon.com/pokemon-prod/image/upload/v1/live/pcom-cms/static-assets/cms3/us/img/cards/full/MEP/MEP_EN_124.png"
+  ],
+  "source": "Pokémon (official)"
  }
 }
