@@ -1054,6 +1054,12 @@
    "name": "Slop Box (Raging Bolt)\n1st (pax not stated), 6th Shinsetsu Cup, Dec 27, player あずん",
    "msg": 68144,
    "matchups": true
+  },
+  "20261227-x2137129884015346005-1": {
+   "day": "2026-12-27",
+   "name": "Slop Box (Raging Bolt)\n2nd (pax not stated), Mega Lucario SAR Battle, Dec 27, player オーヴァー",
+   "msg": 68145,
+   "matchups": true
   }
  },
  "messages": [
@@ -1922,16 +1928,18 @@
    ],
    "what": "Japan tournament · 6th Shinsetsu Cup · Dec 27",
    "at": "2027-01-02T06:00:29+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    68145
+   ],
    "for": [
     "20261227-x2137129884015346005-1"
    ],
    "what": "Japan tournament · Mega Lucario SAR Battle · Dec 27",
-   "at": "2027-01-02T06:00:35+08:00"
+   "at": "2027-01-02T06:00:38+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
