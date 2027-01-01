@@ -2124,6 +2124,14 @@
    "at": "2027-01-02T06:01:54+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "reply:20261226-x2136762645470728554-2"
+   ],
+   "what": "matchup reply for Slop Box (Legendary Pyroduct)",
+   "at": "2027-01-02T06:02:00+08:00"
+  }
+ ],
  "owed_text": []
 }
