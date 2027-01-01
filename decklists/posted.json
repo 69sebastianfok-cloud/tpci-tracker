@@ -2092,6 +2092,14 @@
    "at": "2027-01-02T06:01:37+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20270101-x2138907659713868259-1"
+   ],
+   "what": "Japan tournament · Sanyodo Shin-Kaibashi New Year Box Battle · Jan 1 · 18 players",
+   "at": "2027-01-02T06:01:43+08:00"
+  }
+ ],
  "owed_text": []
 }
