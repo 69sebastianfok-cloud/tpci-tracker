@@ -61,5 +61,5 @@ jobs:
         run: |
           test -d out || exit 0
           git config user.name "tpci-tracker"; git config user.email "tpci-tracker@users.noreply.github.com"
-          git checkout -q --orphan preview && git rm -rfq --cached . && git add out && git commit -qm "Video post preview"
+          git checkout -q --orphan preview && git rm -rfq --cached . && git add -f out && git commit -qm "Video post preview"
           git push -qf origin preview
