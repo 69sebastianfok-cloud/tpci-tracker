@@ -631,7 +631,8 @@
    "day": "2026-12-26",
    "name": "Slop Box (Legendary Pyroduct)\n2nd (pax not stated), Field Cup Winter, Dec 26, player もと",
    "msg": 66277,
-   "matchups": false
+   "matchups": true,
+   "reply": 68161
   },
   "20261226-Fbwbvk-jhaI09-kk5V1V": {
    "day": "2026-12-26",
@@ -2122,16 +2123,18 @@
    ],
    "what": "Japan tournament · 18th Tofukun Cup · Jan 1 · 36 players",
    "at": "2027-01-02T06:01:54+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    68161
+   ],
    "for": [
     "reply:20261226-x2136762645470728554-2"
    ],
    "what": "matchup reply for Slop Box (Legendary Pyroduct)",
-   "at": "2027-01-02T06:02:00+08:00"
+   "at": "2027-01-02T06:02:02+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
