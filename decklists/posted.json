@@ -1144,6 +1144,12 @@
    "name": "Grimmsnarl\n1st of 18 players, Sanyodo Shin-Kaibashi New Year Box Battle, Jan 1, player へいぜる",
    "msg": 68159,
    "matchups": false
+  },
+  "20270101-x2138938520513429933-1": {
+   "day": "2027-01-01",
+   "name": "Eevee Box\n1st of 36 players, 18th Tofukun Cup, Jan 1, player アレックスVMAX",
+   "msg": 68160,
+   "matchups": true
   }
  },
  "messages": [
@@ -2106,16 +2112,18 @@
    ],
    "what": "Japan tournament · Sanyodo Shin-Kaibashi New Year Box Battle · Jan 1 · 18 players",
    "at": "2027-01-02T06:01:46+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    68160
+   ],
    "for": [
     "20270101-x2138938520513429933-1"
    ],
    "what": "Japan tournament · 18th Tofukun Cup · Jan 1 · 36 players",
-   "at": "2027-01-02T06:01:51+08:00"
+   "at": "2027-01-02T06:01:54+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
