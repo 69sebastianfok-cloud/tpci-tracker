@@ -11,7 +11,7 @@ on:
       run_mode:
         description: "list = recent uploads; find = look up a channel; dry-run / post = saved videos"
         type: choice
-        options: [list, find, dry-run, post]
+        options: [list, find, dry-run, post, reply-lists]
         default: list
       hours:
         description: "list only: how far back to look"
@@ -54,6 +54,15 @@ jobs:
           TPCI_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
           JAPAN_TOKEN: ${{ secrets.JAPAN_BOT_TOKEN }}
           DRY_RUN: ${{ github.event.inputs.run_mode == 'dry-run' && '1' || '0' }}
+          ONLY: ${{ github.event.inputs.targets }}
+        run: python scripts/video_post.py
+      - name: Add decklists to earlier posts
+        if: github.event.inputs.run_mode == 'reply-lists'
+        env:
+          TPCI_TOKEN: ${{ secrets.TPCI_BOT_TOKEN }}
+          JAPAN_TOKEN: ${{ secrets.JAPAN_BOT_TOKEN }}
+          MODE: reply-lists
+          DRY_RUN: "0"
           ONLY: ${{ github.event.inputs.targets }}
         run: python scripts/video_post.py
       - name: Keep preview pictures

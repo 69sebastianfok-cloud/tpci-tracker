@@ -213,5 +213,33 @@ def main():
         print("video sent", r.get("ok"), BOT[e["circuit"]][1], num, r.get("description", ""), e["title"])
 
 
+def reply_lists(pairs):
+    """One-off: adds decklist pictures as a reply to a post that went out without them. pairs = "videoid:messageid ..."."""
+    queue, posted = m.load(Path("state/videos_queue.json")), m.load(m.POSTED)
+    for pair in pairs.split():
+        vid, msg = pair.rsplit(":", 1)
+        e = queue[vid]
+        if vid in posted.get("_lists", []):
+            continue
+        env, name = BOT[e["circuit"]]
+        api = f"https://api.telegram.org/bot{os.environ.get(env, '')}/"
+        if requests.get(api + "getMe", timeout=30).json().get("result", {}).get("username", "").lower() != name.lower():
+            sys.exit(f"{env} is not @{name}; nothing sent")
+        decks = decklists(vid, e)
+        if not decks:
+            print("no list for", vid)
+            continue
+        posted.setdefault("_lists", []).append(vid)
+        m.save(posted, "Decklist reply sent")
+        for deck, pic in decks:
+            r = requests.post(api + "sendPhoto", timeout=120, files={"photo": ("d.jpg", pic)}, data={
+                "chat_id": m.CHAT_ID, "message_thread_id": m.THREAD_ID, "caption": f"🖼 {deck} decklist from this video",
+                "reply_parameters": json.dumps({"message_id": int(msg), "allow_sending_without_reply": False})}).json()
+            print("list sent", r.get("ok"), (r.get("result") or {}).get("message_id"), r.get("description", ""), deck)
+
+
+if os.environ.get("MODE") == "reply-lists":
+    reply_lists(os.environ["ONLY"])
+    sys.exit()
 if __name__ == "__main__":
     listing(float(os.environ.get("HOURS") or 26)) if os.environ.get("MODE") == "list" else main()
