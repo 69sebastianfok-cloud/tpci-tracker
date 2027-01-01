@@ -1090,6 +1090,30 @@
    "name": "Cynthia's Garchomp\n1st of 48 players, TSUTAYA Totsuka Year-End Box Battle, Dec 28, player マコト",
    "msg": 68150,
    "matchups": false
+  },
+  "20261230-fVfFkb-C4cQ0j-VkbwV5": {
+   "day": "2026-12-30",
+   "name": "Blaziken Dragapult\n1st (pax not stated), 19th Otoko Cup, Dec 30, player ライ",
+   "msg": 68151,
+   "matchups": false
+  },
+  "20261230-x2138199121983160508-2": {
+   "day": "2026-12-30",
+   "name": "Slop Box (Legendary Pyroduct)\n2nd (pax not stated), 19th Otoko Cup, Dec 30, player ひろきです",
+   "msg": 68152,
+   "matchups": false
+  },
+  "20261230-x2138199121983160508-3": {
+   "day": "2026-12-30",
+   "name": "Slop Box (Legendary Pyroduct)\nTop 4 (pax not stated), 19th Otoko Cup, Dec 30, player ふじはしです",
+   "msg": 68153,
+   "matchups": false
+  },
+  "20261230-x2138199121983160508-4": {
+   "day": "2026-12-30",
+   "name": "Blaziken Dragapult\nTop 4 (pax not stated), 19th Otoko Cup, Dec 30, player ヨシユキ",
+   "msg": 68154,
+   "matchups": false
   }
  },
  "messages": [
@@ -2002,10 +2026,14 @@
    ],
    "what": "Japan tournament · TSUTAYA Totsuka Year-End Box Battle · Dec 28 · 48 players",
    "at": "2027-01-02T06:01:06+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    68151,
+    68152,
+    68153,
+    68154
+   ],
    "for": [
     "20261230-fVfFkb-C4cQ0j-VkbwV5",
     "20261230-x2138199121983160508-2",
@@ -2013,8 +2041,9 @@
     "20261230-x2138199121983160508-4"
    ],
    "what": "Japan tournament · 19th Otoko Cup · Dec 30",
-   "at": "2027-01-02T06:01:14+08:00"
+   "at": "2027-01-02T06:01:18+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
