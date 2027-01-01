@@ -2108,6 +2108,14 @@
    "at": "2027-01-02T06:01:46+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20270101-x2138938520513429933-1"
+   ],
+   "what": "Japan tournament · 18th Tofukun Cup · Jan 1 · 36 players",
+   "at": "2027-01-02T06:01:51+08:00"
+  }
+ ],
  "owed_text": []
 }
