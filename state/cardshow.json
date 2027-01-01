@@ -506,6 +506,19 @@
    "region": "Central",
    "firstSeen": "2026-12-30",
    "changedAt": ""
+  },
+  "the-trade-t-ng-2027-03-13": {
+   "id": "the-trade-t-ng-2027-03-13",
+   "name": "The Trade T!ng",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "hours": "11am–9pm",
+   "venue": "Kallang Leisure Park Atrium (beside Stadium MRT)",
+   "admission": "",
+   "url": "https://www.zayntcg.com/trade-shows",
+   "region": "Central",
+   "firstSeen": "2027-01-02",
+   "changedAt": ""
   }
  },
  "lastRoundup": "2026-12-28",
