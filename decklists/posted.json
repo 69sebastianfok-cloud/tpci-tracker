@@ -1132,6 +1132,12 @@
    "name": "Mega Lucario Z Mega Excadrill\nTop 4 of 37 players, 9th Kanmuri Cup, Dec 30, player カエル",
    "msg": 68157,
    "matchups": true
+  },
+  "20270101-x2138907655808995717-1": {
+   "day": "2027-01-01",
+   "name": "Mega Lucario Z\n1st (pax not stated), Card Shop RS New Year's Day Box Battle, Jan 1",
+   "msg": 68158,
+   "matchups": false
   }
  },
  "messages": [
@@ -2074,16 +2080,18 @@
    ],
    "what": "Japan tournament · 9th Kanmuri Cup · Dec 30 · 37 players",
    "at": "2027-01-02T06:01:28+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    68158
+   ],
    "for": [
     "20270101-x2138907655808995717-1"
    ],
    "what": "Japan tournament · Card Shop RS New Year's Day Box Battle · Jan 1",
-   "at": "2027-01-02T06:01:34+08:00"
+   "at": "2027-01-02T06:01:37+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
