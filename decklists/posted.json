@@ -1060,6 +1060,24 @@
    "name": "Slop Box (Raging Bolt)\n2nd (pax not stated), Mega Lucario SAR Battle, Dec 27, player オーヴァー",
    "msg": 68145,
    "matchups": true
+  },
+  "20261227-x2137175659533472217-1": {
+   "day": "2026-12-27",
+   "name": "Slop Box (Raging Bolt)\n1st of 29 players, 4th Oji Cup, Dec 27, player まなパパ",
+   "msg": 68146,
+   "matchups": true
+  },
+  "20261227-x2137175659533472217-2": {
+   "day": "2026-12-27",
+   "name": "Slowking\n2nd of 29 players, 4th Oji Cup, Dec 27, player KP",
+   "msg": 68147,
+   "matchups": true
+  },
+  "20261227-x2137175659533472217-3": {
+   "day": "2026-12-27",
+   "name": "Mega Lucario\n3rd of 29 players, 4th Oji Cup, Dec 27, player じな",
+   "msg": 68148,
+   "matchups": true
   }
  },
  "messages": [
@@ -1938,18 +1956,22 @@
    ],
    "what": "Japan tournament · Mega Lucario SAR Battle · Dec 27",
    "at": "2027-01-02T06:00:38+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    68146,
+    68147,
+    68148
+   ],
    "for": [
     "20261227-x2137175659533472217-1",
     "20261227-x2137175659533472217-2",
     "20261227-x2137175659533472217-3"
    ],
    "what": "Japan tournament · 4th Oji Cup · Dec 27 · 29 players",
-   "at": "2027-01-02T06:00:44+08:00"
+   "at": "2027-01-02T06:00:49+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
