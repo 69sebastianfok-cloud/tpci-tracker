@@ -111,6 +111,22 @@
   "region": "Indiana, USA",
   "source": "https://x.com/AYONESSBU/status/2136948881237659891"
  },
+ "20261226-x2137062829710590169-1": {
+  "archetype": "Dragapult",
+  "code": "",
+  "date_note": "Dec 26",
+  "deck": "Dragapult Blaziken",
+  "event": "Odin's Place Cup (Houston Cup Marathon)",
+  "format": "Standard",
+  "img": "https://pbs.twimg.com/media/HahfT0WXMAAY25O?format=jpg&name=large",
+  "matchups": "Swiss: Slowking ✅, Mega Excadrill Metagross ✅, Honchkrow Porygon2 ❌, Mega Greninja Zoroark ✅, Dragapult Dusknoir ✅, ID\nTop cut: Talonflame Dusknoir ✅, Honchkrow Porygon2 ✅, Honchkrow Porygon2 ✅",
+  "matchups_source": "",
+  "pax": 62,
+  "place": "1st",
+  "player": "Mira (@miraaculousmira, 7-1-1)",
+  "region": "Houston, Texas, USA",
+  "source": "https://x.com/miraaculousmira/status/2137062829710590169"
+ },
  "20261226-x2137222107217977811-1": {
   "archetype": "Hydrapple",
   "code": "",
@@ -126,6 +142,22 @@
   "player": "Adam Caracciolo (6-1-1)",
   "region": "",
   "source": "https://x.com/AdamCaracciolo/status/2137222107217977811"
+ },
+ "20261227-x2136966541950468573-1": {
+  "archetype": "Dragapult",
+  "code": "",
+  "date_note": "posted Dec 27",
+  "deck": "Crushing Hammer Dragapult",
+  "event": "League Cup",
+  "format": "Standard",
+  "img": "https://pbs.twimg.com/media/HagHvdba4AA_qCd?format=jpg&name=large",
+  "matchups": "",
+  "matchups_source": "",
+  "pax": null,
+  "place": "1st",
+  "player": "Makani Tran (@FishNugget4)",
+  "region": "",
+  "source": "https://x.com/FishNugget4/status/2136966541950468573"
  },
  "20261227-x2137993159137476997-1": {
   "archetype": "N's Zoroark",
@@ -143,6 +175,54 @@
   "region": "",
   "source": "https://x.com/EthanKampsvqit/status/2137993159137476997"
  },
+ "20261227-x2138822637090484285-1": {
+  "archetype": "Hydrapple",
+  "code": "",
+  "date_note": "Dec 27",
+  "deck": "Hydrapple Meganium",
+  "event": "Pinguin's Cup",
+  "format": "Standard",
+  "img": "https://pbs.twimg.com/media/Ha6f1LFXoAA2Yx_?format=jpg&name=large",
+  "matchups": "All rounds: N's Zoroark ✅, Mega Venusaur Ogerpon ✅, Mega Lucario Hariyama ✅, Slowking Kyurem ✅, Dhelmise Banette (tie), Alakazam Dusknoir (tie), Crushing Hammer Dragapult ✅, Slowking Kyurem ✅, Dhelmise Banette ✅",
+  "matchups_source": "",
+  "pax": null,
+  "place": "1st",
+  "player": "Enrico Vieira (7-0-2)",
+  "region": "",
+  "source": "https://x.com/enrico_mateus/status/2138822637090484285"
+ },
+ "20261228-x2137331301640180160-1": {
+  "archetype": "Mega Venusaur",
+  "code": "",
+  "date_note": "posted Dec 28",
+  "deck": "Mega Venusaur Ogerpon (played -1 Genesect, +1 Tapu Bulu)",
+  "event": "League Cup",
+  "format": "Standard",
+  "img": "https://pbs.twimg.com/media/Haoz7K9WkAAWA7D?format=jpg&name=large",
+  "matchups": "",
+  "matchups_source": "",
+  "pax": null,
+  "place": "1st",
+  "player": "Nick Robinson (@NickCRobinson)",
+  "region": "",
+  "source": "https://x.com/NickCRobinson/status/2137331301640180160"
+ },
+ "20261228-x2137360278421660111-1": {
+  "archetype": "Mega Kangaskhan",
+  "code": "",
+  "date_note": "posted Dec 28",
+  "deck": "Mega Kangaskhan Dusknoir",
+  "event": "League Cup",
+  "format": "Standard",
+  "img": "https://pbs.twimg.com/media/Halt1dga4AA0fK1?format=jpg&name=large",
+  "matchups": "",
+  "matchups_source": "",
+  "pax": null,
+  "place": "1st",
+  "player": "Jon Bieligk (@JonB_TCG)",
+  "region": "",
+  "source": "https://x.com/JonB_TCG/status/2137360278421660111"
+ },
  "20261229-x2137669293450182696-1": {
   "archetype": "Mega Venusaur",
   "code": "",
@@ -158,5 +238,37 @@
   "player": "CodyTCG (@CobyTCG)",
   "region": "",
   "source": "https://x.com/CobyTCG/status/2137669293450182696"
+ },
+ "20261230-x2138450941955252691-1": {
+  "archetype": "Mega Excadrill",
+  "code": "",
+  "date_note": "Dec 30",
+  "deck": "Mega Excadrill Metagross",
+  "event": "GameGuys Cup (Houston Cup Marathon)",
+  "format": "Standard",
+  "img": "https://pbs.twimg.com/media/Ha1Nx0UXwAEc6iw?format=jpg&name=large",
+  "matchups": "Swiss: Mega Kangaskhan Clefable ✅, Mega Rayquaza Ho-Oh ❌, Mega Venusaur Ogerpon ✅, Alakazam Clefable ✅, Festival Lead ✅, Mega Kangaskhan Clefairy ✅, ID\nTop cut: Dhelmise Spiritomb ✅, Mega Kangaskhan Crustle ✅, ID",
+  "matchups_source": "",
+  "pax": 66,
+  "place": "1st",
+  "player": "Stephen (@StephenA_PTCG, 7-1-2)",
+  "region": "Houston, Texas, USA",
+  "source": "https://x.com/StephenA_PTCG/status/2138450941955252691"
+ },
+ "20261231-x2138807209337483727-1": {
+  "archetype": "Team Rocket's Honchkrow",
+  "code": "",
+  "date_note": "Dec 31",
+  "deck": "Team Rocket's Honchkrow",
+  "event": "Hoard League Cup (Houston Cup Marathon)",
+  "format": "Standard",
+  "img": "https://pbs.twimg.com/media/Ha91dJjWYAALy8F?format=jpg&name=large",
+  "matchups": "Swiss: Dragapult Dusknoir ✅, Dragapult Dusknoir ❌, Crushing Hammer Dragapult ✅, Raging Bolt Ogerpon ✅, Crushing Hammer Dragapult ✅\nTop cut: Mega Rayquaza ✅, Alakazam Dudunsparce ✅, Alakazam Dudunsparce ✅",
+  "matchups_source": "",
+  "pax": null,
+  "place": "1st",
+  "player": "Vedul (@AofThebes, 7-1)",
+  "region": "Houston, Texas, USA",
+  "source": "https://x.com/AofThebes/status/2138807209337483727"
  }
 }
