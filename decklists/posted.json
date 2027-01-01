@@ -1908,6 +1908,14 @@
    "at": "2027-01-02T06:00:19+08:00"
   }
  ],
- "unconfirmed": [],
+ "unconfirmed": [
+  {
+   "for": [
+    "20261227-x2137117793493664193-1"
+   ],
+   "what": "Japan tournament · 6th Shinsetsu Cup · Dec 27",
+   "at": "2027-01-02T06:00:25+08:00"
+  }
+ ],
  "owed_text": []
 }
