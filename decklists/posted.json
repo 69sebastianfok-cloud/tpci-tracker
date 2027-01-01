@@ -1048,6 +1048,12 @@
    "name": "Crushing Hammer Dragapult\n1st (pax not stated), Alex Cup, Dec 26, player AT",
    "msg": 68143,
    "matchups": true
+  },
+  "20261227-x2137117793493664193-1": {
+   "day": "2026-12-27",
+   "name": "Slop Box (Raging Bolt)\n1st (pax not stated), 6th Shinsetsu Cup, Dec 27, player あずん",
+   "msg": 68144,
+   "matchups": true
   }
  },
  "messages": [
@@ -1906,16 +1912,18 @@
    ],
    "what": "Japan tournament · Alex Cup · Dec 26",
    "at": "2027-01-02T06:00:19+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    68144
+   ],
    "for": [
     "20261227-x2137117793493664193-1"
    ],
    "what": "Japan tournament · 6th Shinsetsu Cup · Dec 27",
-   "at": "2027-01-02T06:00:25+08:00"
+   "at": "2027-01-02T06:00:29+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
