@@ -499,7 +499,8 @@
    "day": "2026-12-27",
    "name": "Mega Lucario Z\n2nd of 62 players, 3rd Kuroneko Cup, Dec 27, player ひぃ",
    "msg": 65694,
-   "matchups": false
+   "matchups": true,
+   "reply": 68162
   },
   "20261226-x2137120565618245654-1": {
    "day": "2026-12-26",
@@ -2133,16 +2134,18 @@
    ],
    "what": "matchup reply for Slop Box (Legendary Pyroduct)",
    "at": "2027-01-02T06:02:02+08:00"
-  }
- ],
- "unconfirmed": [
+  },
   {
+   "ids": [
+    68162
+   ],
    "for": [
     "reply:20261227-x2137191301846360372-1"
    ],
    "what": "matchup reply for Mega Lucario Z",
-   "at": "2027-01-02T06:02:08+08:00"
+   "at": "2027-01-02T06:02:10+08:00"
   }
  ],
+ "unconfirmed": [],
  "owed_text": []
 }
