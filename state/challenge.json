@@ -4,7 +4,7 @@
     "start": "2027-01-02T19:30:00+08:00",
     "msg": 67270,
     "closing": true,
-    "closed": false
+    "closed": true
   },
   "6b34f5f61778cf2281e86f8f": {
     "name": "SEASAC League Challenge #21 (SEASON 7) [50 CODES]",
@@ -19,13 +19,6 @@
     "msg": 67272,
     "closing": false,
     "closed": false
-  },
-  "6b36549805a20e29943a002d": {
-    "name": "SEASAC League Cup #1 (SEASON 7) [150 CODES]",
-    "start": "2027-01-01T19:30:00+08:00",
-    "msg": 67835,
-    "closing": true,
-    "closed": true
   },
   "6b364c0705a20e299439ffe4": {
     "name": "SEASAC League Challenge #23 (SEASON 7) [50 CODES]",
