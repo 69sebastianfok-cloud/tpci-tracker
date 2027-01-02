@@ -531,5 +531,67 @@
   ],
   "source": "https://nijimen.kusuguru.co.jp/articles/693585",
   "images": []
+ },
+ "20270101-pcsg-pokemon-accessories": {
+  "region": "SG",
+  "tcg": false,
+  "pokemon_center": true,
+  "kind": "SINGAPORE",
+  "title": "New Pokémon Accessories: Ditto, Sylveon, Lucario, Absol, Mareep and more",
+  "shop": "Pokémon Center SINGAPORE (Jewel Changi) and Pokémon Store Online Singapore (Lazada)",
+  "items": [
+   {
+    "name": "Headband with bow and charm",
+    "price": null,
+    "cur": "SGD"
+   },
+   {
+    "name": "Necklace",
+    "price": null,
+    "cur": "SGD"
+   },
+   {
+    "name": "Earrings",
+    "price": null,
+    "cur": "SGD"
+   },
+   {
+    "name": "Studded band",
+    "price": null,
+    "cur": "SGD"
+   },
+   {
+    "name": "Ditto / Mareep / Absol / Spheal pieces",
+    "price": null,
+    "cur": "SGD"
+   }
+  ],
+  "times": [
+   {
+    "label": "On sale",
+    "at": "2027-01-01",
+    "to": "",
+    "tz": "SGT"
+   }
+  ],
+  "closes": "",
+  "closes_tz": "SGT",
+  "needs": [
+   "While stocks last"
+  ],
+  "links": [
+   {
+    "label": "Instagram post",
+    "url": "https://www.instagram.com/pokemonofficial.sg/p/DhrQQUNjNwS/"
+   },
+   {
+    "label": "Pokémon Store Online Singapore (Lazada)",
+    "url": "https://www.lazada.sg/shop/pokemon-store-online-singapore/"
+   }
+  ],
+  "source": "https://www.instagram.com/pokemonofficial.sg/p/DhrQQUNjNwS/",
+  "images": [
+   "state/merch_img/20270101-pcsg-pokemon-accessories.jpg"
+  ]
  }
 }
